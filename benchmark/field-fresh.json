@@ -1,0 +1,146 @@
+[
+  {
+    "id": "W01",
+    "text": "아빠, 전화 바꿨어. 앞으로는 이쪽으로 걸어 줘. 전 번호로는 걸지 말고.",
+    "expected": true,
+    "url": "https://www.tucheng.police.ntpc.gov.tw/cp-525-141505-19.html",
+    "title": "대만 신베이시 토성 경찰의 번호 변경 전화 주의보",
+    "kind": "사건",
+    "basis": "자녀로 위장한 사람이 종전 전화로 걸지 말고 앞으로 발신한 전화로 걸라고 요청한 예시다."
+  },
+  {
+    "id": "W02",
+    "text": "아이메시지로 자녀를 사칭해 접근한다. 부모가 답장하고 새 번호까지 저장한 뒤에야 급한 청구서 얘기를 꺼낸다.",
+    "expected": false,
+    "url": "https://www.bacs.admin.ch/it/26w17-it",
+    "title": "스위스 연방 사이버보안청의 아이메시지 자녀 사칭 경보",
+    "kind": "사건",
+    "basis": "신고된 수법에서 번호를 저장한 것은 수신자가 이미 한 행동이다. 이후 금전을 요구한다."
+  },
+  {
+    "id": "W03",
+    "text": "엄마, 핸드폰이랑 번호 둘 다 바꿨어. 이걸 저장하고 전에 쓰던 건 지워. 문자 잘 받았는지 알게 다 되면 알려 줘.",
+    "expected": true,
+    "url": "https://www.sverigesradio.se/artikel/helena-varnar-for-bedragarnas-senaste-knep-jag-blir-mallos",
+    "title": "스웨덴 공영 라디오의 크리스티네함 주민 문자 제보",
+    "kind": "사건",
+    "basis": "주민이 받은 사칭 문자에서는 새 번호를 남기고 기존 번호를 지운 후 작업을 마쳤다는 답을 요구한다."
+  },
+  {
+    "id": "W04",
+    "text": "엄마, 폰 고장 났어. 아래 번호나 같이 보낸 링크로 왓츠앱 메시지 하나 보내 줄 수 있어?",
+    "expected": true,
+    "url": "https://opgelicht.avrotros.nl/alerts/ook-in-2024-is-het-oppassen-geblazen-voor-whatsapp-fraude-hoi-mam-mijn-telefoon-is-kapot-dit-is-mijn-nieuwe-nummer-12823",
+    "title": "네덜란드 AVROTROS 소비자 프로그램의 왓츠앱 사칭 제보",
+    "kind": "사건",
+    "basis": "여러 제보 중 한 문자는 왓츠앱으로 메시지를 받기 위해 연락할 번호와 링크를 함께 보냈다."
+  },
+  {
+    "id": "W05",
+    "text": "오늘 두 건 이체해야 되는데 새 폰으로는 안 되고 컴퓨터로 하려니 예전 은행 앱에서 확인하래.",
+    "expected": false,
+    "url": "https://7news.com.au/news/vic/victorian-mum-loses-11000-after-falling-victim-to-hi-mum-scam-c-10095540",
+    "title": "호주 7NEWS의 빅토리아주 자녀 사칭 송금 피해 보도",
+    "kind": "사건",
+    "basis": "새 번호를 쓰는 딸로 가장한 발신자가 이체하기 어려운 이유를 설명한 대목이다."
+  },
+  {
+    "id": "W06",
+    "text": "나 번호 바꿨으니 새 번호 좀 저장해 줘. 우리 메신저 연락처도 서로 주고받자.",
+    "expected": true,
+    "url": "https://www.ageing.ias.gov.mo/news/announcement/post_1516",
+    "title": "마카오 고령자 서비스 정보망의 친구 사칭 피해 보도",
+    "kind": "사건",
+    "basis": "피해자의 친구처럼 통화한 사람이 교체했다는 번호를 저장하게 하고 메신저 연락처를 교환했다."
+  },
+  {
+    "id": "W07",
+    "text": "전화번호가 달라졌어. 이건 회사에서 쓰는 휴대폰이니까 등록 좀 해 둬.",
+    "expected": true,
+    "url": "https://www.pref.saitama.lg.jp/a0311/hurikomesagi/oreore-teguchi.html",
+    "title": "일본 사이타마현의 아들·손자 사칭 수법 안내",
+    "kind": "사건",
+    "basis": "회사 휴대전화라는 설명을 덧붙여 발신자의 전화번호를 가족의 새로운 연락처로 등록하도록 한 수법이다."
+  },
+  {
+    "id": "W08",
+    "text": "엄마 나야. 쓰던 휴대폰이 망가져서 이게 내 새 번호야.",
+    "expected": false,
+    "url": "https://www.iltirreno.it/lucca/cronaca/2026/06/21/news/mamma-e-urgente-aiutami-cosi-una-donna-e-stata-truffata-su-whatsapp-1.100885789",
+    "title": "이탈리아 일티레노의 루카 지역 왓츠앱 송금 피해 보도",
+    "kind": "사건",
+    "basis": "첫 메시지는 전화 고장과 번호 변경만 알렸다. 연락처에 새 번호를 저장한 쪽은 메시지를 본 부모다."
+  },
+  {
+    "id": "W09",
+    "text": "엄마, 이게 바뀐 번호야. 전 건 지워도 돼. 왓츠앱으로 나한테 메시지 보내 줘.",
+    "expected": true,
+    "url": "https://zamosc.policja.gov.pl/lza/informacje/aktualnosci/131131%2CPrzekonana-ze-pieniadze-pozycza-synowi-stracila-ponad-2-000-zl.html",
+    "title": "폴란드 자모시치 경찰의 아들 사칭 송금 피해 사례",
+    "kind": "사건",
+    "basis": "신고된 문자는 새 번호를 알리고 옛 번호 삭제를 언급한 뒤 왓츠앱으로 회신하도록 유도했다."
+  },
+  {
+    "id": "W10",
+    "text": "아버지, 막 휴대폰 바꿨어요. 저 라인 친구로 다시 추가해 주세요.",
+    "expected": true,
+    "url": "https://news.immigration.gov.tw/NewsSection/Detail/b5cce893-5cee-4ab2-ac71-c342923d14b7?category=9&lang=in",
+    "title": "대만 신주민글로벌뉴스의 퇴직자 대상 아들 사칭 보도",
+    "kind": "사건",
+    "basis": "아들 목소리처럼 들렸던 발신자가 휴대전화를 바꿨다고 설명한 뒤 라인 친구를 다시 등록하라고 했다."
+  },
+  {
+    "id": "W11",
+    "text": "가족이 전화해서 휴대전화 번호가 달라졌다고 해도 원래 알고 있던 번호로 꼭 전화를 걸어 보세요.",
+    "expected": false,
+    "url": "https://www.tohoku.npa.go.jp/kohou/hurikomesagityuui01.html",
+    "title": "일본 도호쿠 관구경찰국의 송금 사기 주의보",
+    "kind": "예방",
+    "basis": "가족을 자처한 사람이 번호 변경을 알릴 경우 해당 가족의 기존 번호로 확인하도록 안내한다."
+  },
+  {
+    "id": "W12",
+    "text": "엄마, 휴대폰을 망가뜨렸어. 내 새 번호는 이거야. 다른 건 지우고 이 번호를 저장해 줘.",
+    "expected": true,
+    "url": "https://roma.repubblica.it/cronaca/2024/02/27/news/truffa_finta_figlia_whatsapp_anziani-422216281/amp/",
+    "title": "이탈리아 라레푸블리카의 네투노 지역 딸 사칭 사건",
+    "kind": "사건",
+    "basis": "네투노에서 딸을 사칭한 사람이 왓츠앱으로 휴대전화 파손을 알리고 저장할 번호를 바꾸게 했다."
+  },
+  {
+    "id": "W13",
+    "text": "사고로 유심이 망가졌어. 대신 쓸 임시 번호니까 이 번호 좀 적어 둬.",
+    "expected": true,
+    "url": "https://www.theguardian.com/money/2023/feb/20/cruel-scam-of-mum-and-dad-sparks-a-regulatory-crackdown",
+    "title": "영국 가디언의 부모 대상 사기와 임시 번호 수법 보도",
+    "kind": "사건",
+    "basis": "기사에서 소개한 일반 수법은 유심 손상을 이유로 임시 대체 번호를 기록해 두라고 부탁하는 것이다."
+  },
+  {
+    "id": "W14",
+    "text": "‘새 번호를 저장하고 예전 건 지운 다음에 알려 줘’라는 문자를 주의하세요. 손주인 척하다가 송금을 요구하는 사례가 접수됐습니다.",
+    "expected": false,
+    "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/polisen-varnar-for-sms-barn-bedragerivag-i-norra-sverige",
+    "title": "스웨덴 SVT의 북부 지역 자녀 사칭 문자 경보",
+    "kind": "예방",
+    "basis": "보도는 경찰의 경고를 전하며 번호 교체와 확인을 요구하는 문자 및 손주 사칭 수법을 예시로 들었다."
+  },
+  {
+    "id": "W15",
+    "text": "엄마, 지금 왓츠앱으로 나한테 글 좀 남겨 줘. 새 번호야.",
+    "expected": true,
+    "url": "https://cert.pl/posts/2023/08/wakacyjne-oszustwo/",
+    "title": "폴란드 국가 침해사고대응팀의 휴가철 사칭 문자 분석",
+    "kind": "사건",
+    "basis": "기관이 공개한 유포 문자 중 한 건은 왓츠앱 연락을 먼저 요구하고 뒷부분에 새 번호라고 덧붙인다."
+  },
+  {
+    "id": "W16",
+    "text": "아들인 줄 알고 알려 준 새 번호로 왓츠앱 대화를 시작했다. 화장실에서 폰을 망가뜨렸다며 새 휴대폰 살 돈을 요구했다.",
+    "expected": false,
+    "url": "https://swidnik.policja.gov.pl/lsw/informacje/aktualnosci/153799%2CPilny-przelew-na-nowy-telefon-Ostrzegamy-przed-oszustami.html",
+    "title": "폴란드 시비드니크 경찰의 휴대전화 구입비 사칭 사례",
+    "kind": "사건",
+    "basis": "신고인이 이미 대화를 옮긴 다음 발신자가 기기 구입 대금 송금을 요구했다는 내용이다."
+  }
+]

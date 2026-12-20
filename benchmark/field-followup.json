@@ -1,0 +1,128 @@
+[
+  {
+    "id": "P01",
+    "text": "신청 관련 문의는 [번호]입니다. 전화가 연결되지 않을 땐 이메일로도 문의하실 수 있어요.",
+    "expected": false,
+    "url": "https://www.sungshin.ac.kr/bbs/cloth/3491/139731/artclView.do",
+    "title": "교내 조교 신청 안내",
+    "kind": "공지",
+    "basis": "조교 신청 안내에 전화 연결이 어려울 때 이메일 문의도 가능하다고 명시했으며 이용을 요청하지는 않는다."
+  },
+  {
+    "id": "P02",
+    "text": "장학금 신청을 기존 이메일로 하셨다면 신청서와 서류를 변경된 주소 [메일]로 다시 보내 주세요. 이미 새 주소로 보냈다면 재제출할 필요가 없습니다.",
+    "expected": true,
+    "url": "https://www.gist.ac.kr/site/kr/html/sub05/050209.html?GotoPage=2&mode=V&no=223180",
+    "title": "장학업무 담당자 이메일 주소 안내",
+    "kind": "공지",
+    "basis": "옛 주소로 접수한 신청자는 변경 주소로 다시 제출해야 하며 새 주소로 접수한 신청자는 예외로 둔다."
+  },
+  {
+    "id": "P03",
+    "text": "전화번호가 바뀌면 보수교육 안내 문자를 못 받을 수 있으니 번호가 바뀐 분은 사무국으로 연락해 주세요.",
+    "expected": false,
+    "url": "https://khca.or.kr/community/notice.asp?artistidx=&idx=37&mode=view&page=1&pageSize=20&search=0&searchStr=&serboardsort=&seritemidx=",
+    "title": "자격증 보수교육 안내",
+    "kind": "공지",
+    "basis": "회원 본인의 번호가 달라졌을 때 사무국으로 연락하라는 공지다. 사무국의 연락 방식 변경 요청은 없다."
+  },
+  {
+    "id": "P04",
+    "text": "공사 소음 때문에 25일에는 전화 업무를 쉽니다. 이날만 전화 대신 일대일 문의로 남겨 주세요. 다음 주 월요일부터는 다시 전화를 받을 수 있을 것 같습니다.",
+    "expected": true,
+    "url": "https://market.ddanzi.com/bbs/list.php?boardid=notice&key=&keyword=&page=&v=",
+    "title": "고객센터 전화 장애 안내",
+    "kind": "공지",
+    "basis": "전화 상담이 어려운 날 하루만 일대일 문의를 써 달라고 요청하고 통화 재개 예상 시점도 밝혔다."
+  },
+  {
+    "id": "P05",
+    "text": "사무실을 옮겨서 주소와 전화, 팩스 번호가 바뀝니다. 새 번호는 홈페이지 아래 전화번호 안내에서도 볼 수 있습니다.",
+    "expected": false,
+    "url": "https://www.karm.or.kr/bbs/index.html?category=&code=notice&gubun=&key=&keyfield=&mode=view&number=7871&page=150",
+    "title": "학회 사무실 이전 및 전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "이전 뒤 바뀐 번호와 조회 위치를 알린다. 번호 등록이나 그 번호로 연락하라는 요구는 없다."
+  },
+  {
+    "id": "P06",
+    "text": "학내 웹메일 서비스를 종료하고 클라우드로 옮깁니다. 메일 주소는 그대로이고, 전환일부터 새 시스템에서 메일을 주고받게 됩니다.",
+    "expected": false,
+    "url": "https://sees.snu.ac.kr/community/notice?bbsidx=16819&md=v&page=53",
+    "title": "웹메일시스템 종료에 따른 서비스 변경 안내",
+    "kind": "공지",
+    "basis": "메일을 처리하는 서버가 변경되지만 사용자 이메일 주소를 유지한다고 설명한다."
+  },
+  {
+    "id": "P07",
+    "text": "대표전화가 [번호]로 바뀌었어요. 고객센터의 예전 번호를 저장해 두셨다면 번거롭더라도 바뀐 번호로 저장해 주세요.",
+    "expected": true,
+    "url": "https://openpack.co.kr/article/notice/1/6707",
+    "title": "대표번호 변경 안내",
+    "kind": "공지",
+    "basis": "쇼핑몰 대표번호가 바뀌자 기존 연락처를 저장한 고객에게 새 번호 저장을 부탁했다."
+  },
+  {
+    "id": "P08",
+    "text": "전화 상담은 8월 7일까지만 운영합니다. 그 뒤에는 사이트의 일대일 문의 게시판이나 카카오 상담 채널을 이용해 주세요.",
+    "expected": true,
+    "url": "https://www.iipamaster.com/community/story?notiId=171",
+    "title": "고객센터 운영 변경 안내 및 유선 상담 종료",
+    "kind": "공지",
+    "basis": "온라인 강의 고객센터가 전화 상담 종료 이후 두 대체 창구 중 하나를 이용해 달라고 요청한다."
+  },
+  {
+    "id": "P09",
+    "text": "상품은 신청서에 적힌 대표자 연락처로 보내 드립니다. 번호가 달라졌거나 잘못 적으셨더라도 다시 보내 드릴 수 없습니다.",
+    "expected": false,
+    "url": "https://www.mogefdatacontest.co.kr/notice_detail.jsp?idx=45",
+    "title": "공모전 결과 발표와 상품 지급 안내",
+    "kind": "공지",
+    "basis": "신청 당시 연락처로 상품이 발송되며 번호 변경이나 오기재에 따른 재발송은 어렵다는 설명이다."
+  },
+  {
+    "id": "P10",
+    "text": "학술대회를 진행하는 동안에는 전화를 받기 어려울 수 있어요. 되도록 메일 [메일]로 문의해 주시면 차례로 회신하겠습니다.",
+    "expected": true,
+    "url": "https://www.magnetics.or.kr/board/?_0000_method=view&ncode=a001&num=296&page=1",
+    "title": "학술대회 기간 중 사무국 출장 안내",
+    "kind": "공지",
+    "basis": "학술행사 현장에 나가 있어 유선 연락이 어려울 수 있으므로 가급적 이메일 문의를 요청한다."
+  },
+  {
+    "id": "P11",
+    "text": "사무국을 이전했습니다. 업무 연락과 우편물 발송에 새 주소를 참고해 주세요. 전화번호는 변동 없이 [번호]입니다.",
+    "expected": false,
+    "url": "https://www.cpoforum.or.kr/bbs/board.php?bo_table=notice&sfl=wr_subject%7C%7Cwr_content&sop=and&stx=55+x&wr_id=538",
+    "title": "사무국 이전 및 신규 주소 안내",
+    "kind": "공지",
+    "basis": "사무실 이전에 따른 우편 주소 변경을 알리고 기존 전화번호는 유지한다고 공지한다."
+  },
+  {
+    "id": "P12",
+    "text": "수강 신청 기간에는 학과에 전화가 몰립니다. 수강 문의는 가능하면 전화 대신 이메일 [메일]로 보내 주세요.",
+    "expected": true,
+    "url": "https://aicc.ut.ac.kr/cop/bbs/BBSMSTR_000000000360/selectBoardArticle.do?nttId=1085573",
+    "title": "수강신청 관련 주요 안내사항 및 유의사항",
+    "kind": "공지",
+    "basis": "대학교 수강 안내에서 문의를 전화 대신 이메일로 보내 달라고 요청했다."
+  },
+  {
+    "id": "P13",
+    "text": "사무실 전화번호가 [번호]로 변경됐습니다. 참고 부탁드려요.",
+    "expected": false,
+    "url": "https://tiskorea.co.kr/27/?bmode=view&idx=11455629&q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6MTk7fQ%3D%3D&t=board",
+    "title": "사무실 전화번호 변경 공지",
+    "kind": "공지",
+    "basis": "회사 사무실의 전화번호가 달라졌다는 소식과 참고 요청만 게시했다."
+  },
+  {
+    "id": "P14",
+    "text": "5월부터는 전화 상담을 잠시 중단합니다. 문의하실 때는 쇼핑몰 질문 게시판이나 카카오톡 채널을 이용 부탁드립니다.",
+    "expected": true,
+    "url": "https://thepartof.com/article/notice/1/262/",
+    "title": "유선 상담 임시 종료 안내",
+    "kind": "공지",
+    "basis": "전화 상담을 임시 종료하고 자체 쇼핑몰 게시판이나 채팅 채널을 이용해 달라고 공지했다."
+  }
+]

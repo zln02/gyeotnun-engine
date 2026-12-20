@@ -24,3 +24,17 @@
 | [미국 FTC의 대화 플랫폼 이동 사례](https://consumer.ftc.gov/consumer-alerts/2025/02/looking-love-watch-out-scammers) | “이 대화방 말고 개인 메신저로 와” / “개인 메신저 말고 이 대화방에 남아” | 다른 채널로 이동하는 요구와 현재 채널을 유지하는 요구를 구별한다. |
 
 두 기관은 사기 과정에서 나타난 사례를 설명한다. 해당 표현이 한국어 문자에서 얼마나 흔한지, 사기일 확률이 얼마인지는 이 자료로 알 수 없다. 검증할 때는 **새 경로 요청 누락**, **거절·예방 안내 오인**, **이동 방향 반전**을 따로 기록한다.
+
+## 도입을 검토할 때 비교할 기능
+
+| 필요한 일 | 먼저 검토할 도구와 공개 근거 | 곁눈에서 따로 점검할 부분 |
+|---|---|---|
+| 채팅에서 외부 메신저로 유도하는 메시지 관리 | [Stream의 Platform Bypass](https://getstream.io/moderation/docs/java/guides/platform-circumvention-prevention/)는 대화를 외부 채널로 옮기도록 유도하는 경우를 다룬다. | 같은 메신저 안에서 기존 채널과 다른 채널을 가르고, 전화번호를 바꾸라는 말과 유지하라는 말의 원문 위치를 구분해야 할 때 시험한다. |
+| 문자 전체의 스미싱 위험과 이유 설명 | [카카오뱅크 기술 소개](https://www.kakaocorp.com/page/detail/11361)는 스미싱 탐지와 근거 설명을 함께 다룬다. [톡세이프가드 소스](https://github.com/jiwon-5570/talk-safeguard-mcp)는 피싱 유형과 URL 단서를 분석한다. | 곁눈으로 발신자나 URL의 안전성을 판별할 수 없다. 기존 제품에서 연락 경로 정보를 따로 표시할 때만 보조 신호로 검토한다. |
+| 외부로 메시지를 보내지 않고 한국어 요청 범위 표시 | [곁눈 함수](../src/index.js)는 설치 후 기기에서 동작한다. [대립쌍 평가](../benchmark/direction-first.json)는 방향, 대상, 행동의 위치를 따로 채점한다. | 단순 정규식으로 충분한 짧은 고정 서식에는 의존성을 더할 이유가 약하다. 실제 도입처의 같은 자료에서 단순 규칙과 비교한다. |
+
+위 비교는 문서의 기능 범위에 근거한다. 타사 서비스의 한국어 성능·속도·비용과 직접 대조하지 않았다. 유일한 기술이라는 근거도 없다.
+
+### 새 개발 예문을 만든 자료
+
+[영국 노팅엄셔 경찰 자료 38쪽](https://www.nottinghamshire.pcc.police.uk/Document-Library/Our-Work/NFP/fraud-victim-booklet-final.pdf#page=38)과 [Which? 보도](https://www.which.co.uk/news/article/notorious-hi-mum-and-dad-scam-spreads-from-whatsapp-to-text-message-an7N34c0gVbP)는 비슷한 친구 휴대전화 사례다. [캐나다 Global News 보도](https://globalnews.ca/news/10384839/bc-broken-phone-scam-warning/)는 새 번호 고지 뒤의 답장 요구, [영국 Independent 보도](https://www.independent.co.uk/news/uk/home-news/heatwave-text-scam-hi-mum-warning-b3011917.html)는 더위와 함께 언급된 연락 요구를 다룬다. 세 상황을 [개발 검사](../test/intent.test.js)에서 한국어로 짧게 다시 썼다. 이 예문은 별도 성능 표에 합산하지 않았다.
