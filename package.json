@@ -32,8 +32,9 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test test/*.test.js",
-    "benchmark": "node benchmark/score.mjs",
-    "demo": "node scripts/demo.mjs"
+    "benchmark": "node benchmark/score.mjs release",
+    "demo": "node scripts/demo.mjs",
+    "verify": "node scripts/build.mjs && node --test test/*.test.js && node scripts/demo.mjs"
   },
   "keywords": [
     "korean",
@@ -49,5 +50,5 @@
   },
   "homepage": "https://github.com/zln02/gyeotnun-engine#readme",
   "author": "zln02",
-  "license": "UNLICENSED"
+  "license": "MIT"
 }

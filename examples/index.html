@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="format-detection" content="telephone=no,email=no,address=no">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>곁눈 엔진 — 연락 경로 실험실</title>
+  <style>
+    :root {
+      --bg: #f6f7f4; --paper: #fff; --ink: #162e2c; --sub: #4d6461;
+      --accent: #006654; --tint: #dcf4ea; --line: #d6dfdb; --field: #93a6a0;
+      --muted: #eef2ef; --stop: #9a3e20; --warm: #ffebdf; --focus: #2065ce;
+      --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+      font: 100%/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+      color: var(--ink); background: var(--bg); word-break: keep-all; overflow-wrap: anywhere;
+    }
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --bg:#101a19; --paper:#172623; --ink:#edf6f0; --sub:#b0c4bf; --accent:#73e0be;
+        --tint:#143f36; --line:#304740; --field:#758e87; --muted:#233631;
+        --stop:#ffc5aa; --warm:#482e25; --focus:#a2c6ff;
+      }
+    }
+    * { box-sizing:border-box }
+    [hidden] { display:none !important }
+    body, h1, h2, h3, p, pre { margin:0 }
+    body { padding:0 clamp(1rem,5vw,4rem) 2rem }
+    header, main { max-width:68rem; margin:auto }
+    header, .row, .brand, .local, .label, summary, .meta, .legend, .legend span, .key, .foot {
+      display:flex; align-items:center; gap:.5rem;
+    }
+    header, .row { justify-content:space-between; flex-wrap:wrap }
+    header { min-height:4.75rem; border-bottom:1px solid var(--line); padding:.75rem 0 }
+    .brand { font-weight:800; font-size:1.24rem; letter-spacing:-.055em }
+    .brand svg { width:2rem; height:2rem; color:var(--accent) }
+    .brand span { font:600 .8125rem var(--mono); letter-spacing:.06em; color:var(--sub); padding:.13rem 0 0 .3rem }
+    .local, .meta, .legend, .foot, .small, .key { font-size:.875rem; color:var(--sub) }
+    .local svg, .foot svg, .label svg, summary svg { flex:none; width:1.15rem; height:1.15rem }
+    svg { display:block; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round }
+    .intro { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:clamp(1.8rem,4.3vw,3.75rem) 0 2rem }
+    h1 { font-size:clamp(1.85rem,4.15vw,3rem); line-height:1.23; letter-spacing:-.07em; text-wrap:balance }
+    .intro p { margin-top:.85rem; font-size:1.0625rem; color:var(--sub); text-wrap:pretty }
+    .intro svg { width:12.5rem; color:var(--accent); flex:none; overflow:visible }
+    .workbench { background:var(--paper); border:1px solid var(--line); border-radius:1.4rem; box-shadow:0 12px 34px #082e2010 }
+    .split { display:grid; grid-template-columns:minmax(0, 45fr) minmax(0, 55fr) }
+    .editor, .result { min-width:0; padding:clamp(1rem,2.7vw,2rem) }
+    .result { border-left:1px solid var(--line) }
+    h2 { font-size:1.15rem; letter-spacing:-.035em }
+    button, textarea { color:inherit; font:inherit; border:0; background:transparent }
+    button, summary { min-height:2.875rem; cursor:pointer; font-weight:650; letter-spacing:-.025em }
+    button { min-width:2.875rem; padding:.4rem .6rem; border-radius:.65rem }
+    :focus-visible { outline:3px solid var(--focus); outline-offset:3px }
+    .modes { margin:1.05rem 0 .9rem; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); padding:.25rem; border-radius:.85rem; background:var(--muted); gap:.2rem }
+    .modes button { color:var(--sub); padding:.35rem .15rem; font-size:.95rem }
+    .modes [aria-pressed=true] { background:var(--accent); color:var(--paper) }
+    textarea { width:100%; min-height:9.5rem; resize:vertical; display:block; font-size:1.22rem; line-height:1.65;
+      border:1px solid var(--field); padding:1rem; border-radius:.85rem; word-break:normal; white-space:pre-wrap; overflow-wrap:anywhere }
+    textarea::placeholder { color:var(--sub) }
+    textarea[aria-invalid=true] { border-color:var(--stop) }
+    .meta { justify-content:space-between; margin-top:.25rem; font-variant-numeric:tabular-nums }
+    .meta button { font-size:.92rem; color:var(--accent); margin-right:-.4rem }
+    button:disabled { color:var(--sub); opacity:.6; cursor:default }
+    .small { margin-top:.4rem }
+    .key { font: .84rem var(--mono); color:var(--sub) }
+    .answer { padding:1.15rem 0 1.35rem; border-bottom:1px solid var(--line) }
+    h3 { font-size:clamp(1.4rem,2.4vw,1.83rem); letter-spacing:-.05em; line-height:1.28; color:var(--accent) }
+    .answer p { margin-top:.5rem; color:var(--sub) }
+    #conflict { color:var(--stop); font-weight:650 }
+    .legend { flex-wrap:wrap; gap:.65rem 1.1rem; margin-top:1.1rem; font-size:.875rem }
+    .legend b { color:var(--ink); margin-right:auto; font-size:1rem }
+    .legend span::before { content:""; width:1rem; height:.85rem; border-radius:.18rem; background:var(--tint); border-bottom:2px solid var(--accent) }
+    .legend span:last-child::before { background:none; border-bottom:2px dashed var(--sub) }
+    #events { padding:0; margin:.5rem 0 0; list-style:none }
+    #events li { display:grid; align-items:start; grid-template-columns:auto minmax(0,1fr); gap:.8rem; padding:.85rem 0 }
+    #events li + li { border-top:1px solid var(--line) }
+    .badge { display:inline-block; font-size:.86rem; font-weight:700; padding:.23rem .52rem; border-radius:.5rem; background:var(--muted); color:var(--sub) }
+    .request { background:var(--tint); color:var(--accent) }
+    .prohibit { background:var(--warm); color:var(--stop) }
+    .quote { font-size:1.15rem; line-height:1.7; font-weight:610; white-space:pre-wrap; word-break:normal; unicode-bidi:plaintext }
+    mark { color:var(--ink); background:none }
+    mark.route { background:var(--tint); color:var(--accent); border-bottom:2px solid var(--accent); border-radius:.2rem }
+    mark.predicate { text-decoration:underline dashed var(--sub); text-decoration-thickness:2px; text-underline-offset:.27em }
+    .detail { color:var(--sub); font-size:.875rem; margin-top:.4rem; font-variant-numeric:tabular-nums }
+    details { border-top:1px solid var(--line) }
+    summary { list-style:none; padding:1.05rem clamp(1rem,2.7vw,2rem); border-radius:0 0 1.4rem 1.4rem }
+    summary::-webkit-details-marker { display:none }
+    summary svg:last-child { margin-left:auto }
+    details[open] summary svg:last-child { transform:rotate(180deg) }
+    .developer { padding:0 clamp(1rem,2.7vw,2rem) 1.3rem }
+    pre { padding:1rem; max-height:25rem; border-radius:.8rem; background:var(--muted); font: .9rem/1.55 var(--mono); white-space:pre-wrap; overflow:auto; margin-top:.8rem }
+    .foot { align-items:flex-start; margin:1.3rem .2rem 0; line-height:1.65 }
+    .foot svg { margin-top:.12rem }
+    .fallback { padding:1rem; color:var(--stop) }
+    @media (hover:hover) {
+      button:not(:disabled):not([aria-pressed=true]):hover, summary:hover { color:var(--accent); background:var(--tint) }
+    }
+    @media (max-width:54rem) {
+      .intro svg { display:none }
+      .split { display:block }
+      .result { border-top:1px solid var(--line); border-left:none }
+      textarea { min-height:6.5rem; font-size:1.125rem }
+      .modes { margin:.75rem 0 }
+      .intro { padding:1.65rem 0 1.35rem }
+      .intro p { font-size:1rem }
+      .small { margin-top:0 }
+    }
+    @media (max-width:34rem) {
+      body { padding-inline:.85rem }
+      header { min-height:3.85rem }
+      .brand span { display:none }
+      .legend { gap:.45rem .65rem }
+      #events li { gap:.55rem }
+      .modes button { font-size:.875rem }
+      .answer { padding:1rem 0 }
+      .local, .legend { font-size:.8125rem }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      button, summary { transition:color .16s, background-color .16s }
+      summary svg:last-child { transition:transform .16s }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 18Q18-3 34 18Q18 39 2 18Z" stroke-width="3.4"/><circle cx="21.5" cy="18" r="6.1" fill="currentColor" stroke="none"/></svg>
+      곁눈<span>ENGINE</span>
+    </div>
+    <div class="local">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M9 10l2 2 4-4"/></svg>
+      이 기기에서만 분석
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <h1>어디로 연락하라는 말일까요?</h1>
+        <p>두 예문을 번갈아 보세요. 같은 단어로도 요청과 금지의 대상이 바뀌어요.</p>
+      </div>
+      <svg viewBox="0 0 202 86" stroke-width="3" aria-hidden="true">
+        <path d="M14 60h41c38 0 40-36 76-36h47m-12-11 12 11-12 11"/>
+        <path d="M14 24h39c36 0 42 36 78 36h29" stroke="var(--sub)" stroke-dasharray="4 7"/>
+        <circle cx="13" cy="24" r="6" fill="var(--bg)" stroke="var(--sub)"/>
+        <circle cx="13" cy="60" r="6" fill="currentColor"/>
+        <path d="M170 53l14 14m0-14-14 14" stroke="var(--stop)"/>
+      </svg>
+    </div>
+    <p class="fallback" id="fallback">분석기를 불러오고 있어요. 이 문구가 계속 보이면 배포용 단일 파일 demo.html을 열어 주세요.</p>
+    <div class="workbench" id="app" hidden>
+      <div class="split">
+        <section class="editor" aria-labelledby="prompt">
+          <h2 id="prompt"><label for="text">시험할 문장</label></h2>
+          <div class="modes" role="group" aria-label="예문 전환 또는 직접 입력">
+            <button type="button" aria-pressed="true">새 번호로</button>
+            <button type="button" aria-pressed="false">기존 번호로</button>
+            <button type="button" aria-pressed="false">직접 입력</button>
+          </div>
+          <textarea id="text" rows="3" autocomplete="off" autocorrect="off" autocapitalize="off"
+            spellcheck="false" aria-describedby="counter tip" placeholder="연습할 문장을 적어 주세요."></textarea>
+          <div class="meta"><span id="counter"></span><button type="button" id="clear">지우기</button></div>
+          <p id="tip" class="small">글을 고치면 바로 분석해요. 실제 번호나 이름은 넣지 마세요.</p>
+        </section>
+        <section class="result" aria-labelledby="out">
+          <div class="row"><h2 id="out">분석 결과</h2><span class="key" id="intent"></span></div>
+          <div class="answer" role="status" aria-atomic="true">
+            <h3 id="headline"></h3><p id="explain"></p>
+            <p id="conflict" hidden>서로 다른 방향의 요청이 섞여 있어요. 각 구절을 따로 확인하세요.</p>
+          </div>
+          <div id="evidence">
+            <div class="legend"><b>구절별 근거</b><span>연락 경로</span><span>행동·조건</span></div>
+            <ol id="events"></ol>
+          </div>
+        </section>
+      </div>
+      <details id="json">
+        <summary>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6-5 6 5 6m12-12 5 6-5 6m-4-15-4 18"/></svg>
+          개발자용 JSON 보기
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="developer">
+          <p class="small">범위는 원문 첫 위치를 0으로 세는 UTF-16 단위예요. 시작 위치를 포함하고 끝 위치는 제외해요.</p>
+          <pre id="raw" tabindex="0" aria-label="엔진이 반환한 분석 결과"></pre>
+        </div>
+      </details>
+    </div>
+    <p class="foot">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.1"/></svg>
+      문장의 표현만 분석해요. 발신자의 신원이나 사기 여부는 판단할 수 없어요.
+    </p>
+  </main>
+  <script type="module">
+import { analyzeContact } from '../src/index.js';
+(() => {
+  const get = id => document.getElementById(id);
+  const editor = get('text');
+  const modes = [...document.querySelectorAll('.modes button')];
+  const examples = [
+    '새 번호로 연락하고 기존 번호로는 연락하지 마세요.',
+    '기존 번호로 연락하고 새 번호로는 연락하지 마세요.'
+  ];
+  const labels = {
+    switch: ['연락 경로를 바꿔 달라는 요청', '다른 번호나 채널을 쓰라는 표현을 찾았어요.'],
+    keep: ['기존 경로를 쓰라는 요청', '원래 쓰던 연락 경로를 유지하라는 표현을 찾았어요.'],
+    reject: ['경로 사용을 말리는 표현', '어떤 행동을 하지 말라고 했는지 살펴보세요.'],
+    mention: ['연락 경로에 대한 언급', '경로를 바꾸라는 직접적인 요청은 뚜렷하지 않아요.'],
+    unclear: ['방향을 정하기 어려워요', '어떤 경로를 쓰라는 뜻인지 앞뒤 문장을 더 살펴보세요.'],
+    none: ['연락 경로 단서를 찾지 못했어요', '연락할 곳과 행동을 함께 적거나 다른 예문을 골라 보세요.']
+  };
+  const stance = {request:'요청', prohibit:'금지', describe:'설명', unclear:'불명확'};
+  const action = {contact:'연락', save:'저장', move:'이동', remove:'삭제', verify:'확인', mention:'언급'};
+  const kind = {known:'기존 ', alternate:'다른 ', unspecified:''};
+  const channel = {phone:'전화번호', chat:'대화방·메신저', email:'이메일', contact:'연락처'};
+  const endpoint = route => kind[route.kind] + channel[route.channel];
+  let draft = '';
+
+  function select(index) {
+    modes.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+  }
+
+  function line(tag, css, text) {
+    const node = document.createElement(tag);
+    node.className = css;
+    node.textContent = text;
+    return node;
+  }
+
+  // Split at every returned boundary. An overlap gets both marks; no normalized offsets.
+  function evidence(text, event, nearby) {
+    const item = document.createElement('li');
+    const body = document.createElement('div');
+    const quote = line('p', 'quote', '');
+    const routes = [event.source?.span, event.target.span].filter(Boolean);
+    const predicates = [event.verb, event.operator].filter(Boolean);
+    const spans = [...routes, ...predicates];
+    const edges = [...new Set(spans.flatMap(span => [span.start, span.end]))].sort((a,b) => a-b);
+    const from = edges[0], to = edges.at(-1);
+    for (let i=0; i+1 < edges.length; i++) {
+      const start = edges[i], end = edges[i+1];
+      const covers = span => span.start <= start && span.end >= end;
+      const classes = [];
+      if (routes.some(covers)) classes.push('route');
+      if (predicates.some(covers)) classes.push('predicate');
+      quote.append(line(classes.length ? 'mark' : 'span', classes.join(' '), text.slice(start, end)));
+    }
+    // A matched stem may end mid-word. Include the rest of its word as plain context.
+    const plain = text.slice(to, nearby).match(/^[가-힣]{0,12}[.,!?。！？]?(?=$|\s)/u)?.[0];
+    if (plain) quote.append(line('span', '', plain));
+    const route = event.source
+      ? endpoint(event.source) + ' → ' + endpoint(event.target)
+      : endpoint(event.target);
+    const detail = route + ' · ' + action[event.action] + ' · 근거 [' + from + ', ' + to + ')';
+    body.append(quote, line('p', 'detail', detail));
+    item.append(line('span', 'badge ' + event.stance, stance[event.stance]), body);
+    return item;
+  }
+
+  function render() {
+    const text = editor.value;
+    const over = text.length > 2048;
+    get('clear').disabled = text.length === 0;
+    get('counter').textContent = text.length.toLocaleString('ko-KR') + ' / 2,048 UTF-16';
+    editor.setAttribute('aria-invalid', String(over));
+    get('events').replaceChildren();
+    get('intent').textContent = '';
+    get('conflict').hidden = true;
+    get('evidence').hidden = true;
+    get('json').hidden = true;
+    get('raw').textContent = '';
+    function say(title, note) {
+      get('headline').textContent = title;
+      get('explain').textContent = note;
+    }
+    if (over) {
+      say('문장이 너무 길어요', '입력한 글을 UTF-16 기준 2,048단위 이내로 줄여 주세요.');
+      return;
+    }
+    if (!text.trim()) {
+      say('문장을 입력해 보세요', '예문을 고르거나 직접 입력하면 분석 결과가 여기에 나타나요.');
+      return;
+    }
+    try {
+      const result = analyzeContact(text);
+      const rows = result.events.map((event, i) => {
+        const next = result.events[i + 1];
+        const nearby = next?.source?.span.start ?? next?.target.span.start ?? text.length;
+        return evidence(text, event, nearby);
+      });
+      say(...labels[result.intent]);
+      get('intent').textContent = result.intent;
+      get('conflict').hidden = !result.conflict;
+      get('events').replaceChildren(...rows);
+      get('evidence').hidden = rows.length === 0;
+      get('raw').textContent = JSON.stringify(result, null, 2);
+      get('json').hidden = false;
+    } catch {
+      say('분석을 마치지 못했어요', '문장을 짧게 바꾸거나 예문을 다시 선택해 주세요.');
+    }
+  }
+
+  modes.forEach((button,index) => button.addEventListener('click', () => {
+    select(index);
+    editor.value = examples[index] ?? draft;
+    render();
+    if (index === 2) editor.focus();
+  }));
+  editor.addEventListener('input', event => {
+    select(2);
+    draft = editor.value;
+    if (!event.isComposing) render();
+  });
+  editor.addEventListener('compositionend', () => {
+    draft = editor.value;
+    render();
+  });
+  get('clear').addEventListener('click', () => {
+    draft = '';
+    modes[2].click();
+  });
+  editor.value = examples[0];
+  render();
+  get('app').hidden = false;
+  get('fallback').hidden = true;
+})();
+  </script>
+</body>
+</html>
