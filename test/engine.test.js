@@ -160,3 +160,15 @@ for (const [s, change] of [
   ["새 번호로 연락하고 주소록을 정리하세요.", true],
 ])
   test("discourse / " + s, () => assert.equal(analyze(s).requestsChange, change));
+
+for (const [s, change] of [
+  ["기존 게시판 대신 쪽지로 참석 여부를 알려 주세요.", true],
+  ["새 이메일 주소 대신 이 메일에 회신해 주세요.", false],
+  ["이 주소로 물건을 보내 주세요.", false],
+  ["새 계정 말고 원래 쓰던 걸로 연락해.", false],
+  ["이 계정에 사진을 올리지 마세요.", false],
+  ["휴대폰은 그대로예요. 연락처는 고쳐 적어 뒀어요.", false],
+  ["전화는 끊고 문자로 얘기하자.", true],
+  ["새 계정은 로그아웃했어요.", false],
+])
+  test("channel / " + s, () => assert.equal(analyze(s).requestsChange, change));
