@@ -1,0 +1,106 @@
+{
+  "hashes": {
+    "field-kr": "3bf726ca1e98d7256ad7136d87e0cef12d95fd67a90442ee7f78e04eba02204b",
+    "field-notice": "621f6d0662857d8e6212ed44720d3e9fa59256148c116ff942d9d493c98acf1e"
+  },
+  "implementation": "88cb48e868613abed67c7f3219dfcc3129c6306a764bdb5663f6ac2eb896169c",
+  "sources": 32,
+  "bySet": {
+    "field-kr": {
+      "rows": 21,
+      "v010": {
+        "tp": 8,
+        "fn": 2,
+        "fp": 1,
+        "tn": 10,
+        "correct": 18,
+        "precision": 0.8889,
+        "recall": 0.8,
+        "f1": 0.8421,
+        "errors": [
+          "K03",
+          "K09",
+          "K12"
+        ]
+      },
+      "engine": {
+        "tp": 10,
+        "fn": 0,
+        "fp": 0,
+        "tn": 11,
+        "correct": 21,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "errors": []
+      }
+    },
+    "field-notice": {
+      "rows": 20,
+      "v010": {
+        "tp": 6,
+        "fn": 6,
+        "fp": 1,
+        "tn": 7,
+        "correct": 13,
+        "precision": 0.8571,
+        "recall": 0.5,
+        "f1": 0.6316,
+        "errors": [
+          "N05",
+          "N06",
+          "N14",
+          "N15",
+          "N17",
+          "N19",
+          "N20"
+        ]
+      },
+      "engine": {
+        "tp": 12,
+        "fn": 0,
+        "fp": 0,
+        "tn": 8,
+        "correct": 20,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "errors": []
+      }
+    }
+  },
+  "rows": 41,
+  "v010": {
+    "tp": 14,
+    "fn": 8,
+    "fp": 2,
+    "tn": 17,
+    "correct": 31,
+    "precision": 0.875,
+    "recall": 0.6364,
+    "f1": 0.7368,
+    "errors": [
+      "K03",
+      "K09",
+      "K12",
+      "N05",
+      "N06",
+      "N14",
+      "N15",
+      "N17",
+      "N19",
+      "N20"
+    ]
+  },
+  "engine": {
+    "tp": 22,
+    "fn": 0,
+    "fp": 0,
+    "tn": 19,
+    "correct": 41,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1,
+    "errors": []
+  }
+}
