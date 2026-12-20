@@ -1,0 +1,87 @@
+{
+  "hashes": {
+    "field-overseas": "027aa1ead3d720931c17a769ccaf826c8761167fb5091c15f0da107f1c31b4be"
+  },
+  "implementation": "88cb48e868613abed67c7f3219dfcc3129c6306a764bdb5663f6ac2eb896169c",
+  "sources": 16,
+  "bySet": {
+    "field-overseas": {
+      "rows": 20,
+      "v010": {
+        "tp": 6,
+        "fn": 4,
+        "fp": 3,
+        "tn": 7,
+        "correct": 13,
+        "precision": 0.6667,
+        "recall": 0.6,
+        "f1": 0.6316,
+        "errors": [
+          "F01",
+          "F03",
+          "F06",
+          "F10",
+          "F14",
+          "F19",
+          "F20"
+        ]
+      },
+      "engine": {
+        "tp": 6,
+        "fn": 4,
+        "fp": 2,
+        "tn": 8,
+        "correct": 14,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6667,
+        "errors": [
+          "F01",
+          "F03",
+          "F06",
+          "F10",
+          "F14",
+          "F20"
+        ]
+      }
+    }
+  },
+  "rows": 20,
+  "v010": {
+    "tp": 6,
+    "fn": 4,
+    "fp": 3,
+    "tn": 7,
+    "correct": 13,
+    "precision": 0.6667,
+    "recall": 0.6,
+    "f1": 0.6316,
+    "errors": [
+      "F01",
+      "F03",
+      "F06",
+      "F10",
+      "F14",
+      "F19",
+      "F20"
+    ]
+  },
+  "engine": {
+    "tp": 6,
+    "fn": 4,
+    "fp": 2,
+    "tn": 8,
+    "correct": 14,
+    "precision": 0.75,
+    "recall": 0.6,
+    "f1": 0.6667,
+    "errors": [
+      "F01",
+      "F03",
+      "F06",
+      "F10",
+      "F14",
+      "F20"
+    ]
+  }
+}

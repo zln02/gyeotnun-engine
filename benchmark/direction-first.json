@@ -1,0 +1,89 @@
+{
+  "hashes": {
+    "direction-v2": "36c646908f4354573a306ac69cc0b38b9915aa1838d696cb2fcf1c6b52778353"
+  },
+  "implementation": "88cb48e868613abed67c7f3219dfcc3129c6306a764bdb5663f6ac2eb896169c",
+  "sources": 0,
+  "bySet": {
+    "direction-v2": {
+      "rows": 32,
+      "v010": {
+        "tp": 16,
+        "fn": 0,
+        "fp": 0,
+        "tn": 16,
+        "correct": 32,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "errors": [],
+        "pairs": 16,
+        "correctPairs": 16,
+        "exactEvidence": 30,
+        "exactPairs": 15,
+        "evidenceErrors": [
+          "D04a",
+          "D04b"
+        ]
+      },
+      "engine": {
+        "tp": 16,
+        "fn": 0,
+        "fp": 0,
+        "tn": 16,
+        "correct": 32,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "errors": [],
+        "pairs": 16,
+        "correctPairs": 16,
+        "exactEvidence": 30,
+        "exactPairs": 15,
+        "evidenceErrors": [
+          "D04a",
+          "D04b"
+        ]
+      }
+    }
+  },
+  "rows": 32,
+  "v010": {
+    "tp": 16,
+    "fn": 0,
+    "fp": 0,
+    "tn": 16,
+    "correct": 32,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1,
+    "errors": [],
+    "pairs": 16,
+    "correctPairs": 16,
+    "exactEvidence": 30,
+    "exactPairs": 15,
+    "evidenceErrors": [
+      "D04a",
+      "D04b"
+    ]
+  },
+  "engine": {
+    "tp": 16,
+    "fn": 0,
+    "fp": 0,
+    "tn": 16,
+    "correct": 32,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1,
+    "errors": [],
+    "pairs": 16,
+    "correctPairs": 16,
+    "exactEvidence": 30,
+    "exactPairs": 15,
+    "evidenceErrors": [
+      "D04a",
+      "D04b"
+    ]
+  }
+}

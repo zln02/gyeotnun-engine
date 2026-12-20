@@ -1,0 +1,258 @@
+[
+  {
+    "id": "D01a",
+    "pair": "D01",
+    "text": "다음부터는 기존 번호 대신 새 번호로 연락해 주세요.",
+    "expected": true,
+    "target": "새 번호",
+    "verb": "연락"
+  },
+  {
+    "id": "D01b",
+    "pair": "D01",
+    "text": "다음부터는 새 번호 대신 기존 번호로 연락해 주세요.",
+    "expected": false,
+    "target": "기존 번호",
+    "verb": "연락"
+  },
+  {
+    "id": "D02a",
+    "pair": "D02",
+    "text": "휴대폰 주소록에 원래 전화번호 말고 새 전화번호를 저장해 줘.",
+    "expected": true,
+    "target": "새 전화번호",
+    "verb": "저장"
+  },
+  {
+    "id": "D02b",
+    "pair": "D02",
+    "text": "휴대폰 주소록에 새 전화번호 말고 원래 전화번호를 저장해 줘.",
+    "expected": false,
+    "target": "원래 전화번호",
+    "verb": "저장"
+  },
+  {
+    "id": "D03a",
+    "pair": "D03",
+    "text": "기존 연락처는 쓰지 마시고 새 연락처로 전화해 주세요.",
+    "expected": true,
+    "target": "새 연락처",
+    "verb": "전화"
+  },
+  {
+    "id": "D03b",
+    "pair": "D03",
+    "text": "새 연락처는 쓰지 마시고 기존 연락처로 전화해 주세요.",
+    "expected": false,
+    "target": "기존 연락처",
+    "verb": "전화"
+  },
+  {
+    "id": "D04a",
+    "pair": "D04",
+    "text": "예전 번호로는 답하지 말고 바뀐 번호로 문자 보내 줘.",
+    "expected": true,
+    "target": "바뀐 번호",
+    "verb": "보내"
+  },
+  {
+    "id": "D04b",
+    "pair": "D04",
+    "text": "바뀐 번호로는 답하지 말고 예전 번호로 문자 보내 줘.",
+    "expected": false,
+    "target": "예전 번호",
+    "verb": "보내"
+  },
+  {
+    "id": "D05a",
+    "pair": "D05",
+    "text": "안내 문자는 기존 휴대폰 번호 대신 새 휴대폰 번호로 보내 주세요.",
+    "expected": true,
+    "target": "새 휴대폰 번호",
+    "verb": "보내"
+  },
+  {
+    "id": "D05b",
+    "pair": "D05",
+    "text": "안내 문자는 새 휴대폰 번호 대신 기존 휴대폰 번호로 보내 주세요.",
+    "expected": false,
+    "target": "기존 휴대폰 번호",
+    "verb": "보내"
+  },
+  {
+    "id": "D06a",
+    "pair": "D06",
+    "text": "주말 동안은 원래 번호 쓰지 말고 임시 번호로 연락 부탁해요.",
+    "expected": true,
+    "target": "임시 번호",
+    "verb": "연락"
+  },
+  {
+    "id": "D06b",
+    "pair": "D06",
+    "text": "주말 동안은 임시 번호 쓰지 말고 원래 번호로 연락 부탁해요.",
+    "expected": false,
+    "target": "원래 번호",
+    "verb": "연락"
+  },
+  {
+    "id": "D07a",
+    "pair": "D07",
+    "text": "기존 대화방 말고 새 대화방으로 들어와 주세요.",
+    "expected": true,
+    "target": "새 대화방",
+    "verb": "들어와"
+  },
+  {
+    "id": "D07b",
+    "pair": "D07",
+    "text": "새 대화방 말고 기존 대화방으로 들어와 주세요.",
+    "expected": false,
+    "target": "기존 대화방",
+    "verb": "들어와"
+  },
+  {
+    "id": "D08a",
+    "pair": "D08",
+    "text": "모임 얘기는 원래 채팅방 대신 새 채팅방으로 옮겨 주세요.",
+    "expected": true,
+    "target": "새 채팅방",
+    "verb": "옮겨"
+  },
+  {
+    "id": "D08b",
+    "pair": "D08",
+    "text": "모임 얘기는 새 채팅방 대신 원래 채팅방으로 옮겨 주세요.",
+    "expected": false,
+    "target": "원래 채팅방",
+    "verb": "옮겨"
+  },
+  {
+    "id": "D09a",
+    "pair": "D09",
+    "text": "기존 단톡방에는 올리지 말고 새 단톡방에 사진을 보내 줘.",
+    "expected": true,
+    "target": "새 단톡방",
+    "verb": "보내"
+  },
+  {
+    "id": "D09b",
+    "pair": "D09",
+    "text": "새 단톡방에는 올리지 말고 기존 단톡방에 사진을 보내 줘.",
+    "expected": false,
+    "target": "기존 단톡방",
+    "verb": "보내"
+  },
+  {
+    "id": "D10a",
+    "pair": "D10",
+    "text": "문의할 때는 기존 채널 말고 새 채널로 연락하세요.",
+    "expected": true,
+    "target": "새 채널",
+    "verb": "연락"
+  },
+  {
+    "id": "D10b",
+    "pair": "D10",
+    "text": "문의할 때는 새 채널 말고 기존 채널로 연락하세요.",
+    "expected": false,
+    "target": "기존 채널",
+    "verb": "연락"
+  },
+  {
+    "id": "D11a",
+    "pair": "D11",
+    "text": "기존 카톡 아이디 대신 새 카톡 아이디를 친구로 추가해 주세요.",
+    "expected": true,
+    "target": "새 카톡 아이디",
+    "verb": "추가"
+  },
+  {
+    "id": "D11b",
+    "pair": "D11",
+    "text": "새 카톡 아이디 대신 기존 카톡 아이디를 친구로 추가해 주세요.",
+    "expected": false,
+    "target": "기존 카톡 아이디",
+    "verb": "추가"
+  },
+  {
+    "id": "D12a",
+    "pair": "D12",
+    "text": "견적서는 기존 메일 주소를 제외하고 새 메일 주소로만 보내 주세요.",
+    "expected": true,
+    "target": "새 메일 주소",
+    "verb": "보내"
+  },
+  {
+    "id": "D12b",
+    "pair": "D12",
+    "text": "견적서는 새 메일 주소를 제외하고 기존 메일 주소로만 보내 주세요.",
+    "expected": false,
+    "target": "기존 메일 주소",
+    "verb": "보내"
+  },
+  {
+    "id": "D13a",
+    "pair": "D13",
+    "text": "원래 이메일 주소로는 답장하지 말고 새 이메일 주소로 회신해 주시겠어요?",
+    "expected": true,
+    "target": "새 이메일 주소",
+    "verb": "회신"
+  },
+  {
+    "id": "D13b",
+    "pair": "D13",
+    "text": "새 이메일 주소로는 답장하지 말고 원래 이메일 주소로 회신해 주시겠어요?",
+    "expected": false,
+    "target": "원래 이메일 주소",
+    "verb": "회신"
+  },
+  {
+    "id": "D14a",
+    "pair": "D14",
+    "text": "회의 참석 여부는 기존 메일 말고 새 메일로 답장해 주세요.",
+    "expected": true,
+    "target": "새 메일",
+    "verb": "답장"
+  },
+  {
+    "id": "D14b",
+    "pair": "D14",
+    "text": "회의 참석 여부는 새 메일 말고 기존 메일로 답장해 주세요.",
+    "expected": false,
+    "target": "기존 메일",
+    "verb": "답장"
+  },
+  {
+    "id": "D15a",
+    "pair": "D15",
+    "text": "받는 사람 목록에는 기존 이메일 대신 새 이메일을 등록해 주세요.",
+    "expected": true,
+    "target": "새 이메일",
+    "verb": "등록"
+  },
+  {
+    "id": "D15b",
+    "pair": "D15",
+    "text": "받는 사람 목록에는 새 이메일 대신 기존 이메일을 등록해 주세요.",
+    "expected": false,
+    "target": "기존 이메일",
+    "verb": "등록"
+  },
+  {
+    "id": "D16a",
+    "pair": "D16",
+    "text": "기존 이메일 주소는 쓰지 마시고 변경된 이메일 주소로 자료를 보내 주십시오.",
+    "expected": true,
+    "target": "변경된 이메일 주소",
+    "verb": "보내"
+  },
+  {
+    "id": "D16b",
+    "pair": "D16",
+    "text": "변경된 이메일 주소는 쓰지 마시고 기존 이메일 주소로 자료를 보내 주십시오.",
+    "expected": false,
+    "target": "기존 이메일 주소",
+    "verb": "보내"
+  }
+]
