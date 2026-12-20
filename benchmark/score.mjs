@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { strict as assert } from "node:assert";
 import { analyzeContact } from "../src/index.js";
 const filename = process.argv[2] ?? "pairs";
-if (!["pairs", "hold"].includes(filename)) throw Error("Use pairs or hold");
+if (!["pairs", "hold", "confirm"].includes(filename)) throw Error("Use pairs, hold or confirm");
 const file = (name) => new URL(name, import.meta.url);
 const data = (name) => JSON.parse(readFileSync(file(name + ".json")));
 const hash = (path) =>
@@ -20,7 +20,12 @@ const compact = (s) =>
     .normalize("NFKC")
     .toLowerCase()
     .replace(/[\p{P}\s\p{Cf}]/gu, "");
-const prior = ["hold"].includes(filename) ? data("pairs") : [];
+const prior =
+  filename === "confirm"
+    ? [...data("pairs"), ...data("hold")]
+    : filename === "hold"
+      ? data("pairs")
+      : [];
 const excluded = new Set(prior.map((x) => compact(x.text)));
 if (existsSync(file("train.json"))) for (const x of data("train")) excluded.add(compact(x.text));
 const ids = new Set();

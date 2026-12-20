@@ -139,3 +139,24 @@ for (const [s, expected] of [
   ["새 대화방은 그대로 두고 기존 방에 답장해 줘.", false],
 ])
   test("scope / " + s, () => assert.equal(analyze(s).requestsChange, expected));
+
+test("an explicit cancellation applies only to the prior request", () => {
+  const s = "새 번호로 연락하세요. 그건 취소야. 기존 번호로 해 줘.";
+  const r = analyze(s);
+  assert.equal(r.intent, "keep");
+  assert.equal(r.events[0].stance, "describe");
+  const { start, end } = r.events[0].operator;
+  assert(s.slice(start, end).includes("취소"));
+});
+for (const [s, change] of [
+  ["공지 게시판 말고 쪽지로 넘어가자.", true],
+  ["쪽지로 넘어가지 말고 여기 댓글로 계속하자.", false],
+  ["개인 채팅 대신 여기 게시판으로 부탁해요.", false],
+  ["동호회 방을 따로 열었어. 거기 들어와.", true],
+  ["동호회 방을 따로 열었어. 그냥 알려 주는 거야.", false],
+  ["회의 끝나면 전화해 줘. 바뀐 연락처로!", true],
+  ["기존 메신저 말고 새 채팅으로 하자.", true],
+  ["새 번호로 보내 주실 필요 없어요.", false],
+  ["새 번호로 연락하고 주소록을 정리하세요.", true],
+])
+  test("discourse / " + s, () => assert.equal(analyze(s).requestsChange, change));
