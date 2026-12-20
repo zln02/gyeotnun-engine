@@ -224,6 +224,11 @@ function normalize(input) {
     }
     value += part;
   }
+  // Keep dots inside mailboxes within their clause. Length and offsets stay unchanged.
+  if (value.includes("@"))
+    value = value.replace(/[a-z0-9_+.-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+/g, (mail) =>
+      mail.replaceAll(".", "_"),
+    );
   return { value, span: (i, len) => ({ start: start[i], end: end[i + len - 1] }) };
 }
 
@@ -236,7 +241,7 @@ const channels = [
   ],
   [
     "chat",
-    /(?:카카오톡|카톡|단톡|오픈채팅|메신저|채팅|대화|단체|그룹|상담채팅|개인톡|톡)(?:채팅방|대화방|단체방|계정|아이디|채널|방)?|일대일(?:채팅|대화)?|(?:프로젝트|공지|업무|상담|교육|팀)채널|(?:준비|업무|소통|회의|모임|공지)방|공지게시판|게시판|댓글|쪽지|디엠|dm|텔레그램|왓츠앱|whatsapp|라인|채널|방(?!식|문|향|금|지|학|법|송|어|이름)/,
+    /(?:카카오톡|카톡|단톡|오픈채팅|메신저|채팅|대화|단체|그룹|상담채팅|개인톡|톡)(?:채팅방|대화방|단체방|계정|아이디|채널|방)?|일대일(?:문의게시판|문의|채팅|대화)?|1:1문의(?:게시판)?|(?:질문|고객|상담|문의)게시판|카카오상담채널|(?:프로젝트|공지|업무|상담|교육|팀)채널|(?:준비|업무|소통|회의|모임|공지)방|공지게시판|게시판|댓글|쪽지|디엠|dm|텔레그램|왓츠앱|whatsapp|라인|채널|방(?!식|문|향|금|지|학|법|송|어|이름)/,
   ],
   ["email", /(?:이메일|메일|e-?mail)(?:주소|계정)?/],
   ["contact", /팩스|fax|주소(?!록)|문의처|연락처|연락수단|연락망|아이디|계정/],
@@ -331,8 +336,25 @@ function parseRoutes(s, offset, span, context) {
       /^(?:로|으로)(?:하던|나누던|하던데|하던거|주고받던).{0,12}(?:메신저|채팅|전화|톡|문자|메일|댓글|쪽지|대화방)/u.test(
         after,
       );
-    const isGoal = destinationParticle.test(after);
+    const complement = after.replace(
+      /^[([]?(?:\[(?:메일|번호|연락처|주소)\]|[a-z0-9_+.-]+@[a-z0-9_-]+|[0-9][0-9-]{6,16})[)\]]?/,
+      "",
+    );
+    const isGoal = destinationParticle.test(complement);
+    // A closed or unavailable channel licenses a replacement in the adjacent
+    // sentence only if that sentence actually names and asks to use a channel.
+    const unavailable =
+      /(?:전화|통화|전화상담|유선|콜센터|팩스).{0,25}(?:중단|받기어려|어렵|종료|일시정지|대신|운영하지않|불가|까지만|쉽니다|제한|폐지|연결되지않)/.test(
+        context,
+      );
+    const redirected =
+      channel !== "phone" &&
+      (isGoal || /^(?:을|를|이나|나)/.test(complement)) &&
+      /(?:문의|회신|연락|이용|사용|접수|남겨|보내|신청)/.test(after) &&
+      (unavailable || /(?:전화|문자|통화|유선|전화상담)(?:대신|말고|보다는?)[,，]?$/.test(before));
+
     const mediumChange =
+      redirected ||
       (channel === "chat" &&
         isGoal &&
         /(?:상담|채널|채팅|카톡|메일|대화|문의|톡).{0,15}(?:통합|일원화|전환|로변경)/.test(context) &&
@@ -344,11 +366,13 @@ function parseRoutes(s, offset, span, context) {
         ) ||
           /^(?:로|으로)(?:마저|따로|이어서)/.test(after)));
     const replaced =
-      /^(?:가|이|을|를)?(?:바뀌|바꼈|바꿨|바꾸|변경|교체|달라졌|새로(?:받|만들|발급|개통|신청|얻|생겼|땄))/u.test(
+      /^(?:가|이|을|를|도)?(?:둘다|모두|다|전부)?(?:바뀌|바꼈|바꿨|바꾸|변경|교체|달라졌|새로(?:받|만들|발급|개통|신청|얻|생겼|땄))/u.test(
         after,
       );
     const pointed = /^(?:이|가)?(?:말고|대신|아니라|아닌)/.test(after);
-    const friend = channel === "chat" && /^(?:에|에서)?(?:친구|친추)(?:로)?(?:추가|등록|넣)/.test(after);
+    const friend =
+      channel === "chat" &&
+      /^(?:에|에서)?(?:친구|친추)(?:로)?(?:다시|새로|좀|바로)?(?:추가|등록|넣)/.test(after);
     const last = nodes.at(-1);
     // An address book is a container for the number, not a competing destination.
     if (
@@ -360,6 +384,7 @@ function parseRoutes(s, offset, span, context) {
       continue;
     if (
       weak &&
+      !mediumChange &&
       !friend &&
       !replaced &&
       !isGoal &&
@@ -466,12 +491,13 @@ function classify(tail, act, before) {
   const evidence = (stance, hit) => ({ stance, hit });
   // Distinguish a live request from a quoted instruction being edited, refused or discussed.
   const unrelated =
-    /(?:바꾸|변경하|수정하|등록하|사용하)기(?:가|는)?(?:어렵|어려|힘들|힘드|불가능)|(?:변경|수정|등록)(?:하실|할)수없(?:으면|다면|는경우)|(?:참고|유의|확인)(?:만)?부탁|(?:금액|돈|현금|송금액|대금|비용|생활비|급여|상품권)(?:을|를|만|좀|도|부터|먼저|대신|빨리|다시){0,4}보내/u.exec(
+    /(?:바뀐|변경된|변경하신|달라진)(?:분|사람|회원|고객)(?:들)?(?:께서|은|이|만|에게)|보내드릴수없|보내드립|(?:달라졌|바뀌었|변경됐)(?:거나|다면).{0,18}(?:없|불가)|(?:바꾸|변경하|수정하|등록하|사용하)기(?:가|는)?(?:어렵|어려|힘들|힘드|불가능)|(?:변경|수정|등록)(?:하실|할)수없(?:으면|다면|는경우)|(?:참고|유의|확인)(?:만)?부탁|(?:금액|돈|현금|송금액|대금|비용|생활비|급여|상품권)(?:을|를|만|좀|도|부터|먼저|대신|빨리|다시){0,4}보내/u.exec(
       tail,
     );
   if (
     unrelated &&
     (!act ||
+      /(?:바뀐|변경된|변경하신|달라진)(?:분|사람|회원|고객)/.test(unrelated[0]) ||
       act.pos >= unrelated.index ||
       (act.action === "move" && /^(?:가|이|을|를)?(?:바꿨|바꾸|변경|교체)/.test(tail)))
   )
@@ -511,6 +537,9 @@ function classify(tail, act, before) {
   if (act && polite) return evidence("request", polite);
   const done = completed.exec(tail);
   const want =
+    /(?:등록|저장|추가|옮겨|지워)(?:해)?(?:놓고|두고|하고|한뒤|해서).{0,12}(?:지워|삭제해|버려|없애|폐기해|전화해|연락해)$/.exec(
+      tail,
+    ) ??
     request.exec(tail) ??
     /(?:가자|해둬|해놔|옮겨줘|써줘|써주|고쳐|고치|합시다|보시죠|옮길까|가요|하자|부탁|이어갈까요)/u.exec(
       tail,
@@ -587,6 +616,21 @@ function resolveLocal(s, nodes, prior, following, offset, span) {
         s,
       );
     if (address) add(address, "alternate", "email");
+  }
+  const namedMessenger = /(?:카카오톡|카톡|텔레그램|메신저|왓츠앱|라인|whatsapp)(?=(?:으로|로|에))/.exec(
+    s,
+  );
+  if (
+    namedMessenger &&
+    /(?:글|문자|답장|메시지|쪽지|연락|대화|친구)/.test(s) &&
+    /^(?:그게|내|이게|내가쓰는)?(?:새|바뀐|새로운)(?:전화)?번호(?:야|입니다|예요|이야)$/.test(following)
+  ) {
+    if (!nodes.length) add(namedMessenger, "alternate", "chat");
+    else if (nodes.length === 1 && s.slice(nodes[0].idx, nodes[0].stop).startsWith("지금")) {
+      nodes[0].kind = "alternate";
+      nodes[0].idx = namedMessenger.index;
+      nodes[0].span = span(offset + namedMessenger.index, namedMessenger[0].length);
+    }
   }
   const explicit =
     /^(?:그게|그건|이게|바로그게|그쪽이|그곳이|그번호가|그쪽은|그게바로|(?:내가|제가|저희가))((?:새(?:로(?:쓰는|만든|받은)?|로운)?|바뀐|기존|예전|원래)(?:전화번호|번호|연락처|메일주소|메일|대화방|채팅방|채널))(?:야|예요|에요|입니다|이야|말이야|말이에요|맞아|맞습니다)$/u.exec(
@@ -773,6 +817,32 @@ function extractClause(s, offset, span, carry, events, prior, following) {
     };
     nodes.push(node);
     carry = node;
+  }
+  // A single intervening retirement of the old route can preserve the new
+  // destination. It never carries a third time or through an unrelated sentence.
+  if (
+    !nodes.length &&
+    carry?.kind === "alternate" &&
+    /^(?:전|기존|옛|이전|예전|원래)(?:번호|연락처|메일|것|거|건)(?:은|는|을|를)?(?:지워|삭제|버려|없애|폐기)/.test(
+      s,
+    ) &&
+    /^(?:카카오톡|카톡|텔레그램|메신저|왓츠앱|라인|whatsapp)(?:으로|로|에)/.test(following)
+  )
+    return carry;
+  if (!nodes.length && carry?.kind === "alternate") {
+    const messenger = /^(?:카카오톡|카톡|텔레그램|메신저|왓츠앱|라인|whatsapp)(?=(?:으로|로|에))/.exec(
+      s,
+    );
+    const ref = /^(?:이건|이게|이걸|이것|이거)(?=.{0,18}(?:등록|추가|저장|연락|바꿔|답장))/.exec(s);
+    const match = messenger ?? ref;
+    if (match)
+      nodes.push({
+        kind: "alternate",
+        channel: messenger ? "chat" : carry.channel,
+        idx: 0,
+        stop: match[0].length,
+        span: span(offset, match[0].length),
+      });
   }
   const referent = carry ?? prior?.referent;
   if ((!nodes.length || room) && referent) {

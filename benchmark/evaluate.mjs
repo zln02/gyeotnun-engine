@@ -31,7 +31,9 @@ const ids = new Set(),
   data = [],
   hashes = {};
 for (const set of sets) {
-  assert(/^(field-(kr|notice|followup|overseas|fresh)|direction-v2)$/.test(set));
+  assert(
+    /^(field-(kr|notice|followup|overseas|fresh|reserve-kr|reserve-notice)|direction-v2)$/.test(set),
+  );
   const bytes = read(set + ".json");
   hashes[set] = sha(bytes);
   const rows = JSON.parse(bytes);

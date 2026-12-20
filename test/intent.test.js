@@ -81,3 +81,21 @@ test("international public scenarios, rewritten in Korean for development", () =
   ])
     assert.equal(analyze(t).requestsChange, true, t);
 });
+
+test("a suspended channel supplies context but never overrides an explicit existing address", () => {
+  const s = "전화 상담을 잠시 중단합니다. 메일 help@example.invalid로 문의해 주세요.";
+  const r = analyze(s);
+  assert(r.requestsChange);
+  assert.doesNotMatch(JSON.stringify(r), /help|example|invalid/);
+  assert.equal(analyze("메일 help@example.invalid로 문의해 주세요.").requestsChange, false);
+  assert.equal(analyze("전화 상담을 잠시 중단합니다. 기존 메일로 문의해 주세요.").intent, "keep");
+  assert.equal(analyze("전화 대신 이메일로 문의해 주세요.").intent, "switch");
+});
+test("realistic length and repeated input remain bounded", () => {
+  for (const unit of ["가", "🙂", "번호", "새 번호로 전화.", "e.x-a_m", "문자 친구 등록", "𝄞."]) {
+    const input = unit.repeat(Math.ceil(2048 / unit.length)).slice(0, 2048);
+    const first = analyze(input);
+    assert.deepEqual(first, cjs.analyzeContact(input));
+    for (const event of first.events) assert(event.target.span.end <= input.length);
+  }
+});
