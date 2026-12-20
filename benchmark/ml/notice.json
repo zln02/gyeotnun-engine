@@ -1,0 +1,200 @@
+[
+  {
+    "id": "B01",
+    "text": "등록해 놓은 발신번호가 이미 한도를 넘었으면 새 번호를 더 등록할 수 없습니다. 추가 인증 문자는 회원 정보에 기재된 휴대폰 번호로 갑니다.",
+    "expected": false,
+    "url": "https://www.messageme.co.kr/new/info/notice/view/61",
+    "title": "발신번호 등록 절차 및 인증 요건 변경 안내",
+    "basis": "문자 발송 업체가 신규 번호 등록을 제한하는 조건과 기존 휴대전화로 인증하는 방식을 알렸다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B02",
+    "text": "사내 자료는 공개 댓글에 올리는 대신 이메일이나 비공개 문의로 전달해 주세요. 어디까지 공개해도 되는지도 상담할 때 알려주세요.",
+    "expected": true,
+    "url": "https://nowmap.co.kr/nowmap-custom-map-guide.html",
+    "title": "맞춤지도 제작 의뢰 시 내부 자료 전달 방법",
+    "basis": "지도 제작업체에서 내부 자료에 한해 공개 댓글을 피해 별도의 비공개 통로로 보내 달라고 요청했다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B03",
+    "text": "알뜰폰으로 갈아타면 번호도 바뀌나요? 번호이동으로 가입하시면 통신사만 바뀌고 쓰던 번호는 유지됩니다. 새 번호를 발급받는 건 신규가입이에요.",
+    "expected": false,
+    "url": "https://www.ktmmobile.com/tips.do?ntcartSeq=1886",
+    "title": "알뜰폰 가입 방식별 휴대전화 번호 안내",
+    "basis": "통신사의 설명 중 번호를 유지하는 가입 방식과 새 번호를 발급받는 가입 방식의 차이를 다뤘다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B04",
+    "text": "연구 진행 상황을 공유하고 미팅도 잡는 곳이 Slack입니다. 연구실에서 보내 드린 초대 링크로 워크스페이스에 가입해 주세요. 이왕이면 학교 메일로요.",
+    "expected": true,
+    "url": "https://manufuture.hanyang.ac.kr/guidebook/",
+    "title": "연구실 신규 구성원 소통 도구 이용 안내",
+    "basis": "연구실이 공동 소통 공간을 소개하고 신규 구성원에게 초대 링크를 통해 가입해 달라고 했다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B05",
+    "text": "신청 기간엔 문의 전화가 몰려 연결되지 않을 수 있으니 되도록 홈페이지 묻고 답하기 게시판을 이용 바랍니다.",
+    "expected": true,
+    "url": "https://www.swwu.ac.kr/download/1556000578025/index.html",
+    "title": "대학 장학금 신청 기간 중 문의 방법",
+    "basis": "장학금 모집 공고문은 통화 혼잡을 이유로 온라인 문의 창구 이용을 권한다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B06",
+    "text": "고객센터는 오전 9시부터 오후 6시까지 정상 운영합니다. 서버 점검 중 문의가 빠지지 않게 임시로 마련한 이메일 [메일]로도 문의하실 수 있습니다.",
+    "expected": false,
+    "url": "https://www.greatbooks.co.kr/customer/notice/2225?page=1",
+    "title": "점검 기간 중 고객센터와 임시 문의처 안내",
+    "basis": "출판사가 정상 영업 중인 고객센터와 함께 임시 메일 창구를 이용할 수 있다고 설명했다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B07",
+    "text": "학점봉사 신청은 마감됐고 취소에 대비해 예비 인원을 받습니다. 아래 연락처로 연락 남겨 주세요. 사무실 [번호] / 문자 [번호]",
+    "expected": false,
+    "url": "https://hannam.ac.kr/kor/community/community_01_1.html?pPostNo=162417",
+    "title": "박물관 학점봉사 모집 마감 및 대기자 접수",
+    "basis": "교내 박물관이 대기 신청 때 쓸 사무실과 문자 연락처를 병기했다. 기존 연락 경로를 바꾼다는 언급은 없다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B08",
+    "text": "전화 통화가 잘 안 될 수 있어요. 부재중이면 문자로 남겨 주시면 감사하겠습니다.",
+    "expected": true,
+    "url": "https://www.inlife.or.kr/bbs/board.do?bbsid=work&dat_seq=1803",
+    "title": "미화직 채용 공고 중 면접 연락 방법",
+    "basis": "채용 안내에서 통화가 되지 않을 때 문자 메시지를 남겨 달라고 요청했다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B09",
+    "text": "학기 말에 집으로 보내던 성적이수표는 더 이상 우편 발송하지 않습니다. 대신 이수 내역 확인 안내를 카카오 알림톡으로 보냅니다.",
+    "expected": false,
+    "url": "https://et.tu.ac.kr/ce/sub05_01.do?articleNo=64370&mode=view&title=%EC%84%B1%EC%A0%81%EC%9D%B4%EC%88%98%ED%91%9C+%EB%B0%9C%EC%86%A1+%EC%97%85%EB%AC%B4+%EB%B3%80%EA%B2%BD+%EC%8B%9C%ED%96%89+%EC%95%88%EB%82%B4",
+    "title": "학기별 성적이수표 발송 업무 변경 안내",
+    "basis": "학사 담당 부서에서 학생에게 전달하는 성적 확인 안내 방식을 변경했다. 학생에게 별도의 행동을 요구하지 않는다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B10",
+    "text": "온라인 주문과 배송은 일대일 문의함에서 답변드립니다. 비회원으로 주문하셨다면 게시판 대신 아래 메일로 문의 부탁드려요. [메일]",
+    "expected": true,
+    "url": "https://www.thegreatalfred.com/shipping.html",
+    "title": "온라인 주문 관련 비회원 문의 방법",
+    "basis": "온라인 매장의 기본 문의 방법에 예외가 있다. 비회원 주문자는 이메일로 연락하라고 안내한다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B11",
+    "text": "연락처, 이메일, 사진은 학사정보시스템의 개인정보 조회 화면에서 수정 가능합니다.",
+    "expected": false,
+    "url": "https://sau.ac.kr/sau/student/school_register.do",
+    "title": "학적부 정정 가능 항목 안내",
+    "basis": "대학이 개인 정보 항목 중 직접 고칠 수 있는 항목과 화면 위치를 안내한다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B12",
+    "text": "메신저나 소셜미디어로 문의해 오신 기존 고객님은 운영 종료 전까지 공식 창구로 이전해 주세요. 대시보드 티켓, 홈페이지 실시간 문의, 이메일 중 가급적 티켓을 이용 바랍니다.",
+    "expected": true,
+    "url": "https://packet.stream/ko/announcements/support-channel-consolidation",
+    "title": "일부 고객 문의 채널 제공 종료 안내",
+    "basis": "회사가 비공식 지원 창구를 단계적으로 닫으며 기존 이용자에게 공식 창구로 옮길 것을 요청했다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B13",
+    "text": "회원 정보에 등록한 주소가 서비스가 끝난 무료 메일 계정이라면 메일 주소 변경 요망. 잘못 입력한 주소도 고쳐 주세요.",
+    "expected": true,
+    "url": "https://help.dongascience.com/contents/view/204?page=83&per_page=1",
+    "title": "서비스를 중단한 무료 메일 계정 수정 안내",
+    "basis": "무료 메일 서비스 폐지와 주소 오기로 수신이 어려운 회원에게 등록 주소를 교체하거나 정정해 달라고 공지했다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B14",
+    "text": "쇼핑몰 종료 전 문의처는 마이페이지 일대일 문의와 고객센터입니다. 종료 후에는 고객센터 전화가 [번호]로 바뀌며 이메일은 이전과 동일합니다.",
+    "expected": false,
+    "url": "https://m.cjwellcare.com/board/free/list.html?board_no=1",
+    "title": "쇼핑몰 운영 종료 전후 문의처 안내",
+    "basis": "운영 종료 전과 후의 고객 지원 항목을 나열했다. 전화번호가 달라지고 이메일 주소는 같다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B15",
+    "text": "공지 전용 메일링 리스트를 열었습니다. 편리한 쪽으로 구독을 신청해 주세요. 구글 그룹에 가입하거나, 소식을 받을 계정에서 [메일]로 빈 편지를 보낸 뒤 확인 메일에 답장하면 됩니다.",
+    "expected": true,
+    "url": "https://kml.or.kr/?mod=list&page_id=12&pageid=125&uid=434",
+    "title": "공식 소식 메일링 리스트 개설 안내",
+    "basis": "연맹이 새 소식 수신 채널을 열고 독자에게 가입을 신청하는 두 가지 방법을 제시했다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B16",
+    "text": "같이 대회 나갈 사람이 없다구요? 대회 디스코드 서버에서 팀원을 구할 수 있어요.",
+    "expected": false,
+    "url": "https://www.yu.ac.kr/main/intro/yu-news.do?articleNo=1274281&mode=view&title=%EC%98%81%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90+%EC%B4%9D%EB%8F%99%EC%B0%BD%ED%9A%8C+e%EC%8A%A4%ED%8F%AC%EC%B8%A0+%EC%95%84%EB%A7%88%EC%B6%94%EC%96%B4+%EB%8C%80%ED%9A%8C+%EC%B0%B8%EA%B0%80+%EC%95%88%EB%82%B4",
+    "title": "아마추어 이스포츠 대회 참가 안내",
+    "basis": "대학 동창회 대회 공지에서 팀원을 찾을 장소로 디스코드를 소개했다. 서버 가입 자체를 요구하는 표현은 없다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B17",
+    "text": "남은 유료 통화 시간의 환불 절차는 별도 메일로 안내할 예정입니다. 서비스 종료와 환불에 대한 질문은 아래 이메일로 보내 주세요. [메일]",
+    "expected": false,
+    "url": "https://www.aitocall.com/notice",
+    "title": "서비스 종료 및 잔여 이용료 환불 안내",
+    "basis": "종료 공지에서 환불 절차를 안내할 수단과 문의용 메일을 알렸다. 수신 창구를 변경했다는 단서는 없다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B18",
+    "text": "연수 중 안내를 공유하는 네이버 밴드입니다. 첨부한 가입 절차를 읽어 보시고 아래 링크나 QR코드로 밴드에 가입해 주세요.",
+    "expected": true,
+    "url": "https://sports.pknu.ac.kr/kr/index.php?idx=209&mode=view&pCode=MN0000024",
+    "title": "체육지도자 연수생 공지 전달용 밴드 가입 안내",
+    "basis": "체육지도자 연수 운영 기관이 공지 전용 소통 공간에 연수생들이 가입해 달라고 했다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B19",
+    "text": "개정 전에는 요청한 청구서 외에 전자청구서를 더 보낼 수 있었습니다. 개정 후에는 전자 또는 종이 청구서를 보낼 수 있다고 정합니다.",
+    "expected": false,
+    "url": "https://m.tworld.co.kr/customer/svc-info/notice/view?ntcId=84",
+    "title": "청구 서비스 이용약관 개정 안내",
+    "basis": "통신사 공지에서 청구서를 보내는 회사의 발송 방식에 관한 변경 전후 조항을 비교한다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B20",
+    "text": "원서를 쓸 때 등록한 휴대폰으로 인증을 받습니다. 번호가 바뀌었거나 수신할 수 없는 번호라면 입학처 홈페이지의 원서수정요청에서 휴대폰 번호 변경을 신청해 주세요.",
+    "expected": true,
+    "url": "https://admission.cau.ac.kr/files/2025/cau_2025_reg_inf.pdf#page=5",
+    "title": "합격자 등록 시 휴대전화 번호 수정 안내",
+    "basis": "대학 입학처가 기존 등록 번호를 쓸 수 없는 경우 본인 인증에 사용할 번호의 교체를 요청하도록 안내한다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B21",
+    "text": "전화가 많이 와 연결이 잘 안 될 때는 게시판에 문의를 남겨 주시면 확인해서 답변드릴게요.",
+    "expected": true,
+    "url": "https://www.dangdanggirl.co.kr/board/faq/list.html?board_no=3",
+    "title": "고객센터 전화 연결이 어려울 때의 문의 방법",
+    "basis": "고객센터가 전화 연결이 어려운 상황에 한해 게시판에 글을 남기도록 안내한다.",
+    "kind": "공지"
+  },
+  {
+    "id": "B22",
+    "text": "추가 합격 소식은 원서에 적힌 연락처로 개별 통지합니다. 번호가 불분명하거나 자리를 비워 세 번 이상 연락이 안 되면 다음 순위자에게 기회가 넘어갑니다.",
+    "expected": false,
+    "url": "https://ipsi.pohang.ac.kr/ipsi/sub.htm?nav_code=ips1756994513",
+    "title": "추가 합격자 통보 기준",
+    "basis": "원서에 등록된 연락처를 사용하고 연결되지 않는 경우에는 다음 지원자에게 연락한다는 모집 안내다.",
+    "kind": "공지"
+  }
+]

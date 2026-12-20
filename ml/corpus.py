@@ -1,4 +1,5 @@
 """Training data only. New audit rows are loaded exclusively by the sealed evaluator."""
+
 import hashlib
 import json
 import unicodedata
@@ -9,8 +10,15 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "benchmark"
 WORK = DATA / ".work" / "v3"
 SYNTHETIC = ("pairs", "hold", "confirm", "release", "direction-v2")
-WEB = ("field-kr", "field-notice", "field-overseas", "field-followup",
-       "field-fresh", "field-reserve-kr", "field-reserve-notice")
+WEB = (
+    "field-kr",
+    "field-notice",
+    "field-overseas",
+    "field-followup",
+    "field-fresh",
+    "field-reserve-kr",
+    "field-reserve-notice",
+)
 
 
 def digest(data):
@@ -40,7 +48,13 @@ def corpus():
             text = normalize(r["text"])
             assert text not in seen and isinstance(r["expected"], bool)
             seen.add(text)
-            rows.append(dict(id=name+"/"+r["id"], text=text, expected=r["expected"],
-                             group=urlsplit(r["url"]).hostname if "url" in r else None))
+            rows.append(
+                {
+                    "id": name + "/" + r["id"],
+                    "text": text,
+                    "expected": r["expected"],
+                    "group": urlsplit(r["url"]).hostname if "url" in r else None,
+                }
+            )
     assert len(rows) == 398 and sum(bool(r["group"]) for r in rows) == 122
     return rows

@@ -1,7 +1,7 @@
 {
   "name": "gyeotnun-engine",
   "version": "0.3.0",
-  "description": "Korean contact-change intent parser with scoped negation, direction and source offsets. 한국어 연락처 변경 요청 분석기",
+  "description": "Offline Korean contact-change review with a learned text classifier and separate rule spans. 한국어 연락처 변경 의도 분석기",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./src/index.js",
@@ -42,12 +42,13 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test test/*.test.js",
-    "benchmark": "node benchmark/evaluate.mjs field-reserve-kr field-reserve-notice",
+    "benchmark": "node benchmark/ml/report.mjs",
     "demo": "node scripts/demo.mjs",
     "verify": "node scripts/build.mjs && node --test test/*.test.js && node scripts/demo.mjs",
     "benchmark:legacy": "node benchmark/score.mjs release",
     "benchmark:evidence": "node benchmark/evaluate.mjs direction-v2",
-    "benchmark:latency": "node benchmark/latency.mjs"
+    "benchmark:latency": "node benchmark/latency.mjs",
+    "benchmark:020": "node benchmark/evaluate.mjs field-reserve-kr field-reserve-notice"
   },
   "keywords": [
     "korean",

@@ -32,12 +32,12 @@ function score(rows, name) {
     fn = 0;
   for (const r of rows) {
     let outcome = name === "rule" ? r.rule : r[name] >= 0;
-    if (name === "decision") {
-      if (r.decision === "review") {
+    if (name === "decision" || name === "semanticDecision") {
+      if (name === "decision" ? r.decision === "review" : r.review) {
         deferred.push(r.id);
         continue;
       }
-      outcome = r.decision === "change";
+      outcome = name === "decision" ? r.decision === "change" : r.hybrid >= 0;
     }
     if (outcome !== r.expected) errors.push(r.id);
     if (outcome) r.expected ? tp++ : fp++;
@@ -56,7 +56,7 @@ function score(rows, name) {
     f1: ratio(2 * tp, 2 * tp + fp + fn),
     errors,
   };
-  if (name === "decision") {
+  if (name === "decision" || name === "semanticDecision") {
     delete s.precision;
     delete s.recall;
     delete s.f1;
@@ -82,8 +82,10 @@ function score(rows, name) {
   }
   return s;
 }
-const summarize = (rows, models = ["rule", "compact", "tuned", "hybrid", "decision"]) =>
-  Object.fromEntries(models.map((m) => [m, score(rows, m)]));
+const summarize = (
+  rows,
+  models = ["rule", "compact", "tuned", "hybrid", "decision", "semanticDecision"],
+) => Object.fromEntries(models.map((m) => [m, score(rows, m)]));
 const sources = Object.fromEntries(["family", "notice", "world"].map((n) => [n, dataset(n)]));
 const web = Object.values(sources).flat(),
   pairs = dataset("contrast");

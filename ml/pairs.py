@@ -1,4 +1,5 @@
 """Counterfactual training pairs only. These templates are never loaded by either runtime."""
+
 from itertools import product
 
 # Each destination occurs equally in both classes. In multi-route sentences
@@ -38,15 +39,20 @@ ENDINGS = [
 def augment(seed_rows, clean):
     seen = {r["text"] for r in seed_rows}
     rows = []
-    for n,((old,new,v,other),template) in enumerate(product(ROUTES, FRAMES + ENDINGS)):
-        def render(pos):
-            use,avoid = (new,old) if pos else (old,new)
-            pattern = template if isinstance(template,str) else template[0 if pos else 1]
-            return clean(pattern.format(use=use,avoid=avoid,verb=v,other=other,new=new,v=v))
-        samples = [render(False),render(True)]
+    for n, ((old, new, v, other), template) in enumerate(product(ROUTES, FRAMES + ENDINGS)):
+        samples = []
+        for pos in (False, True):
+            use, avoid = (new, old) if pos else (old, new)
+            pattern = template if isinstance(template, str) else template[0 if pos else 1]
+            samples.append(
+                clean(pattern.format(use=use, avoid=avoid, verb=v, other=other, new=new, v=v))
+            )
+
         if any(text in seen for text in samples):
             continue
-        for label,text in enumerate(samples):
-            rows.append(dict(id=f"augment/{n}-{label}", text=text, expected=bool(label), group=None))
+        for label, text in enumerate(samples):
+            rows.append(
+                {"id": f"augment/{n}-{label}", "text": text, "expected": bool(label), "group": None}
+            )
             seen.add(text)
     return rows

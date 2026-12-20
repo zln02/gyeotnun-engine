@@ -3,21 +3,42 @@
 **“새 번호로 연락하고 기존 번호로는 연락하지 마세요.”**<br>
 **“기존 번호로 연락하고 새 번호로는 연락하지 마세요.”**
 
-두 문장의 단어는 같습니다. 연락하라는 곳이 다릅니다. 곁눈 엔진은 한국어 메시지에서 **연락할 대상과 하지 말라는 행동을 따로 찾아** 원문 속 위치와 함께 반환합니다.
+서로 다른 번호가 등장하면 연락하라는 곳과 연락하지 말라는 곳을 구분해야 합니다. 작은 한국어 분류기와 문장 규칙이 각각 판단합니다. **둘이 다르게 읽거나 단서가 약할 때 원문 확인을 요청합니다.**
 
-[English](README.en.md) · [오프라인 체험 파일](https://github.com/zln02/gyeotnun-engine/releases/download/v0.2.0/demo.html) · [출처별 비교 결과](benchmark/) · [설계와 선행 기술](docs/prior-art.md) · [릴리스](https://github.com/zln02/gyeotnun-engine/releases/tag/v0.2.0)
+[English](README.en.md) · [오프라인 체험 파일](https://github.com/zln02/gyeotnun-engine/releases/download/v0.3.0/demo.html) · [62개 출처 비교](benchmark/ml/) · [설계와 선행 기술](docs/prior-art.md) · [릴리스](https://github.com/zln02/gyeotnun-engine/releases/tag/v0.3.0)
 
 ![예문을 바꾸면 연락할 곳과 금지된 행동을 나누어 표시하는 곁눈 엔진 체험 화면](docs/demo.png)
 
-**실험용 v0.2.0**　새 국내 공개 자료 31건에서 변경 요청 15건 중 5건을 찾았고, 나머지 16건 중 1건을 잘못 표시했습니다. 사용자가 원문을 재확인하는 보조 기능으로 시험해 주세요. [도입 전 확인 사항](docs/adoption.md)
+**시험판 v0.3.0**　처음 보는 공개 사례 62건 중 웹 검토 기능은 29건에 결론을 내리고 33건을 보류했습니다. 보류된 문장에는 실제 변경 요청 17건이 들어 있었습니다. 사기 판정과 자동 차단에 사용하지 마세요. [도입 전 확인 사항](docs/adoption.md)
 
 ## 가져다 쓰기
 
 Node.js 18 이상 또는 `Intl.Segmenter`를 지원하는 최신 브라우저에서 동작합니다. 런타임 의존성, API 키, 서버가 필요 없습니다. GitHub 릴리스에서 설치합니다.
 
 ```sh
-npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.2.0/gyeotnun-engine-0.2.0.tgz
+npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.3.0/gyeotnun-engine-0.3.0.tgz
 ```
+
+### 작은 모델과 규칙을 함께 쓰기
+
+```js
+import { reviewContact } from "gyeotnun-engine/review";
+
+const report = reviewContact("새 번호로 연락해 주세요.");
+console.log(report.decision); // change
+console.log(report.model.requestsChange); // true
+console.log(report.rules.events); // 규칙으로 찾은 원문 위치
+```
+
+| `decision` | 화면에서 할 일 |
+|---|---|
+| `change` | 다른 연락 경로를 사용하라는 단서가 있어 원문을 보여 줍니다. |
+| `review` | 두 방식의 판단이 다르거나 단서가 약합니다. 사용자가 맥락을 확인할 수 있게 합니다. |
+| `no_signal` | 변경 신호가 뚜렷하지 않습니다. 발신자와 문자의 안전은 알 수 없습니다. |
+
+`model.margin`은 분류 경계와의 거리를 나타내는 점수이며 확률이 아닙니다. `reasons`에는 보류 이유가 담깁니다. `rules.events`의 구간은 기존 규칙이 찾은 표현으로, 학습 모델의 판단 이유를 설명하지 않습니다. [반환 타입](src/review.d.ts)
+
+### 기존 규칙의 근거 위치만 가져오기
 
 ```js
 import { analyzeContact } from "gyeotnun-engine";
@@ -38,6 +59,10 @@ CommonJS에서는 `const { analyzeContact } = require("gyeotnun-engine")`으로 
 코드 없이 확인하려면 위의 **오프라인 체험 파일**을 내려받아 브라우저에서 여세요. 두 예문, 직접 입력, 근거 강조와 JSON 보기를 제공합니다.
 
 ## 어떻게 구분하나요?
+
+`reviewContact`는 공백을 제거한 뒤 한국어 2~5글자 조합의 가중치로 요청 신호를 분류합니다. 본문을 전송하거나 저장하지 않습니다. 기기 내에서 실행되는 [선택 사항인 E5 결합 모델](ml/)은 별도 Python 도구입니다. 브라우저에는 포함하지 않았습니다.
+
+기존 `analyzeContact`가 원문을 표시하는 과정은 다음과 같습니다.
 
 1. **위치 보존**　한글을 정규화하고 불필요한 공백과 일부 줄바꿈을 합칩니다. 결과 위치는 원래 문자열을 기준으로 돌려줍니다.
 2. **경로와 방향 연결**　‘대신’, ‘에서’, ‘으로’ 등으로 출발지와 목적지를 연결합니다. 요청이 먼저 나오고 목적지가 뒤에 오는 짧은 문장도 처리합니다.
@@ -60,19 +85,18 @@ CommonJS에서는 `const { analyzeContact } = require("gyeotnun-engine")`으로 
 
 ## 어디까지 검증했나요?
 
-[기존 23개 오류](benchmark/errors-010.md)를 분석해 인용·거절·지시어 처리를 보완했습니다. 수정에 사용한 80개 합성 문장은 재검사에서 모두 맞혔습니다. 아래는 코드를 고정한 뒤 처음 시험한 국내 공개 사례·공지의 결과입니다. 두 문장이 같은 공지를 인용해 출처당 한 문장만 셌습니다.
+공개 보도와 기관 안내를 한국어로 다시 쓴 62건에서 **보류 없이 분류했을 때**의 결과입니다. 개발용 문장과 분리했고 변경 요청은 30건입니다.
 
 | 방식 | 정답 | 요청 누락 | 잘못 표시 |
 |---|---:|---:|---:|
-| 곁눈 엔진 v0.2.0 | 20/31 | 10/15 | 1/16 |
-| 곁눈 엔진 v0.1.0 | 18/31 | 12/15 | 1/16 |
-| 기존 곁눈 웹앱 | 20/31 | 9/15 | 2/16 |
+| 기존 v0.2.0 규칙 | 42/62 | 16/30 | 4/32 |
+| 작은 글자 모델 | 52/62 | 2/30 | 8/32 |
+| 한국어 E5 추가 학습 | 50/62 | 10/30 | 2/32 |
+| 글자 모델과 E5 결합 | 53/62 | 2/30 | 7/32 |
 
-학과 대화방 참여, 비상연락처처럼 새 경로가 명확하게 표현되지 않은 경우를 자주 놓쳤습니다. 정상적인 기관의 연락처 변경 요청도 탐지 대상입니다. [나머지 비교 방법·모든 오류·처리 시간](benchmark/)과 [기능이 겹치는 제품](docs/prior-art.md)을 확인할 수 있습니다.
+결합 방식은 더 많이 잡았지만 오인이 늘었습니다. 별도로 의미를 뒤집은 합성 문장 30개에서는 기존 규칙이 22개, 결합 모델이 19개를 맞혔습니다. 실제 수신 문자 표본이나 고령자 사용성 시험 결과는 없습니다.
 
-**사용 한계**　인용된 과거 공지, 생략된 목적지, 여러 문장에 걸친 정정에서 오류가 남습니다. `known`은 문장의 표현을 뜻합니다. 실제 연락처나 발신자 신원을 확인하지 않습니다. 이 도구는 사기 여부를 판정하지 않습니다. 메시지 자동 차단, 신고, 발신자 인증에 단독으로 사용하지 마세요.
-
-[최종 자료 T](benchmark/field-reserve-kr.json) · [최종 자료 U](benchmark/field-reserve-notice.json) · [중복 처리 전 결과](benchmark/reserve-first.json) · [출처별 비교](benchmark/by-source.json)
+[첫 실행·오류·검토 비율](benchmark/ml/) · [학습 코드와 가중치 사용법](ml/) · [기존 판 비교](benchmark/) · [기능이 겹치는 제품](docs/prior-art.md)
 
 ## 개발과 기여
 

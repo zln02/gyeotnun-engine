@@ -2,11 +2,20 @@
 
 A dependency-free Korean contact-change parser for Node.js 18+ and modern browsers with `Intl.Segmenter`. It distinguishes requests to use a different contact route from advice to keep an existing one. It returns offsets into the caller’s text and does not send or store it.
 
-[한국어](README.md) · [Download the offline demo](https://github.com/zln02/gyeotnun-engine/releases/download/v0.2.0/demo.html) · [Benchmark data](benchmark/) · [Type declarations](src/index.d.ts)
+[한국어](README.md) · [Download the offline demo](https://github.com/zln02/gyeotnun-engine/releases/download/v0.3.0/demo.html) · [Benchmark data](benchmark/ml/) · [Type declarations](src/index.d.ts)
 
 ```sh
-npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.2.0/gyeotnun-engine-0.2.0.tgz
+npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.3.0/gyeotnun-engine-0.3.0.tgz
 ```
+
+The experimental review API uses a trained Korean character classifier and the independent rule parser. It asks for review on conflicting or weak evidence. The optional [Korean E5 model](ml/) runs in Python. The browser package does not download it.
+
+```js
+import {reviewContact} from "gyeotnun-engine/review";
+console.log(reviewContact("새 번호로 연락해 주세요.").decision); // change
+```
+
+The original parser API is unchanged.
 
 ```js
 import { analyzeContact } from "gyeotnun-engine";
@@ -26,6 +35,6 @@ Use `require("gyeotnun-engine")` for CommonJS. For direct browser use, import th
 
 `requestsChange` indicates a detected redirection request. Inspect each event for the source, target, action and stance. A `known` target only denotes language suggesting an existing channel. `conflict` flags competing cues. Review the message before acting.
 
-In a held-out set of 31 distinct Korean public sources rewritten as messages, v0.2.0 detected 5 of 15 change requests and incorrectly flagged 1 of 16 controls. It matched the original app on total correct labels (20/31) and missed one more request. v0.1.0 scored 18/31. Two of 32 test items used the same public notice. Both the [raw run](benchmark/reserve-first.json) and [source-level comparison](benchmark/by-source.json) are available. No human-reviewed inbox sample was used. Joining group chats, indirect channel changes, and quoted instructions remain difficult. This experimental parser cannot establish identity or determine fraud. Never use it for automatic blocking.
+We evaluated 62 unseen, de-identified adaptations of public messages. Of 30 requests, the original rules missed 16 and the character model missed 2. False flags increased from 4 to 8. Fine-tuned E5 alone missed 10 with 2 false flags. Combining it with the character model missed 2 with 7 false flags. The browser review API deferred 33 of 62 items, including 17 requests. A separate synthetic contrast test exposed a miss even when both systems agreed. Do not interpret silence as safety. Never use this tool for authentication or automatic blocking.
 
 Run `npm run verify` and `npm run benchmark` in a clone. Submit fictional examples only, preferably pairs with opposite meanings. Never attach real messages or personal identifiers.
