@@ -1,0 +1,141 @@
+{
+  "hashes": {
+    "field-reserve-kr": "ed0ccbb7ec5e13cc3371e66b5b7c2604d8983b424c5a436c97f7e81c126dba72",
+    "field-reserve-notice": "9935bbf4399616ca9893a26b97b343159bab0c0ebfc7852e071afe08cd73ca26"
+  },
+  "implementation": "8f3e36ea6dc0df0a4d3861479a80128c7b8f379aa4f9ca758ed44c7782ac8915",
+  "sources": 32,
+  "bySet": {
+    "field-reserve-kr": {
+      "rows": 16,
+      "v010": {
+        "tp": 2,
+        "fn": 6,
+        "fp": 0,
+        "tn": 8,
+        "correct": 10,
+        "precision": 1,
+        "recall": 0.25,
+        "f1": 0.4,
+        "errors": [
+          "T01",
+          "T07",
+          "T10",
+          "T12",
+          "T13",
+          "T16"
+        ]
+      },
+      "engine": {
+        "tp": 2,
+        "fn": 6,
+        "fp": 0,
+        "tn": 8,
+        "correct": 10,
+        "precision": 1,
+        "recall": 0.25,
+        "f1": 0.4,
+        "errors": [
+          "T01",
+          "T07",
+          "T10",
+          "T12",
+          "T13",
+          "T16"
+        ]
+      }
+    },
+    "field-reserve-notice": {
+      "rows": 16,
+      "v010": {
+        "tp": 1,
+        "fn": 7,
+        "fp": 1,
+        "tn": 7,
+        "correct": 8,
+        "precision": 0.5,
+        "recall": 0.125,
+        "f1": 0.2,
+        "errors": [
+          "U01",
+          "U02",
+          "U03",
+          "U04",
+          "U07",
+          "U11",
+          "U14",
+          "U16"
+        ]
+      },
+      "engine": {
+        "tp": 3,
+        "fn": 5,
+        "fp": 1,
+        "tn": 7,
+        "correct": 10,
+        "precision": 0.75,
+        "recall": 0.375,
+        "f1": 0.5,
+        "errors": [
+          "U01",
+          "U02",
+          "U07",
+          "U11",
+          "U14",
+          "U16"
+        ]
+      }
+    }
+  },
+  "rows": 32,
+  "v010": {
+    "tp": 3,
+    "fn": 13,
+    "fp": 1,
+    "tn": 15,
+    "correct": 18,
+    "precision": 0.75,
+    "recall": 0.1875,
+    "f1": 0.3,
+    "errors": [
+      "T01",
+      "T07",
+      "T10",
+      "T12",
+      "T13",
+      "T16",
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U07",
+      "U11",
+      "U14",
+      "U16"
+    ]
+  },
+  "engine": {
+    "tp": 5,
+    "fn": 11,
+    "fp": 1,
+    "tn": 15,
+    "correct": 20,
+    "precision": 0.8333,
+    "recall": 0.3125,
+    "f1": 0.4545,
+    "errors": [
+      "T01",
+      "T07",
+      "T10",
+      "T12",
+      "T13",
+      "T16",
+      "U01",
+      "U02",
+      "U07",
+      "U11",
+      "U14",
+      "U16"
+    ]
+  }
+}

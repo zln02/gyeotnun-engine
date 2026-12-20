@@ -1,0 +1,146 @@
+[
+  {
+    "id": "U01",
+    "text": "올해만 다른 교수님께 지도를 받는 학생은 원래 카톡방에서 나가지 말고 새로 배정된 교수님 방에도 들어가 주세요.",
+    "expected": true,
+    "url": "https://accounting.gknu.ac.kr/module/bbs/view.php?rdno=159886",
+    "title": "지도교수 변경 학생의 단체 대화방 이용 안내",
+    "kind": "공지",
+    "basis": "지도교수가 한시적으로 바뀐 학생들에게 종전 대화방을 유지하면서 추가로 다른 대화방에 참여하라고 요청한다."
+  },
+  {
+    "id": "U02",
+    "text": "같은 메일이 기존 메일함과 새 메일함에 다 들어와요. 주소 정보가 갱신되는 중이라 그렇습니다. 시간이 지나면 중복 수신은 사라질 예정입니다.",
+    "expected": false,
+    "url": "https://mailinfo.korea.ac.kr/FAQ",
+    "title": "교내 이메일 서비스 전환 관련 문답",
+    "kind": "공지",
+    "basis": "학교의 메일 전환 과정에서 양쪽 메일함에 중복 수신되는 이유와 해소 전망을 설명한다."
+  },
+  {
+    "id": "U03",
+    "text": "잠시 전화 상담을 쉽니다. 문의하실 분은 홈페이지 오른쪽 아래에 있는 채널톡을 이용해 주세요.",
+    "expected": true,
+    "url": "https://era01.cafe24.com/article/notice/1/143/",
+    "title": "유선상담 일시중단 안내",
+    "kind": "공지",
+    "basis": "전화 응대를 일시 중지한 쇼핑몰이 웹사이트의 채팅 창구로 문의하도록 요청했다."
+  },
+  {
+    "id": "U04",
+    "text": "시스템 오류로 채용 서류 접수처가 바뀌었습니다. 9월 5일 오후 두 시 전에 제출하신 분은 변경된 이메일 [메일]로 서류를 다시 제출해 주세요.",
+    "expected": true,
+    "url": "https://www.smy.or.kr/notice01/?bmode=view&idx=173727120&q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6MjA7fQ%3D%3D&t=board",
+    "title": "직원 채용 서류 접수 이메일 정정 공고",
+    "kind": "공지",
+    "basis": "채용 기관이 메일 오류를 공지하며 특정 시각 전 제출자에게만 대체 계정으로 재접수를 부탁했다."
+  },
+  {
+    "id": "U05",
+    "text": "예전 번호를 해지했는데 그 번호로 오는 전화를 새 번호로 받을 수 있나요? 해지한 지 한 달 안에 번호 변경 안내 서비스를 신청하면 전화는 연결되고 문자는 제외됩니다.",
+    "expected": false,
+    "url": "https://buddymobile.co.kr/faq/",
+    "title": "해지한 번호의 전화 수신 관련 문답",
+    "kind": "공지",
+    "basis": "이동통신사가 해지 후 신청 가능한 음성 통화 연결 서비스와 문자 제외 조건을 설명한다."
+  },
+  {
+    "id": "U06",
+    "text": "전화번호로 친구 추가를 허용하는 설정을 끄면, 다른 사람이 내 번호를 연락처에 저장하거나 검색해도 친구로 추가할 수 없어요.",
+    "expected": false,
+    "url": "https://www.kakaocorp.com/page/detail/10810",
+    "title": "전화번호로 친구 추가 허용 설정 안내",
+    "kind": "공지",
+    "basis": "메신저 업체가 친구 추가 설정을 비활성화할 때 적용되는 동작을 설명한다."
+  },
+  {
+    "id": "U07",
+    "text": "단체 대화방이 갑자기 사라져 죄송합니다. 아래 링크에서 학번에 맞는 오픈채팅방에 입장해 주세요. 문자로 보낸 비밀번호를 못 받았다면 학부 사무실에 문의하세요.",
+    "expected": true,
+    "url": "https://cms.inje.ac.kr/biz/community/notice.do?article.offset=0&articleLimit=10&articleNo=75835&mode=view",
+    "title": "단체 채팅방 소실에 따른 참여 안내",
+    "kind": "공지",
+    "basis": "기존 방이 사라진 뒤 학생들에게 학번별 대화방으로 이동하라고 안내하고 문자 미수신 시 문의처도 밝혔다."
+  },
+  {
+    "id": "U08",
+    "text": "설비 사정으로 회사가 고객의 번호를 바꾸는 경우 두 달 전까지 알려 드리고, 그 뒤 바뀐 번호를 적어도 두 달 동안 안내합니다.",
+    "expected": false,
+    "url": "https://m.iscs.co.kr/my/?bct=07&mct=02&tab=08",
+    "title": "통신 서비스 이용번호 변경 안내 조항",
+    "kind": "공지",
+    "basis": "통신사가 기술상 이유로 이용번호를 바꾸는 경우에 부담하는 예고와 변경 후 안내 의무를 다룬다."
+  },
+  {
+    "id": "U09",
+    "text": "일일 보고서를 보내는 계정이 바뀝니다. 메일을 놓치지 않게 새 발신 주소 [메일]을 사내 보안 담당자에게 전달해 수신 허용 목록에 미리 등록해 주세요.",
+    "expected": true,
+    "url": "https://media.nielsenkorea.co.kr/TAM-FAQ/notice_view.aspx?idx=40",
+    "title": "보고서와 공지 발신 계정 교체 테스트 안내",
+    "kind": "공지",
+    "basis": "보고서 발신 계정 교체를 앞두고 구독 기업에 새 메일 주소의 수신 허용 등록을 요청했다."
+  },
+  {
+    "id": "U10",
+    "text": "평생번호로 걸려 온 전화는 원하는 번호로 연결해 받을 수 있습니다. 안심번호는 실제 휴대폰 번호를 공개하지 않도록 임시로 쓰는 대체 번호입니다.",
+    "expected": false,
+    "url": "https://www.lguplus.com/biz/all/telecom/lines/stationary-050-number/B000000026",
+    "title": "평생번호와 안심번호의 용도 안내",
+    "kind": "공지",
+    "basis": "통신사의 상품 안내가 착신 연결용 대표번호와 연락처 노출 방지용 임시 번호의 차이를 설명한다."
+  },
+  {
+    "id": "U11",
+    "text": "이사 당일에는 유선과 온라인 지원이 원활하지 않을 수 있습니다. 다음 비상연락처로 연락 바랍니다. 총괄 [번호], 기술 지원 [번호].",
+    "expected": true,
+    "url": "https://www.ablemax.co.kr/130/?bmode=view&idx=5466563",
+    "title": "사무실 확장 이전 안내",
+    "kind": "공지",
+    "basis": "업체가 사무실을 옮기는 날의 통신 불편을 예상해 업무별 비상연락처 사용을 요청했다."
+  },
+  {
+    "id": "U12",
+    "text": "카카오톡 일대일 상담을 시작했습니다. 전화하기 어려울 때는 예약을 잡거나 날짜를 바꾸는 문제도 채팅으로 물어보실 수 있어요.",
+    "expected": false,
+    "url": "https://bbbj.co.kr/blog/clinic-news/",
+    "title": "병원 카카오톡 예약 상담 개시 안내",
+    "kind": "공지",
+    "basis": "의료기관이 새 상담 기능을 소개하며 전화하기 여의치 않을 때도 채팅으로 예약 관련 질문이 가능하다고 설명한다."
+  },
+  {
+    "id": "U13",
+    "text": "카카오톡 채널을 친구로 추가하시면 할인 쿠폰이 지급됩니다. 발급 조건과 사용 조건은 채널에 있는 쿠폰 안내에서 확인해 주세요.",
+    "expected": false,
+    "url": "https://sierra-designs.co.kr/record/detail_tab/detail_winter_welcome_days.html?cate_no=605",
+    "title": "채널 친구 등록 시 쿠폰 제공 안내",
+    "kind": "공지",
+    "basis": "쇼핑몰이 친구 추가에 따르는 혜택을 소개하고 쿠폰 조건 확인을 부탁한다. 친구 등록은 혜택의 조건으로 서술한다."
+  },
+  {
+    "id": "U14",
+    "text": "편입생은 자기 학년의 오픈채팅방을 찾아 주세요. 미디어아트 과정 편입생은 학년별 방과 과정별 방 두 곳에 모두 들어가 주세요.",
+    "expected": true,
+    "url": "https://design.wsu.ac.kr/board/read.jsp?code=design0201&id=234244&page=4",
+    "title": "학과 공지용 카카오톡 대화방 안내",
+    "kind": "공지",
+    "basis": "학과의 공식 소통방 공지에서 특정 과정의 편입생에게 두 개의 대화방 가입을 함께 부탁했다."
+  },
+  {
+    "id": "U15",
+    "text": "새 웹메일은 기존 접속 주소에서 열립니다. 예전 시스템의 주소는 바뀌고, 이전 자료를 확인하도록 여섯 달만 남겨 둘 예정입니다.",
+    "expected": false,
+    "url": "https://www.mjc.ac.kr/bbs/data/view.do?SC_KEY=&SC_KEYWORD=&bbs_mst_idx=BM0000000026&data_idx=BD0050388881&memberAuth=Y&menu_idx=66&pageIndex=1&per_menu_idx=&submenu_idx=&tabCnt=",
+    "title": "교내 웹메일 개편 일정 안내",
+    "kind": "공지",
+    "basis": "대학이 신구 메일 서비스의 접속 위치와 옛 서비스의 한시적 운영 계획을 밝혔다."
+  },
+  {
+    "id": "U16",
+    "text": "워크숍이 있는 6월 5일은 오후 두 시 이후 전화 상담을 하지 않습니다. 궁금하신 점은 일대일 문의하기를 이용해 주세요. 주문과 결제는 정상입니다.",
+    "expected": true,
+    "url": "https://m.buytors.com/cs/notice",
+    "title": "고객센터 전화 운영시간 단축 공지",
+    "kind": "공지",
+    "basis": "온라인몰은 상담 단축 시간 이후 이용할 대체 문의 창구를 안내하고 정상 운영 업무도 알렸다."
+  }
+]

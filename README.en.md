@@ -2,10 +2,10 @@
 
 A dependency-free Korean contact-change parser for Node.js 18+ and modern browsers with `Intl.Segmenter`. It distinguishes requests to use a different contact route from advice to keep an existing one. It returns offsets into the caller’s text and does not send or store it.
 
-[한국어](README.md) · [Download the offline demo](https://github.com/zln02/gyeotnun-engine/releases/download/v0.1.0/demo.html) · [Benchmark data](benchmark/release.json) · [Type declarations](src/index.d.ts)
+[한국어](README.md) · [Download the offline demo](https://github.com/zln02/gyeotnun-engine/releases/download/v0.2.0/demo.html) · [Benchmark data](benchmark/) · [Type declarations](src/index.d.ts)
 
 ```sh
-npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.1.0/gyeotnun-engine-0.1.0.tgz
+npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.2.0/gyeotnun-engine-0.2.0.tgz
 ```
 
 ```js
@@ -26,6 +26,6 @@ Use `require("gyeotnun-engine")` for CommonJS. For direct browser use, import th
 
 `requestsChange` indicates a detected redirection request. Inspect each event for the source, target, action and stance. A `known` target only denotes language suggesting an existing channel. `conflict` flags competing cues. Review the message before acting.
 
-On 80 unseen synthetic Korean messages, v0.1.0 got 57 binary labels correct, including both sides of 17 of 40 contrast pairs. It missed 15 of 40 requests and flagged 8 of 40 controls. This is an experimental aid. Never infer sender identity, fraud, or safety from its output. Quoted messages, changes of mind and omitted referents are known problems.
+In a held-out set of 31 distinct Korean public sources rewritten as messages, v0.2.0 detected 5 of 15 change requests and incorrectly flagged 1 of 16 controls. It matched the original app on total correct labels (20/31) and missed one more request. v0.1.0 scored 18/31. Two of 32 test items used the same public notice. Both the [raw run](benchmark/reserve-first.json) and [source-level comparison](benchmark/by-source.json) are available. No human-reviewed inbox sample was used. Joining group chats, indirect channel changes, and quoted instructions remain difficult. This experimental parser cannot establish identity or determine fraud. Never use it for automatic blocking.
 
 Run `npm run verify` and `npm run benchmark` in a clone. Submit fictional examples only, preferably pairs with opposite meanings. Never attach real messages or personal identifiers.

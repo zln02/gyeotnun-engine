@@ -1,0 +1,146 @@
+[
+  {
+    "id": "T01",
+    "text": "엄마 내 폰 고장이라 컴퓨터로 보내는 거야. 보면 이쪽에 답장 좀 줘~",
+    "expected": true,
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148885955",
+    "title": "정책브리핑 · 자녀가 없는 정책기자가 받은 자녀 사칭 문자",
+    "kind": "사건",
+    "basis": "기자가 받은 문자에서 고장으로 컴퓨터를 쓴다며 해당 발신 경로로 답을 구했다."
+  },
+  {
+    "id": "T02",
+    "text": "메신저로 돈을 보내 달라는 연락을 받으면 평소 알고 있던 번호로 전화해서 본인인지 확인하세요.",
+    "expected": false,
+    "url": "https://card.kbcard.com/SVC/DVIEW/HSFM0002",
+    "title": "KB국민카드 · 금융사기 수법 및 사례 안내",
+    "kind": "예방",
+    "basis": "메신저로 금전을 요구받았을 때 사전에 알던 전화번호로 확인하라고 권했다."
+  },
+  {
+    "id": "T03",
+    "text": "아빠 폰 수리 때문에 임시 번호로 보냈어. 이걸 메신저 친구로 등록해서 톡 좀 줘.",
+    "expected": true,
+    "url": "https://spot.wooribank.com/pot/Dream?ARTICLE_ID=52807&BOARD_ID=B00445&bbsMode=view&withyou=CQCNT0009",
+    "title": "우리은행 · 피해예방 꿀팁의 문자 이용 메신저피싱 피해 사례",
+    "kind": "사건",
+    "basis": "붙임의 쿠폰 환불 사칭 피해에서는 자녀를 자처한 발신자가 임시 번호를 친구로 등록하고 메시지를 달라고 했다."
+  },
+  {
+    "id": "T04",
+    "text": "엄마 폰을 못 쓰니까 진짜 답답하다ㅠ 이번호로 문자 좀 해줘.",
+    "expected": true,
+    "url": "https://www.jdfr.or.kr/wp-content/uploads/2025/08/JDFR-0201-04.pdf#page=7",
+    "title": "데이터포렌식연구 · 경찰 수사관의 메신저피싱 범행 전 과정 실증 분석",
+    "kind": "사건",
+    "basis": "논문에 수록한 실제 문자 기록에서 딸 행세를 하며 기기 사용이 어렵다면서 특정 번호로 문자를 요구했다."
+  },
+  {
+    "id": "T05",
+    "text": "카톡에 아들 이름이 그대로 뜨길래 공연 본다고 상품권 사 달라는 말을 믿었어요.",
+    "expected": false,
+    "url": "https://m.seoul.co.kr/news/2020/05/19/20200519500200",
+    "title": "서울신문 · 독자가 제보한 아들 사칭 문화상품권 피해",
+    "kind": "사건",
+    "basis": "공연 관람을 이유로 한 구매 요구를 믿은 계기를 독자가 설명했다."
+  },
+  {
+    "id": "T06",
+    "text": "엄마, 액정 깨졌는데 카드를 놓고 왔어. 수리비를 친구 계좌로 좀 부쳐 줄래?",
+    "expected": false,
+    "url": "https://mediahub.seoul.go.kr/archives/2003564",
+    "title": "내 손안에 서울 · 문자로 접근하는 보이스피싱 예방법",
+    "kind": "예방",
+    "basis": "카드뉴스의 자녀 사칭 예시는 친구 계좌에 수리비를 입금해 달라는 내용이다."
+  },
+  {
+    "id": "T07",
+    "text": "다른 집도 다들 카톡으로 안부 묻더라. 우리도 가족 단톡방 하나 만들어서 거기서 소식 주고받자.",
+    "expected": true,
+    "url": "https://www.ohmynews.com/NWS_Web/view/at_pg.aspx?CNTN_CD=A0003209262",
+    "title": "오마이뉴스 · 아버지의 제안으로 시작된 가족 대화방",
+    "kind": "사건",
+    "basis": "가족끼리 소식을 전할 카카오톡 방을 만들자는 아버지의 제안을 직접화법으로 옮겼다."
+  },
+  {
+    "id": "T08",
+    "text": "자녀를 사칭한 문자에 답하고 나면 인증을 구실로 원격제어 앱을 쓰라고 하기도 합니다.",
+    "expected": false,
+    "url": "https://www.epostlife.go.kr/LNSCFP0100.do",
+    "title": "우체국보험 · 가족 사칭 미끼 문자 피해 예방",
+    "kind": "예방",
+    "basis": "답장을 받은 뒤 본인 인증을 내세워 원격제어 앱 접속을 유도하는 수법을 설명했다."
+  },
+  {
+    "id": "T09",
+    "text": "학회는 종전 이메일 주소 사용을 종료하고 다음 달부터 새 주소로 업무를 볼 예정입니다.",
+    "expected": false,
+    "url": "https://www.qualitative.or.kr/sub_news/notice.php?b_name=notice&mode=view&number=168&page=1",
+    "title": "질적연구학회 · 이메일 주소 변경 안내",
+    "kind": "공지",
+    "basis": "학회에서 종전 메일 사용 종료 시점과 새 주소 사용 일정을 알렸다."
+  },
+  {
+    "id": "T10",
+    "text": "게시판에는 사진 첨부가 안 됩니다. 사진이나 영상이 필요하다면 카카오톡으로 문의해 주세요.",
+    "expected": true,
+    "url": "https://themoon85.cafe24.com/help",
+    "title": "지모 · 고객센터 상담과 첨부 파일 문의 방법",
+    "kind": "공지",
+    "basis": "사진과 영상을 보낼 때는 문의 게시판 대신 카카오톡을 쓰라고 안내했다."
+  },
+  {
+    "id": "T11",
+    "text": "사무실을 옮기거나 일반 전화번호가 바뀌어도 기존 대표번호는 그대로 쓸 수 있습니다.",
+    "expected": false,
+    "url": "https://my.lghellovision.net/biz/telecom/mainnumber.do",
+    "title": "LG헬로비전 · 사업장 이전 시 대표번호 유지 안내",
+    "kind": "공지",
+    "basis": "사무실 이전 또는 일반 번호 변경 후에도 동일한 대표번호를 사용할 수 있다고 소개했다."
+  },
+  {
+    "id": "T12",
+    "text": "도서관 카톡 채널을 새로 열었어요. 채널을 추가하고 행사 알림을 받아 보세요!",
+    "expected": true,
+    "url": "https://www.l4d.or.kr/hgh/20005/bbsPostDetail.do?postIdx=36065",
+    "title": "휘경행복도서관 · 카카오톡 채널 개설 안내",
+    "kind": "공지",
+    "basis": "프로그램 소식을 받도록 새로 연 채널의 추가를 독려했다."
+  },
+  {
+    "id": "T13",
+    "text": "실습 대상자는 현장실습 오픈채팅방에 꼭 들어가서 공지를 계속 확인해 주세요.",
+    "expected": true,
+    "url": "https://dsw.daegu.ac.kr/article/table_01/detail/222793?pageIndex=5",
+    "title": "대구대학교 사회복지학과 · 현장실습 안내",
+    "kind": "공지",
+    "basis": "실습용 대화방 입장과 공지 확인을 요청했다."
+  },
+  {
+    "id": "T14",
+    "text": "학과 사무실에서 명단을 받아 진입생 카톡방을 만들었습니다. 여기에 행사 일정을 공지할 예정입니다.",
+    "expected": false,
+    "url": "https://student.kaist.ac.kr/w/index.php?mobileaction=toggle_view_desktop&title=%ED%95%99%EB%B6%80%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C%3A2019_%EC%A0%9C1%EC%B0%A8_%EC%A4%91%EC%95%99%EC%9A%B4%EC%98%81%EC%9C%84%EC%9B%90%ED%9A%8C%2F%EC%95%88%EA%B1%B4%EC%A7%80&uselang=qqx",
+    "title": "KAIST 학부총학생회 · 중앙운영위원회 학과 운영 보고",
+    "kind": "공지",
+    "basis": "학과 운영 보고에서 진입생용 채팅방을 만든 사실과 향후 공지 계획을 설명했다."
+  },
+  {
+    "id": "T15",
+    "text": "엄마 명의로 보증금 돌려받아야 하니까 신분증을 사진 찍어서 보내 달라는 문자였어요.",
+    "expected": false,
+    "url": "https://www.gyeongsangtoday.com/data/pdf/1680534572_1.pdf#page=15",
+    "title": "지역신문 · 휴대전화 파손과 보증금 환불을 내세운 자녀 사칭 사례",
+    "kind": "예방",
+    "basis": "보증금 환불 명목으로 신분증과 금융정보를 요구하는 지역 사례를 소개했다."
+  },
+  {
+    "id": "T16",
+    "text": "미디어아트 편입생은 학년별 채팅방과 전공 채팅방 두 곳에 모두 입장해 주세요.",
+    "expected": true,
+    "url": "https://design.wsu.ac.kr/board/read.jsp?code=design0201&id=234244&page=8&s_field=&s_keyword=",
+    "title": "우송대학교 · 편입생 공지 대화방 이용 안내",
+    "kind": "공지",
+    "basis": "해당 과정 편입생은 학년 채팅방과 과정별 대화방을 모두 이용하도록 요청했다."
+  }
+]

@@ -2,8 +2,16 @@
 import { readFileSync } from "node:fs";
 import { performance } from "node:perf_hooks";
 import { analyzeContact, MAX_INPUT_LENGTH } from "../src/index.js";
-const messages = ["field-kr", "field-notice", "field-overseas", "field-followup", "field-fresh"].flatMap(
-  (name) => JSON.parse(readFileSync(new URL("./" + name + ".json", import.meta.url))).map((r) => r.text),
+const messages = [
+  "field-kr",
+  "field-notice",
+  "field-overseas",
+  "field-followup",
+  "field-fresh",
+  "field-reserve-kr",
+  "field-reserve-notice",
+].flatMap((name) =>
+  JSON.parse(readFileSync(new URL("./" + name + ".json", import.meta.url))).map((r) => r.text),
 );
 const maximal = ["새 번호로 연락하지 마세요. 기존 번호로 회신하세요. ", "번호", "가", "🙂", "문자."].map(
   (s) => s.repeat(Math.ceil(MAX_INPUT_LENGTH / s.length)).slice(0, MAX_INPUT_LENGTH),

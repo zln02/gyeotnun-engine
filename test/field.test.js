@@ -19,7 +19,7 @@ test("separate evaluation rounds by source URL, protect frozen labels, reproduce
   );
   const ids = new Set(),
     urls = new Map();
-  for (const log of ["development-replay", "direction-replay", "final-replay"]) {
+  for (const log of ["development-replay", "direction-replay", "final-replay", "reserve-first"]) {
     const saved = JSON.parse(read(log));
     const errors = [];
     for (const [name, digest] of Object.entries(saved.hashes)) {
