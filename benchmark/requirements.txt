@@ -1,0 +1,5 @@
+# Python 3.12, macOS arm64. Keep the bundled Kiwi model fixed as well.
+kiwipiepy==0.24.0
+kiwipiepy_model==0.24.0
+scikit-learn==1.7.2
+threadpoolctl==3.8.0

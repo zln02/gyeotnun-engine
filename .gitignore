@@ -1,0 +1,11 @@
+node_modules/
+coverage/
+*.tgz
+*.log
+.DS_Store
+.venv/
+__pycache__/
+benchmark/train.json
+benchmark/app.mjs
+benchmark/predictions.json
+benchmark/.work/

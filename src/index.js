@@ -1,0 +1,323 @@
+// Korean contact routing. Offsets in the public result always refer to the original UTF-16 string.
+export const MAX_INPUT_LENGTH = 2048;
+const segmenter = new Intl.Segmenter("ko", { granularity: "grapheme" });
+
+function normalize(input) {
+  const start = [],
+    end = [];
+  let value = "";
+  for (const { index, segment } of segmenter.segment(input)) {
+    // Keep line breaks after sentence endings. Ignore OCR wraps inside a phrase.
+    if (
+      /[\r\n]/u.test(segment) &&
+      /(?:세요|해줘|합시다|합니다|습니다|해요|마요|말아요|이에요|바랍니다|주세요|부탁해|주세요|하지마)$/.test(
+        value,
+      )
+    ) {
+      start.push(index);
+      end.push(index + segment.length);
+      value += ";";
+      continue;
+    }
+    const part = segment
+      .normalize("NFKC")
+      .toLowerCase()
+      .replace(/[\s\p{Cf}\uFE0E\uFE0F"'“”‘’「」『』]/gu, "");
+    for (let i = 0; i < part.length; i++) {
+      start.push(index);
+      end.push(index + segment.length);
+    }
+    value += part;
+  }
+  return { value, span: (i, len) => ({ start: start[i], end: end[i + len - 1] }) };
+}
+
+// A bare channel is not automatically a new route. A source particle, contrast or
+// directional verb can license a bare target ("문자 대신 메일로").
+const channels = [
+  [
+    "phone",
+    /(?:휴대전화|휴대폰|핸드폰|전화|핸폰|폰|통화|문자)?번호|휴대전화|휴대폰|핸드폰|전화기|핸폰|폰|문자메시지|문자|전화|통화|sms/,
+  ],
+  [
+    "chat",
+    /(?:카카오톡|카톡|단톡|오픈채팅|메신저|채팅|대화|단체|그룹|개인톡|톡)(?:채팅방|대화방|단체방|계정|아이디|채널|방)?|일대일(?:채팅|대화)?|디엠|dm|텔레그램|라인|채널|방(?!식|문|향|금|지|학|법|송|어|이름)/,
+  ],
+  ["email", /(?:이메일|메일|e-?mail)(?:주소|계정)?/],
+  ["contact", /연락처|연락수단|연락망|아이디|계정/],
+];
+const channelMap = channels.map(([label, p]) => [label, new RegExp("^(?:" + p.source + ")$", "u")]);
+const routeNoun = channels.map(([, p]) => p.source).join("|");
+const old =
+  /(?:(?:원래|예전|기존|평소|종전|이전|전에|옛날|전부터|늘|이미|미리|지금|현재|먼저|주소록|연락처목록)(?:부터|에|에서|에는)?(?:계속|잘|자주)?(?:알고있던|알던|아는|아시던|쓰던|쓰는|사용하던|사용하는|사용중인|이용하던|이용중인|저장해놓은|저장해둔|저장된|저장한|등록해둔|등록된|등록한|갖고있던|하던|쓰고있는|그대로)?(?:그사람|본인|제|내|우리)?|늘쓰던|원래대로|잘아는|알고있던|알던|쓰던|기억하는|알고있는|사용하던|자주쓰는|등록해둔|저장해둔|저장했던|저장되어있는|옛|기등록|본래|공식|대표|기존의|예전의|이전의|원래의)/;
+const fresh =
+  /(?:새로(?:열어둔|개설한|생긴|보낸|받은|전달한|알려준|바꾼|만든|판|연|쓴|쓰는|등록한)?|새로운|신규|새|다른|별도(?:의|로만든|로연)?|따로(?:만든|연|알려준|보낸|적힌|남긴|적어둔)?|바뀐|바꾼|변경된|변경한|임시(?:로쓰는)?|대체|추가된|새로산|문자가온|문자로받은|발신|지금보낸|이번에(?:바꾼|알려준|만든)|알려준|보내준|보낸|남긴|적힌|낯선|모르는|처음보는|처음받은|저장하지않은|저장안된|등록되지않은|안내받은|아래(?:의)?|여기(?:적힌)?|이쪽|요|이|다음|개인(?:용)?|일대일|1:1|비공개|새로이)/;
+const endpointRx = new RegExp(
+  "(?:(?<old>" + old.source + ")|(?<alt>" + fresh.source + "))?(?<noun>" + routeNoun + ")",
+  "gu",
+);
+const sourceParticle =
+  /^(?:에서부터|에서|으로부터|말고(?:는)?|을?대신(?:에)?|를대신(?:에)?|보다는?|(?:이|가)?아닌|(?:이|가)?아니라|(?:이|가)?아니고|은말고|는말고|말구|빼고|말고요)/u;
+const destinationParticle = /^(?:으로|로|에게|에)(?!서|게서)/u;
+const move =
+  /옮(?:겨|기|길|깁)|이동|입장|들어(?:가|오|와)|건너(?:와|오)|넘어(?:가|와|오)|갈아타|합류|전환|바꾸|바꿔|변경|참여|오(?:세|시|셔|실|라|라고|자)|와(?:줘|주|줄|요|서|라|$)|오세요|초대|계속(?:해|하)/u;
+const verbGroups = [
+  ["remove", /지우|지워|삭제|없애|버려|빼주|나와|나가|닫아|차단|탈퇴|정리해|폐기/],
+  ["verify", /확인|물어|대조|검증/],
+  ["save", /저장|등록|추가|친구(?:로|를)?(?:넣|맺)|넣어|갱신|수정|덮어쓰/],
+  [
+    "contact",
+    /회신|답(?:장|변|신|해|하|을|줘|주|만|하기|달)|연락(?!처|망|수단)|통화|전화(?!번호|기)|문자(?!함|열)|메(?:시|세)지|얘기|이야기|대화(?!방)|걸(?:어|라|기|지|어줘|래|자)|보내|보내줘|부쳐|부탁|남기|남겨|쓰(?:세|자|시|고|지)|사용|이용|유지|그대로|계속|톡(?:을|해|만|하|줘|주|으|달)|메일(?:해|주|보)/,
+  ],
+  ["move", move],
+];
+function actionOf(s) {
+  let first;
+  for (const [action, re] of verbGroups) {
+    const hit = re.exec(s);
+    if (hit && (!first || hit.index < first.pos)) first = { action, pos: hit.index, len: hit[0].length };
+  }
+  return first;
+}
+
+function parseRoutes(s, offset, span) {
+  const nodes = [];
+  for (const match of s.matchAll(endpointRx)) {
+    const { noun, old: known, alt } = match.groups;
+    const idx = match.index,
+      stop = idx + match[0].length;
+    const after = s.slice(stop),
+      before = s.slice(0, idx);
+    const channel = channelMap.find(([, pattern]) => pattern.test(noun))[0];
+    const emailWord = alt === "이" && noun.startsWith("메일");
+    const weak = !known && (!alt || emailWord);
+    // "이 번호" is deictic, "이 전화가 왔다" is not an invitation.
+    if (
+      alt === "이" &&
+      /(?:사람|본인|가족|번호|그쪽|이름|모임|쪽|단체|선생님|팀장)$/.test(before) &&
+      !noun.endsWith("번호")
+    )
+      continue;
+    const isSource = sourceParticle.test(after);
+    const isGoal = destinationParticle.test(after);
+    const replaced = /^(?:가|이|을|를)?(?:바뀌|바꼈|바꿨|바꾸|변경|교체|달라졌)/u.test(after);
+    const pointed = /^(?:이|가)?(?:말고|대신|아니라|아닌)/.test(after);
+    const friend = channel === "chat" && /^(?:에|에서)?(?:친구|친추)(?:로)?(?:추가|등록|넣)/.test(after);
+    const last = nodes.at(-1);
+    if (
+      weak &&
+      !friend &&
+      !replaced &&
+      !isGoal &&
+      !isSource &&
+      !pointed &&
+      (!/(?:번호|연락처|계정|아이디)/.test(noun) || last)
+    )
+      continue;
+    if (
+      weak &&
+      last &&
+      !pointed &&
+      !last.out &&
+      !last.replaced &&
+      !/(?:말고|대신|아닌|아니라|아니고|지우고|삭제하고|버리고|닫고|나와)$/.test(before)
+    )
+      continue;
+    if (
+      weak &&
+      !last &&
+      !friend &&
+      !replaced &&
+      !pointed &&
+      !/(?:번호|연락처|계정|아이디)/.test(noun) &&
+      !/(?:옮겨|입장|넘어|바꿔|이동|오세|전환|들어와)/.test(after) &&
+      !isSource
+    )
+      continue;
+    if (noun === "방" && !last && !/(?:채팅|톡|메신저|모임|초대|대화|공지|단체|그룹|카톡)/.test(s))
+      continue;
+    const fromCase = /^에서/.test(after);
+    const out =
+      isSource &&
+      (!fromCase ||
+        /(?:다른|새|기존|예전|옛|원래|이전|별도|개인|바뀐|이쪽|방으로|메일로|메신저로|문자로|카톡으로|전화로)/.test(
+          after.slice(2, 30),
+        ));
+    let kind = known ? "known" : (alt && !emailWord) || friend || replaced ? "alternate" : "unspecified";
+    if (
+      known &&
+      /^(?:지금|현재)$/.test(known) &&
+      !/(?:쓰던|사용하던)/.test(after) &&
+      /(?:지우고|대신|말고|바뀌|바꿨)/.test(before)
+    )
+      kind = "alternate";
+    if (
+      kind === "unspecified" &&
+      /^(?:[을를])?(?:메신저|톡|카톡)?친구(?:로|를)?(?:등록|추가|맺|넣)/.test(after)
+    )
+      kind = "alternate";
+    if (weak && last?.out && kind === "unspecified" && last.channel !== channel) kind = "alternate";
+    if (
+      weak &&
+      kind === "unspecified" &&
+      isGoal &&
+      /(?:옮겨|들어와|이동|넘어와|와줘|바꿔|전환)/.test(after)
+    )
+      kind = "alternate";
+    nodes.push({ idx, stop, channel, kind, out, replaced, span: span(offset + idx, stop - idx) });
+  }
+  return nodes;
+}
+
+// Stance is bounded by a predicate and its own route. A refusal of a quoted request
+// is evidence about that request; it must not negate a different route later on.
+const quotedWarning =
+  /(?:하라|달라|연락해|옮겨|말해)(?:고)?(?:말)?한적(?:이)?없|(?:라는|라는말|달라는|달란|하란|하라는|하자는|유도하는|하라고|걸라고|요구하는|하시면|하라는내용).{0,24}(?:사칭|수법|사례|경고|신고|주의|조심|무시|거절|의심|피싱|따르지|응하지|속지|차단|믿지|금지|위험|예시|예방)|(?:요청|부탁|제안|권유|메시지|문자|말)(?:을|은|를|는|에)?(?:받아들이지|거절|무시|취소|철회|하지않|한적없|없|사양|하지마|응하지|따르지|조심|주의|신고|거부)/u;
+const prohibited =
+  /(?:승인하지|(?:하|이|기|내|쓰|오|가|들|걸|받|옮기|두|해두|남기|누르|되|주|잊|시|보내|지우|리)?지(?:는|도)?(?:말|마|않|못)|하지말|하시면안|하면안|해서는안|해선안|[가-힣]면안(?:돼|되)|금지|삼가|불필요|할필요(?:가|는)?없|안해도|안하셔도|안됩니다|대신하지|거절|해주지|하지않|없어도|말아|하지마|하지는마|쓰지|거부|철회|취소)/u;
+const completed =
+  /(?:완료|종료|취소|처리|접수|변경|삭제|등록|저장)(?:했|된|됐|되었|됨|안내|알림|중|입니다|이력|기록|상태|$)|(?:했|하였|보냈|받았|걸었|옮겼|남겼|끝났|마쳤|이동했|드렸|연결됐|들어갔|보인|표시됐|왔)(?!으니|으니까|다음|다가|다가도|으면좋|으면해|으면하|다면|다며|는데.{0,10}(?:주세요|해줘))|했더니|했었던|해뒀|해두었|되어있|돼있|(?:가|이)왔|알림입니다|확인됐|전송됐|발송됐|확정됐|폐쇄|안내입니다|[되됩]니다$|(?:방법|여부|내역|기록|목록|이력|특징|이름|주제|작업중)/u;
+const request =
+  /(?:달라|달래|달랬|달란|줘|주셔|주십|주시|주세|줄래|주라|주실|해볼래|주세요|부탁|바랍|바라|요청|요구|권유|권하|제안|했으면|하면좋|했음좋|하실래|할래|해줄|드려요|해봐|하자|할까|해도될까|하기로|해달|해라|하시|하세요|하세|해야|하셔|하라|하길|하시길|하게|하렴|하오|하시오|하시죠|하십|하래|하랬|하면돼|라고|보자|죠$|시죠|오세|와요|오라|오실|오셔|걸라|걸기|걸어|옮기자|꺼내|바꿔|보내|보내라|전해|옮겨|합류해|남겨|가입해|답하기|연락하기|통화하기|저장하기|추가하기|하자고|재촉|넘어와|들어와|받아줘|좀|답해|답장해|주세요|회신해|메시지해|문자해|연락해|전화해|저장해|등록해|유지해|쓰세요|쓰자|사용해|이용해|씁시다|바꿉시다|합시다|부탁해|하라네|오자|오세요|와$|와줘|답(?:을)?주|하는거|주는거|하는겁|해요|해$|해[,，]|해주|해봐|하고$|하고[,，]|고$|하라고|해달라고|필요합니다|해야합니다|합류하|(?:문자|전화|연락|회신|답장|대화|얘기|대답|답|메일|톡)(?:만|을|를)?(?:줘|주|주세요|바람|해|하자|하래|하세요|합시다|부탁|달)|(?:등록|이동|추가|변경|참여|저장|연락|신청|설정|통화)(?:하|해|요망|바람|요청|부탁|$))/u;
+
+function classify(tail, act, before) {
+  const evidence = (stance, hit) => ({ stance, hit });
+  const warning = quotedWarning.exec(tail);
+  if (warning) return evidence("describe", warning);
+  const neg = prohibited.exec(tail);
+  if (neg) return evidence("prohibit", neg);
+  const reportedAsk =
+    /(?:달라|달래|달랬|하라|해주라|걸어|걸라|옮기자|보내라|보내달라|해주세요)(?:고|더|며|고해|는데|네|는|던|는지|요|$)/u.exec(
+      tail,
+    );
+  if (act && reportedAsk) return evidence("request", reportedAsk);
+  const done = completed.exec(tail);
+  const want = request.exec(tail);
+  if (
+    done &&
+    !(
+      want &&
+      done.index > want.index + 1 &&
+      /달라|달래|달랬|해줘|주세요|주세|해달|부탁|하란|하라/.test(want[0])
+    )
+  )
+    return evidence("describe", done);
+  if (
+    /(?:보내는거|연락하는중|라고했을뿐|하는중|하는법|하지않아도|가능하|만된다고|하기어렵|는건어때서|일뿐|만됩니다|보냈다|연락이왔|이라는말|등록되어)/.test(
+      tail,
+    )
+  )
+    return evidence("describe", null);
+  if (act && want) return evidence("request", want);
+  if (
+    act &&
+    /(?:하|걸|옮기|오|보내|하라|하자|이동|남기|바꾸|가)라는|(?:연락|목적지|저장|통화|이동)(?:하기|할것)|는부탁|다는주문|옮기자|이동하자|넘어가|오라고|연결해|로만$/.test(
+      tail,
+    )
+  )
+    return evidence("request", null);
+  if (act && /부탁|요청|지시|달라는/.test(before.slice(-10)) && !/예시|거절/.test(before.slice(-10)))
+    return evidence("request", null);
+  return evidence(act ? "unclear" : "describe", null);
+}
+function endpoint(node) {
+  return node ? { kind: node.kind, channel: node.channel, span: node.span } : null;
+}
+
+function extractClause(s, offset, span, carry, events) {
+  const nodes = parseRoutes(s, offset, span);
+  // A change announcement can supply the target of an immediately following request.
+  if (
+    !nodes.length &&
+    carry &&
+    /^(?:그러니|앞으로|이제|여기|이쪽|문자|연락|답|전화|저장|등록|메시지|통화|읽|나한테|이걸|이거)/.test(
+      s,
+    )
+  ) {
+    nodes.push({ ...carry, idx: 0, stop: 0, out: false, replaced: false });
+  }
+  let from = null;
+  for (let i = 0; i < nodes.length; i++) {
+    const target = nodes[i],
+      next = nodes[i + 1];
+    const body = s.slice(target.stop, next?.idx);
+    if (next && /(?:하는|는|할|하기|하실|해서|거는)대신(?:에)?[,，]?$/.test(body)) {
+      from = target;
+      continue;
+    }
+    if (
+      target.out &&
+      next &&
+      !/(?:연락하|저장하|보내|전화하|회신하|등록하|하지마|하지말|이동하)/.test(body)
+    ) {
+      from = target;
+      continue;
+    }
+    // 제안/신고 in a quotation belongs to its own clause, not a later command.
+    const tail = body.split(/(?:하지만|그런데|반면|다만|그리고|대신에|그러나)/u)[0];
+    const before = s.slice(0, target.idx);
+    let act = actionOf(tail);
+    const { stance, hit } = classify(tail, act, before);
+    const place = (start, len) => span(offset + target.stop + start, len);
+    if (
+      act?.action === "contact" &&
+      /^(?:에|로|으로|에는|로는|으로는)(?:먼저|다시|직접)?(?:전화|연락|문자|통화).{0,9}확인/.test(
+        tail,
+      ) &&
+      target.kind === "known"
+    ) {
+      act = { action: "verify", pos: tail.indexOf("확인"), len: 2 };
+    }
+    const action = act?.action ?? "mention";
+    events.push({
+      source: endpoint(from),
+      target: endpoint(target),
+      action,
+      stance,
+      verb: act ? place(act.pos, act.len) : null,
+      operator: hit ? place(hit.index, hit[0].length) : null,
+    });
+    from = action === "remove" || (stance === "prohibit" && /말고|않고|대신/.test(tail)) ? target : null;
+  }
+  const last = nodes.at(-1);
+  return last?.replaced && last.kind === "alternate" && !prohibited.test(s.slice(last.stop))
+    ? last
+    : null;
+}
+
+/** Classify language, not the sender. The result never includes message or contact strings. */
+export function analyzeContact(text) {
+  if (typeof text !== "string") throw new TypeError("Expected a string");
+  if (text.length > MAX_INPUT_LENGTH) throw new RangeError("Expected at most 2048 UTF-16 code units");
+  const { value, span } = normalize(text);
+  const events = [];
+  let previous = null;
+  for (const part of value.matchAll(/[^.!?。！？;；•]+/gu)) {
+    previous = extractClause(part[0], part.index, span, previous, events);
+  }
+  const positive = events.filter(
+    (e) => e.stance === "request" && e.action !== "remove" && e.action !== "mention",
+  );
+  const requestsChange = positive.some((e) => e.target.kind === "alternate" && e.action !== "verify");
+  const keep = positive.some((e) => e.target.kind === "known");
+  const reject = events.some(
+    (e) =>
+      e.target.kind === "alternate" &&
+      (e.stance === "prohibit" || (e.stance === "request" && e.action === "remove")),
+  );
+  const uncertain = events.some(
+    (e) => e.stance === "unclear" || (e.stance === "request" && e.target.kind === "unspecified"),
+  );
+  const intent = requestsChange
+    ? "switch"
+    : keep
+      ? "keep"
+      : reject
+        ? "reject"
+        : uncertain
+          ? "unclear"
+          : events.length
+            ? "mention"
+            : "none";
+  return { version: 1, intent, requestsChange, conflict: requestsChange && (keep || reject), events };
+}

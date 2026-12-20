@@ -1,0 +1,53 @@
+{
+  "name": "gyeotnun-engine",
+  "version": "0.1.0",
+  "description": "Korean contact-change intent parser with scoped negation, direction and source offsets. 한국어 연락처 변경 요청 분석기",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./src/index.d.ts",
+        "default": "./src/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "src",
+    "dist",
+    "LICENSE",
+    "README.md",
+    "README.en.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.js",
+    "benchmark": "node benchmark/score.mjs",
+    "demo": "node scripts/demo.mjs"
+  },
+  "keywords": [
+    "korean",
+    "nlp",
+    "intent-detection",
+    "privacy",
+    "contact-change",
+    "negation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zln02/gyeotnun-engine.git"
+  },
+  "homepage": "https://github.com/zln02/gyeotnun-engine#readme",
+  "author": "zln02",
+  "license": "UNLICENSED"
+}
