@@ -127,3 +127,15 @@ for (const [input, expected] of [
   ["새 전화번호가 맞는지 확인해 주세요.", false],
 ])
   test(input, () => assert.equal(analyze(input).requestsChange, expected));
+
+for (const [s, expected] of [
+  ["회신해 보세요, 새 이메일로요.", true],
+  ["회신해 보셨어요, 새 이메일로요?", false],
+  ["다른 채팅방을 쓰실 필요가 없어요.", false],
+  ["신규 문의처로 연락 가능해요.", false],
+  ["변경 후 연락처로 보내 주세요.", true],
+  ["변경 전 연락처로 보내 주세요.", false],
+  ["새 예약 번호로 고쳐 주세요.", true],
+  ["새 대화방은 그대로 두고 기존 방에 답장해 줘.", false],
+])
+  test("scope / " + s, () => assert.equal(analyze(s).requestsChange, expected));
