@@ -8,7 +8,7 @@ const read = (path) => readFileSync(new URL(path, import.meta.url), "utf8");
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 const sets = process.argv.slice(2);
 if (!sets.length) throw Error("Supply one or more dataset names");
-const baseline = execFileSync("git", ["show", "1d4098e:src/index.js"], {
+const baseline = execFileSync("git", ["show", "1d4098e9aa3f679d6a637abf84238a8e2127356f:src/index.js"], {
   encoding: "utf8",
   cwd: new URL(".", import.meta.url),
 });
@@ -31,7 +31,7 @@ const ids = new Set(),
   data = [],
   hashes = {};
 for (const set of sets) {
-  assert(/^(field-(kr|notice|followup|overseas)|direction-v2)$/.test(set));
+  assert(/^(field-(kr|notice|followup|overseas|fresh)|direction-v2)$/.test(set));
   const bytes = read(set + ".json");
   hashes[set] = sha(bytes);
   const rows = JSON.parse(bytes);
