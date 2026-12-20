@@ -1,6 +1,6 @@
 {
   "name": "gyeotnun-engine",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Korean contact-change intent parser with scoped negation, direction and source offsets. 한국어 연락처 변경 요청 분석기",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -15,6 +15,16 @@
       "require": {
         "types": "./dist/index.d.cts",
         "default": "./dist/index.cjs"
+      }
+    },
+    "./review": {
+      "import": {
+        "types": "./src/review.d.ts",
+        "default": "./src/review.js"
+      },
+      "require": {
+        "types": "./dist/review.d.cts",
+        "default": "./dist/review.cjs"
       }
     }
   },

@@ -68,6 +68,11 @@
     .answer { padding:1.15rem 0 1.35rem; border-bottom:1px solid var(--line) }
     h3 { font-size:clamp(1.4rem,2.4vw,1.83rem); letter-spacing:-.05em; line-height:1.28; color:var(--accent) }
     .answer p { margin-top:.5rem; color:var(--sub) }
+    #sources { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; margin-top:1.1rem }
+    #sources[hidden]{ display:none }
+    #sources p { font-size:.85rem; color:var(--sub); padding:.65rem .8rem; border-radius:.75rem; background:var(--muted) }
+    #sources strong { display:block; font-size:1rem; color:var(--ink); margin-top:.25rem }
+    #headline[data-review=true] { color:var(--stop) }
     #conflict { color:var(--stop); font-weight:650 }
     .legend { flex-wrap:wrap; gap:.65rem 1.1rem; margin-top:1.1rem; font-size:.875rem }
     .legend b { color:var(--ink); margin-right:auto; font-size:1rem }
@@ -169,8 +174,12 @@
             <h3 id="headline"></h3><p id="explain"></p>
             <p id="conflict" hidden>서로 다른 방향의 요청이 섞여 있어요. 각 구절을 따로 확인하세요.</p>
           </div>
+          <div id="sources" hidden>
+            <p>기기 내 학습 모델<strong id="learned"></strong></p>
+            <p>문장 규칙<strong id="parsed"></strong></p>
+          </div>
           <div id="evidence">
-            <div class="legend"><b>구절별 근거</b><span>연락 경로</span><span>행동·조건</span></div>
+            <div class="legend"><b>규칙이 찾은 구절</b><span>연락 경로</span><span>행동·조건</span></div>
             <ol id="events"></ol>
           </div>
         </section>
@@ -189,11 +198,11 @@
     </div>
     <p class="foot">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.1"/></svg>
-      문장의 표현만 분석해요. 발신자의 신원이나 사기 여부는 판단할 수 없어요.
+      변경 신호가 없어도 안전하다는 뜻은 아니에요. 발신자나 사기 여부는 확인할 수 없어요.
     </p>
   </main>
   <script type="module">
-import { analyzeContact } from '../src/index.js';
+import { reviewContact } from '../src/review.js';
 (() => {
   const get = id => document.getElementById(id);
   const editor = get('text');
@@ -266,6 +275,8 @@ import { analyzeContact } from '../src/index.js';
     editor.setAttribute('aria-invalid', String(over));
     get('events').replaceChildren();
     get('intent').textContent = '';
+    get('sources').hidden = true;
+    get('headline').dataset.review='false';
     get('conflict').hidden = true;
     get('evidence').hidden = true;
     get('json').hidden = true;
@@ -283,18 +294,28 @@ import { analyzeContact } from '../src/index.js';
       return;
     }
     try {
-      const result = analyzeContact(text);
+      const report = reviewContact(text);
+      const result = report.rules;
       const rows = result.events.map((event, i) => {
         const next = result.events[i + 1];
         const nearby = next?.source?.span.start ?? next?.target.span.start ?? text.length;
         return evidence(text, event, nearby);
       });
-      say(...labels[result.intent]);
-      get('intent').textContent = result.intent;
+      const check = report.decision === 'review';
+      const disagree = report.reasons.includes('disagreement');
+      get('headline').dataset.review = String(check);
+      if(check) say('원문을 다시 확인해 주세요', disagree
+        ? '두 분석 결과가 달라요. 어느 연락처로 무엇을 해 달라는지 직접 확인해 주세요.'
+        : '문장만으로는 판단하기 어려워요. 앞뒤 대화를 함께 확인해 주세요.');
+      else say(...labels[result.intent]);
+      get('intent').textContent = report.decision;
+      get('sources').hidden = false;
+      get('learned').textContent = report.reasons.some(r=>['weak_margin','no_features'].includes(r)) ? '판단 보류' : report.model.requestsChange ? '변경 신호 있음' : '변경 신호 없음';
+      get('parsed').textContent = {switch:'변경 요청', keep:'기존 경로 유지', reject:'사용 거절', mention:'단순 언급',unclear:'판단 보류',none:'단서 없음'}[result.intent];
       get('conflict').hidden = !result.conflict;
       get('events').replaceChildren(...rows);
       get('evidence').hidden = rows.length === 0;
-      get('raw').textContent = JSON.stringify(result, null, 2);
+      get('raw').textContent = JSON.stringify(report, null, 2);
       get('json').hidden = false;
     } catch {
       say('분석을 마치지 못했어요', '문장을 짧게 바꾸거나 예문을 다시 선택해 주세요.');

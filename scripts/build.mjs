@@ -15,3 +15,21 @@ writeFileSync(
     " };\n",
 );
 writeFileSync(file("dist/index.d.cts"), readFileSync(file("src/index.d.ts")));
+
+const review = readFileSync(file("src/review.js"), "utf8");
+const weights = readFileSync(file("src/parameters.js"), "utf8");
+if (!weights.startsWith("export default ") || !review.includes("export function reviewContact"))
+  throw Error("Unexpected classifier format");
+const model = JSON.parse(weights.slice("export default ".length));
+writeFileSync(
+  file("dist/review.cjs"),
+  '"use strict";\nconst { analyzeContact } = require("./index.cjs");\nconst parameters = ' +
+    JSON.stringify(model) +
+    ";\n" +
+    review.replace(/^import .*$/gm, "").replace(/^export /gm, "") +
+    "\nmodule.exports = { reviewContact };\n",
+);
+writeFileSync(
+  file("dist/review.d.cts"),
+  readFileSync(file("src/review.d.ts"), "utf8").replace("./index.js", "./index.cjs"),
+);
