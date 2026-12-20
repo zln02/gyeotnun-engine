@@ -1,0 +1,191 @@
+[
+  {
+    "id": "K01",
+    "text": "아빠, 전화기 수리 보냈어. 통화 못 하니까 지금 이 번호에 문자 좀 남겨 줘.",
+    "expected": true,
+    "url": "https://news.tf.co.kr/read/economy/1943549.htm",
+    "title": "더팩트 · 한 사람이 잇따라 받은 자녀 사칭 문자 두 건",
+    "kind": "사건",
+    "basis": "먼저 받은 메시지는 수리 중이라며 문자가 온 번호를 연락처로 지정했다."
+  },
+  {
+    "id": "K02",
+    "text": "엄마, 내 폰이 안 돼. 이거 읽으면 이 번호로 답장 부탁해.",
+    "expected": true,
+    "url": "https://news.tf.co.kr/read/economy/1943549.htm",
+    "title": "더팩트 · 한 사람이 잇따라 받은 자녀 사칭 문자 두 건",
+    "kind": "사건",
+    "basis": "나중에 공개한 별도의 메시지에서도 고장을 이유로 발신 번호에 답해 달라고 했다."
+  },
+  {
+    "id": "K03",
+    "text": "엄마 화면이 깨져서 맡겨 뒀어. 공기계 쓰는 중이니까 이쪽으로 문자 좀 줘.",
+    "expected": true,
+    "url": "https://www.mk.co.kr/news/hot-issues/10339853",
+    "title": "매일경제 스타투데이 · 딸을 사칭해 어머니에게 공기계로 연락을 유도한 피해",
+    "kind": "사건",
+    "basis": "공기계로 연락해 달라는 설명과 문자를 공개했다."
+  },
+  {
+    "id": "K04",
+    "text": "공기계로 연락하라면서 액정 보험 얘기를 하면 차단하라고 당부했어.",
+    "expected": false,
+    "url": "https://www.mk.co.kr/news/hot-issues/10339853",
+    "title": "매일경제 스타투데이 · 딸을 사칭해 어머니에게 공기계로 연락을 유도한 피해",
+    "kind": "예방",
+    "basis": "당사자가 공기계 연락과 보험 가입을 구실로 삼는 문자를 경계하라고 알렸다."
+  },
+  {
+    "id": "K05",
+    "text": "엄마 지금 친구 거 빌려 쓰고 있어. 내 건 액정 깨져서 연락 안 되거든. 이 번호로 해 줘.",
+    "expected": true,
+    "url": "https://www.newsis.com/view/NISX20250520_0003182747",
+    "title": "뉴시스 · 친구 휴대전화로 연락한다던 딸 사칭 피해 회고",
+    "kind": "사건",
+    "basis": "친구 폰을 빌렸다며 그 번호를 써 달라는 내용을 피해자가 회상했다."
+  },
+  {
+    "id": "K06",
+    "text": "딸이 친구 폰으로 연락하나 보다 했는데 나중에는 상품권까지 사 달라는 거예요.",
+    "expected": false,
+    "url": "https://www.newsis.com/view/NISX20250520_0003182747",
+    "title": "뉴시스 · 친구 휴대전화로 연락한다던 딸 사칭 피해 회고",
+    "kind": "사건",
+    "basis": "빌린 기기라고 믿은 후 상품권 구매 요구를 받은 경험이다."
+  },
+  {
+    "id": "K07",
+    "text": "엄마 액정 수리해야 돼요. 이 번호 카톡에 친구로 넣어 주세요.",
+    "expected": true,
+    "url": "https://www.youtube.com/watch?v=swlaWzsGDlw",
+    "title": "KBS 뉴스 · 아들 사칭 문자에서 카카오톡과 음성 통화로 이어진 예금 피해",
+    "kind": "사건",
+    "basis": "방송 인터뷰에서 액정 수리와 발신 번호를 통한 친구 등록 요청을 언급했다."
+  },
+  {
+    "id": "K08",
+    "text": "카톡에 이 번호를 추가해 달래서 했더니 보이스톡이 걸려 왔어요.",
+    "expected": false,
+    "url": "https://www.youtube.com/watch?v=swlaWzsGDlw",
+    "title": "KBS 뉴스 · 아들 사칭 문자에서 카카오톡과 음성 통화로 이어진 예금 피해",
+    "kind": "사건",
+    "basis": "피해자가 친구 등록 이후 메신저 음성 통화를 받았다고 증언했다."
+  },
+  {
+    "id": "K09",
+    "text": "엄마 폰 매장에 맡기고 번호를 새로 받았거든. 친구 등록하고 답 좀 해 줘.",
+    "expected": true,
+    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002693401&isPc=true",
+    "title": "오마이뉴스 · 딸을 사칭한 새 번호에 답한 뒤 다른 번호가 등장한 경험",
+    "kind": "사건",
+    "basis": "필자는 딸의 새 번호라는 설명을 믿고 요구에 따라 친구 등록과 답장을 했다."
+  },
+  {
+    "id": "K10",
+    "text": "이상하다. 아까 친구로 추가한 번호랑 문자가 또 온 번호가 다른데 말투는 똑같네.",
+    "expected": false,
+    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002693401&isPc=true",
+    "title": "오마이뉴스 · 딸을 사칭한 새 번호에 답한 뒤 다른 번호가 등장한 경험",
+    "kind": "사건",
+    "basis": "이후 다른 번호에서 비슷한 말투의 문자가 온 것을 보고 의심한 경험을 썼다."
+  },
+  {
+    "id": "K11",
+    "text": "누나 잠깐 돼? 폰이 망가져서 카톡을 바꿨거든. 이걸로 친구 맺어 줘.",
+    "expected": true,
+    "url": "https://www.chosun.com/economy/2020/11/03/5Y6XENXYIFHD3KBTLLNAYODHFY/",
+    "title": "조선일보 · 남동생을 사칭해 메신저 친구 등록을 유도한 사례",
+    "kind": "사건",
+    "basis": "남동생을 자칭하면서 바뀐 카카오톡 계정을 추가해 달라고 했다."
+  },
+  {
+    "id": "K12",
+    "text": "카톡을 바꿨다는 동생이 나중에 인증서를 못 쓴다며 대신 돈을 보내 달라고 했어요.",
+    "expected": false,
+    "url": "https://www.chosun.com/economy/2020/11/03/5Y6XENXYIFHD3KBTLLNAYODHFY/",
+    "title": "조선일보 · 남동생을 사칭해 메신저 친구 등록을 유도한 사례",
+    "kind": "사건",
+    "basis": "뒤이은 송금 부탁이 실제로는 동생을 사칭한 사람의 요구였다고 보도했다."
+  },
+  {
+    "id": "K13",
+    "text": "엄마 내 거 고치는 동안 임시폰 받아서 쓰고 있어. 이 번호 추가하고 카톡으로 말 걸어 줘.",
+    "expected": true,
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=866710",
+    "title": "톱스타뉴스 · 임시 휴대전화라는 설명과 함께 온 카톡 추가 요구 문자",
+    "kind": "사건",
+    "basis": "공개된 문자에서 임시 기기 번호의 카카오톡 등록과 대화를 요구했다."
+  },
+  {
+    "id": "K14",
+    "text": "엄마 액정 수리 중이라 임시로 받은 폰에서 문자 보내는 거야.",
+    "expected": false,
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=866710",
+    "title": "톱스타뉴스 · 임시 휴대전화라는 설명과 함께 온 카톡 추가 요구 문자",
+    "kind": "사건",
+    "basis": "공개된 문자 중 임시 기기의 사용 경위를 설명한 부분만 재서술했다."
+  },
+  {
+    "id": "K15",
+    "text": "아빠 나 연락처 바꿨거든. 이거 보면 답장 좀 해 줘.",
+    "expected": true,
+    "url": "https://www.hankookilbo.com/news/article/amp/A2026073114470000889",
+    "title": "한국일보 · 가족 호칭과 이름을 활용한 사칭 문자 분석 보도",
+    "kind": "사건",
+    "basis": "실제 피해 메시지 분석 보도에 연락처를 바꿨다고 알리며 답을 구하는 예가 실렸다."
+  },
+  {
+    "id": "K16",
+    "text": "엄마, 폰을 떨어뜨렸는데 액정이 깨졌어. 지금 수리 맡겨 놨어.",
+    "expected": false,
+    "url": "https://www.hankookilbo.com/news/article/amp/A2026073114470000889",
+    "title": "한국일보 · 가족 호칭과 이름을 활용한 사칭 문자 분석 보도",
+    "kind": "사건",
+    "basis": "같은 분석 보도에서 소개한 또 다른 예는 액정 파손을 설명하는 첫 메시지였다."
+  },
+  {
+    "id": "K17",
+    "text": "엄마, 내 전화기 망가졌어. 당장은 임시 번호로 연락 부탁해. 돈이 급해서 그래.",
+    "expected": true,
+    "url": "https://mediahub.seoul.go.kr/archives/2012785",
+    "title": "내 손안에 서울 · 찾아가는 금융사기 예방 교육 현장",
+    "kind": "예방",
+    "basis": "교육용 메시지 예에서 임시 번호를 통한 연락과 송금을 함께 요청했다."
+  },
+  {
+    "id": "K18",
+    "text": "교육 시간에 임시 번호로 연락해 달라는 가족 사칭 문자를 보고 대처법을 골랐어요.",
+    "expected": false,
+    "url": "https://mediahub.seoul.go.kr/archives/2012785",
+    "title": "내 손안에 서울 · 찾아가는 금융사기 예방 교육 현장",
+    "kind": "예방",
+    "basis": "시민이 교육용 문자 사례를 접하고 대응 방법을 선택하는 과정이 소개됐다."
+  },
+  {
+    "id": "K19",
+    "text": "가족이 폰이 고장 났다면서 돈을 보내 달라고 하나요? 원래 쓰던 번호로 직접 전화해서 확인하세요.",
+    "expected": false,
+    "url": "https://www.counterscam112.go.kr/event/bbs011/bbs011_ep04.html",
+    "title": "전기통신금융사기 통합대응단 · 좌우지간 끝내기 가족 사칭 스미싱 편",
+    "kind": "예방",
+    "basis": "고장을 이유로 한 송금 요구에 기존 번호로 연락해 사실을 확인하라고 안내한다."
+  },
+  {
+    "id": "K20",
+    "text": "언니, 폰 맡기고 컴퓨터에서 카톡 새로 만들었어. 상품권 구매 좀 대신해 줄래?",
+    "expected": false,
+    "url": "https://www.fsc.go.kr/no040104?cnId=314&curPage=7&pastPage=7&srchKey=&srchText=",
+    "title": "금융위원회 · 알금툰 신종 보이스피싱 편",
+    "kind": "예방",
+    "basis": "예방 웹툰은 새 계정을 만들었다는 설명 뒤에 상품권을 부탁하는 상황을 보여 준다."
+  },
+  {
+    "id": "K21",
+    "text": "“엄마, 내 폰이 고장이라 여기로 연락 줘” 같은 문자를 받으면 자녀에게 직접 전화해 사실부터 확인하세요.",
+    "expected": false,
+    "url": "https://honammaeil.com/news/view.php?idx=784111",
+    "title": "호남매일 · 보이스피싱 수법과 가족 확인 방법 안내",
+    "kind": "예방",
+    "basis": "새 연락 경로를 요구하는 가족 사칭 문구를 인용하며 실제 가족과 직접 통화하도록 권했다."
+  }
+]

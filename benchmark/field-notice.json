@@ -1,0 +1,182 @@
+[
+  {
+    "id": "N01",
+    "text": "메일 시스템에 문제가 생겼습니다. 전에 보내신 문서나 빠진 것 같은 자료는 임시로 바꾼 메일 [메일]로 다시 보내 주세요.",
+    "expected": true,
+    "url": "https://www.bodybuilding.or.kr/news_branch_notice/?bmode=view&idx=173643892&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board",
+    "title": "임시 이메일 주소 변경 안내",
+    "kind": "공지",
+    "basis": "시스템 오류 때문에 기존 주소로 보낸 자료나 누락 우려가 있는 문서를 임시 주소로 재발송해 달라는 공지다."
+  },
+  {
+    "id": "N02",
+    "text": "교내 전화번호 개편으로 학과 사무실은 [번호], 수업 담당은 [번호]로 번호가 바뀌었습니다.",
+    "expected": false,
+    "url": "https://enveng.uos.ac.kr/board/sbbs52/327?page=22",
+    "title": "학과사무실 전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "교내 전화 개편과 부서별 변경 번호를 알리고 담당 업무를 나열한다."
+  },
+  {
+    "id": "N03",
+    "text": "사업자 연락처가 바뀌었어요. 메일은 그대로 쓰셔도 되고, 전화 문의는 앞으로 바뀐 번호 [번호]로 부탁드립니다.",
+    "expected": true,
+    "url": "https://craftm.kr/notices/2026-12-12-business-phone-number-change",
+    "title": "사업자 전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "이메일은 이전과 같이 이용할 수 있고 전화로 문의할 때에는 바뀐 번호로 연락해 달라고 요청한다."
+  },
+  {
+    "id": "N04",
+    "text": "조직이 개편돼 도서관 전화번호가 [번호]에서 [번호]로 달라졌습니다. 참고해 주세요.",
+    "expected": false,
+    "url": "https://jindo.go.kr/library/Notice/10/read/1658",
+    "title": "도서관 전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "조직 개편 전후의 번호를 함께 적고 이용자에게 참고를 요청한다."
+  },
+  {
+    "id": "N05",
+    "text": "예전 메일도 받습니다. 다만 앞으로 제품이나 견적에 관한 문의는 새 공식 이메일 [메일]을 이용해 주세요.",
+    "expected": true,
+    "url": "https://www.hkis.co.kr/notices/official-email-address-change",
+    "title": "공식 이메일 주소 변경 안내",
+    "kind": "공지",
+    "basis": "이전 계정으로도 수신이 된다고 밝히면서 새로 문의하는 고객에게 변경된 주소를 쓰도록 안내한다."
+  },
+  {
+    "id": "N06",
+    "text": "기존 카카오톡 채널은 8월 말에 닫습니다. 진료 소식을 받으시려면 새 공식 채널을 추가해 주세요.",
+    "expected": true,
+    "url": "https://www.cnpskin.com/pc/cnp/community/news/notice.html?bmain=view&jijummid=cnpskin25&uid=19219",
+    "title": "카카오톡 공식 채널 변경 안내",
+    "kind": "공지",
+    "basis": "기존 채널이 종료될 예정이라 병원 소식을 받을 새 카카오톡 채널의 추가를 요청한다."
+  },
+  {
+    "id": "N07",
+    "text": "사무실을 새 건물로 옮겼습니다. 대표전화는 [번호]이고 내선은 이전과 같습니다.",
+    "expected": false,
+    "url": "https://www.kosac.re.kr/menus/270/boards/386/posts/37341?bbIdx=28892&brdCodeValue=&brdType=R&searchField=titlecontent&searchText=%EA%B2%B0%EA%B3%BC&thisPage=1",
+    "title": "사옥이전 안내",
+    "kind": "공지",
+    "basis": "새 사옥 주소와 대표번호를 기재하고 내선은 유지한다고 명시한다."
+  },
+  {
+    "id": "N08",
+    "text": "의원 전화가 [번호]로 바뀌었어요. 나중에 전화로 물어보실 게 있다면 이 번호로 연락해 주세요.",
+    "expected": true,
+    "url": "https://easyclinic.kr/boards/53/view",
+    "title": "전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "의원 전화번호가 달라져 이후 전화 문의는 변경 번호로 해 달라고 한다."
+  },
+  {
+    "id": "N09",
+    "text": "교환기를 연동하면 통신사를 옮기거나 번호를 바꾸지 않고도 지금 쓰는 번호 그대로 부가 서비스를 쓸 수 있습니다.",
+    "expected": false,
+    "url": "https://biz.atalk.co.kr/faq/345",
+    "title": "다른 통신사의 기존 번호 유지 가능 여부",
+    "kind": "공지",
+    "basis": "기업용 통신 서비스 문답에서 기존 회선과 번호를 유지한 채 연동할 수 있다고 설명한다."
+  },
+  {
+    "id": "N10",
+    "text": "기존 행정전화로는 연결이 안 됩니다. 상담을 원하시면 아래 바뀐 번호로 연락 바랍니다. 직통 [번호], 대표 [번호].",
+    "expected": true,
+    "url": "https://www.hongcheon.go.kr/mental/selectBbsNttView.do?bbsNo=19&key=984&nttNo=138329",
+    "title": "전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "기존 행정전화 연결이 종료되어 직통과 대표번호를 공지하고 변경 번호 사용을 부탁한다."
+  },
+  {
+    "id": "N11",
+    "text": "재단 메일의 도메인이 바뀌었습니다. 이제부터는 바뀐 메일 주소([메일])로 연락 부탁드려요.",
+    "expected": true,
+    "url": "https://www.soaam.net/archives/8471",
+    "title": "재단 이메일 주소 변경 안내",
+    "kind": "공지",
+    "basis": "이메일 도메인 교체를 알리며 앞으로의 연락에는 변경된 메일 주소를 쓰라고 요청한다."
+  },
+  {
+    "id": "N12",
+    "text": "지금 통화하신 번호는 [번호]로도 연결할 수 있습니다.",
+    "expected": false,
+    "url": "https://www.gogomobile.co.kr/main/etc_service",
+    "title": "번호변경안내서비스의 기본 안내 문구",
+    "kind": "공지",
+    "basis": "통신사의 번호 변경 서비스에 실린 안내 문구는 다른 번호로도 통화할 수 있다고 설명한다."
+  },
+  {
+    "id": "N13",
+    "text": "학과 사무실 위치와 전화번호가 달라졌습니다. 궁금한 점은 아래 연락처로 연락하시거나 방문해 주세요. 전화 [번호].",
+    "expected": true,
+    "url": "https://home.sejong.ac.kr/bbs/bbsview.do?bbsid=1486&currentPage=1&pkid=9347&searchField=&searchValue=&wslID=gmcenter",
+    "title": "학과사무실 위치 및 전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "변경된 위치와 전화번호를 게시하고 문의가 있는 학생에게 연락이나 방문을 요청한다."
+  },
+  {
+    "id": "N14",
+    "text": "등록된 이메일이나 휴대전화를 쓸 수 없어 직접 메일 주소를 바꾸기 어렵다면 고객 지원에 문의해 주세요.",
+    "expected": false,
+    "url": "https://wargaming.net/support/ko/products/heat/article/10192/?redirect_lang=ko",
+    "title": "계정 이메일 변경 도움말",
+    "kind": "공지",
+    "basis": "계정 정보를 직접 수정하지 못할 때 고객 지원에 문의하도록 안내하고 지원 창구 변경을 요구하지 않는다."
+  },
+  {
+    "id": "N15",
+    "text": "학회에서 보낸 메일이 스팸으로 가지 않도록 주소록에 새 대표 메일 [메일]을 등록해 주세요.",
+    "expected": true,
+    "url": "https://www.kosds.or.kr/boards/notice/41837/detail/community/notice/",
+    "title": "홈페이지와 대표 이메일 주소 변경 안내",
+    "kind": "공지",
+    "basis": "홈페이지와 대표 메일 변경 공지 중 스팸 분류 예방을 위한 새 이메일 주소 등록 요청에 해당한다."
+  },
+  {
+    "id": "N16",
+    "text": "학군단 이메일이 다음과 같이 바뀌었으니 참고 부탁드립니다.",
+    "expected": false,
+    "url": "https://www.bufs.ac.kr/bbs/board.php?bo_table=rotc_board&wr_id=23",
+    "title": "학군단 이메일 변경 안내",
+    "kind": "공지",
+    "basis": "대학 공지에서 부서 이메일 변경 사실을 알리고 참고를 부탁한다."
+  },
+  {
+    "id": "N17",
+    "text": "대표 이메일과 팩스 번호가 변경됐습니다. 발주나 세금계산서 관련 연락은 앞으로 새 이메일 주소로 주세요.",
+    "expected": true,
+    "url": "https://www.sungwools.com/bbs/news/view.asp?find=&pagec=3&searchword=&seq=123",
+    "title": "이메일 및 팩스 주소 변경 안내",
+    "kind": "공지",
+    "basis": "회사에서 팩스와 메일 변경을 함께 알리며 견적과 발주 등 업무 연락에 새 이메일을 쓰도록 요청한다."
+  },
+  {
+    "id": "N18",
+    "text": "박물관 대표번호가 [번호]로 바뀝니다. 2025년 말까지는 기존 번호로도 통화하실 수 있으니 참고하세요.",
+    "expected": false,
+    "url": "https://smuseum.suwon.go.kr/sw/board/read?boardManagementNo=51&boardNo=2645&menuLevel=&menuNo=&page=&searchCategory=&searchType=&searchWord=",
+    "title": "박물관 전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "행정기관의 번호 개편 공지에서 박물관 옛 번호의 한시적 사용 가능 기간을 알린다."
+  },
+  {
+    "id": "N19",
+    "text": "고객센터는 전화와 채팅을 함께 운영하다가 카카오톡 상담으로 통합합니다. 문의는 카카오톡 채널에 남겨 주시면 순서대로 답변드리겠습니다.",
+    "expected": true,
+    "url": "https://www.dalock.kr/notice",
+    "title": "고객센터 운영 채널 변경 안내",
+    "kind": "공지",
+    "basis": "고객센터가 전화와 채팅 중 채팅만 운영하기로 하고 문의를 카카오톡으로 남기도록 안내한다."
+  },
+  {
+    "id": "N20",
+    "text": "학회 메일이 업무별로 바뀌었습니다. 문의나 자료를 보낼 때는 담당 업무에 맞는 주소를 이용해 주세요. 어느 쪽인지 모르면 대표 메일 [메일]로 문의하세요.",
+    "expected": true,
+    "url": "https://www.ksicon.or.kr/index.php?bo_idx=2&hCode=BOARD&idx=250&page=view&sfl=&stx=",
+    "title": "공식 이메일 주소 변경 안내",
+    "kind": "공지",
+    "basis": "신규 업무별 계정 이용을 요청하며 업무 구분이 어려운 경우 대표 계정으로 문의할 수 있도록 안내한다."
+  }
+]
