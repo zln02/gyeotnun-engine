@@ -34,7 +34,7 @@ writeFileSync(
   readFileSync(file("src/review.d.ts"), "utf8").replace("./index.js", "./index.cjs"),
 );
 
-const frames = ["src/frame-core.js", "src/frames.js"]
+const frames = ["src/frame-core.js", "src/frame-policy.js", "src/frames.js"]
   .map((n) => readFileSync(file(n), "utf8"))
   .join("\n");
 const extra = readFileSync(file("src/context-weights.js"), "utf8").replace(/^export default /, "");

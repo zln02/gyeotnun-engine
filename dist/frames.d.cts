@@ -6,7 +6,7 @@ export interface FrameReview {
   version: 1;
   /** Contact redirection only. Never authorizes an action or authenticates a sender. */
   decision: ContactReview["decision"];
-  reasons: ("no_features" | "weak_margin" | "conflict" | "weak_route")[];
+  reasons: ("no_features" | "weak_margin" | "conflict" | "weak_route" | "route_conflict")[];
   model: {
     id: "ko-frame-v1";
     /** Selected sequence model hypothesis. Check decision before displaying it. */

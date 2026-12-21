@@ -53,7 +53,14 @@
     button, summary { min-height:2.875rem; cursor:pointer; font-weight:650; letter-spacing:-.025em }
     button { min-width:2.875rem; padding:.4rem .6rem; border-radius:.65rem }
     :focus-visible { outline:3px solid var(--focus); outline-offset:3px }
-    .modes { margin:1.05rem 0 .9rem; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); padding:.25rem; border-radius:.85rem; background:var(--muted); gap:.2rem }
+    .modes { margin:1.05rem 0 .9rem; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); padding:.25rem; border-radius:.85rem; background:var(--muted); gap:.2rem }
+    #roles[hidden]{ display:none }
+    #roles { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem 1rem; margin-top:1rem }
+    #roles p { font-size:.875rem; color:var(--sub) }
+    #roles strong { display:block; font-size:1.12rem; color:var(--ink); margin-top:.08rem }
+    .why summary { padding-inline:0; border-radius:.5rem }
+    #roles p:last-child strong { color:var(--accent) }
+    details.why { margin-top:1rem; border-top:1px solid var(--line) }
     .modes button { color:var(--sub); padding:.35rem .15rem; font-size:.95rem }
     .modes [aria-pressed=true] { background:var(--accent); color:var(--paper) }
     textarea { width:100%; min-height:9.5rem; resize:vertical; display:block; font-size:1.22rem; line-height:1.65;
@@ -143,7 +150,7 @@
     <div class="intro">
       <div>
         <h1>어디로 연락하라는 말일까요?</h1>
-        <p>두 예문을 번갈아 보세요. 같은 단어로도 요청과 금지의 대상이 바뀌어요.</p>
+        <p>누가 누구에게 연락할지, 나중에 부탁을 고치거나 취소했는지 확인해 보세요.</p>
       </div>
       <svg viewBox="0 0 202 86" stroke-width="3" aria-hidden="true">
         <path d="M14 60h41c38 0 40-36 76-36h47m-12-11 12 11-12 11"/>
@@ -160,7 +167,8 @@
           <h2 id="prompt"><label for="text">시험할 문장</label></h2>
           <div class="modes" role="group" aria-label="예문 전환 또는 직접 입력">
             <button type="button" aria-pressed="true">새 번호로</button>
-            <button type="button" aria-pressed="false">기존 번호로</button>
+            <button type="button" aria-pressed="false">정정</button>
+            <button type="button" aria-pressed="false">취소</button>
             <button type="button" aria-pressed="false">직접 입력</button>
           </div>
           <textarea id="text" rows="3" autocomplete="off" autocorrect="off" autocapitalize="off"
@@ -172,16 +180,19 @@
           <div class="row"><h2 id="out">분석 결과</h2><span class="key" id="intent"></span></div>
           <div class="answer" role="status" aria-atomic="true">
             <h3 id="headline"></h3><p id="explain"></p>
-            <p id="conflict" hidden>서로 다른 방향의 요청이 섞여 있어요. 각 구절을 따로 확인하세요.</p>
           </div>
+          <div id="roles" hidden></div>
+          <details id="why" class="why"><summary>원문에서 찾은 표현 비교<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p id="conflict" hidden>문장 규칙이 여러 방향의 요청을 찾았어요. 마지막 부탁과 비교하세요.</p>
           <div id="sources" hidden>
-            <p>기기 내 학습 모델<strong id="learned"></strong></p>
+            <p>문장 흐름<strong id="learned"></strong></p>
             <p>문장 규칙<strong id="parsed"></strong></p>
           </div>
           <div id="evidence">
             <div class="legend"><b>규칙이 찾은 구절</b><span>연락 경로</span><span>행동·조건</span></div>
             <ol id="events"></ol>
           </div>
+          </details>
         </section>
       </div>
       <details id="json">
@@ -202,22 +213,21 @@
     </p>
   </main>
   <script type="module">
-import { reviewContact } from '../src/review.js';
+import { inferContact } from '../src/frames.js';
 (() => {
   const get = id => document.getElementById(id);
   const editor = get('text');
   const modes = [...document.querySelectorAll('.modes button')];
-  const examples = [
-    '새 번호로 연락하고 기존 번호로는 연락하지 마세요.',
-    '기존 번호로 연락하고 새 번호로는 연락하지 마세요.'
-  ];
-  const labels = {
-    switch: ['연락 경로를 바꿔 달라는 요청', '다른 번호나 채널을 쓰라는 표현을 찾았어요.'],
-    keep: ['기존 경로를 쓰라는 요청', '원래 쓰던 연락 경로를 유지하라는 표현을 찾았어요.'],
-    reject: ['경로 사용을 말리는 표현', '어떤 행동을 하지 말라고 했는지 살펴보세요.'],
-    mention: ['연락 경로에 대한 언급', '경로를 바꾸라는 직접적인 요청은 뚜렷하지 않아요.'],
-    unclear: ['방향을 정하기 어려워요', '어떤 경로를 쓰라는 뜻인지 앞뒤 문장을 더 살펴보세요.'],
-    none: ['연락 경로 단서를 찾지 못했어요', '연락할 곳과 행동을 함께 적거나 다른 예문을 골라 보세요.']
+  const initial = "엄마, 나 아들이야. 아빠한테 새 번호로 연락해 줘.";
+  const examples = [initial,initial+' 정정할게. 기존 번호로 연락해 줘.',initial+' 그 말은 취소야.'];
+  const messages = {
+    switch:['다른 경로로 연락해 달라는 요청','원문에 나온 사람과 연락처를 확인하세요.'],
+    replace:['다른 경로로 고친 요청','앞선 부탁과 마지막 부탁이 달라요.'],
+    restore:['원래 경로로 정정한 요청','앞서 말한 곳과 마지막에 지정한 곳을 구분해 보세요.'],
+    keep:['원래 경로를 유지하는 요청','연락처를 바꿔 달라는 신호가 뚜렷하지 않아요.'],
+    report:['변경 요청을 찾지 못했어요','안내나 인용일 수 있어요. 앞뒤 내용을 살펴보세요.'],
+    self:['말한 사람이 직접 하겠다는 표현','상대에게 연락처를 바꿔 달라는 신호가 뚜렷하지 않아요.'],
+    cancel:['요청을 취소하거나 말리는 표현','앞서 나온 연락 경로가 여전히 유효한지 원문을 확인하세요.']
   };
   const stance = {request:'요청', prohibit:'금지', describe:'설명', unclear:'불명확'};
   const action = {contact:'연락', save:'저장', move:'이동', remove:'삭제', verify:'확인', mention:'언급'};
@@ -276,6 +286,9 @@ import { reviewContact } from '../src/review.js';
     get('events').replaceChildren();
     get('intent').textContent = '';
     get('sources').hidden = true;
+    get('roles').hidden = true;
+    get('roles').replaceChildren();
+    get('why').hidden = true;
     get('headline').dataset.review='false';
     get('conflict').hidden = true;
     get('evidence').hidden = true;
@@ -294,23 +307,33 @@ import { reviewContact } from '../src/review.js';
       return;
     }
     try {
-      const report = reviewContact(text);
-      const result = report.rules;
+      const report = inferContact(text);
+      const result = report.prior.rules;
       const rows = result.events.map((event, i) => {
         const next = result.events[i + 1];
         const nearby = next?.source?.span.start ?? next?.target.span.start ?? text.length;
         return evidence(text, event, nearby);
       });
       const check = report.decision === 'review';
-      const disagree = report.reasons.includes('disagreement');
       get('headline').dataset.review = String(check);
-      if(check) say('원문을 다시 확인해 주세요', disagree
-        ? '두 분석 결과가 달라요. 어느 연락처로 무엇을 해 달라는지 직접 확인해 주세요.'
-        : '문장만으로는 판단하기 어려워요. 앞뒤 대화를 함께 확인해 주세요.');
-      else say(...labels[result.intent]);
-      get('intent').textContent = report.decision;
+      if(check) say('원문에서 확인해 주세요', '마지막에 어느 곳으로 연락하라는지 분명하지 않아요. 앞뒤 대화와 함께 살펴보세요.');
+      else say(...messages[report.model.state]);
+      get('intent').textContent = check?'판단 보류':'모델의 추정';
+      get('why').hidden = false;
       get('sources').hidden = false;
-      get('learned').textContent = report.reasons.some(r=>['weak_margin','no_features'].includes(r)) ? '판단 보류' : report.model.requestsChange ? '변경 신호 있음' : '변경 신호 없음';
+      get('learned').textContent = check?'판단 보류':messages[report.model.state][0];
+      if(!check){
+        const items = [['requester','부탁한 사람'],['actor','연락을 할 사람'],['recipient','연락받을 사람'],['route','마지막 연락 경로']];
+        if(report.roles.discarded)items.splice(3,0,['discarded','앞서 나온 다른 경로']);
+        if(['report','self','cancel'].includes(report.model.state))items.length=0;
+        for(const [k,label] of items){
+          const span=report.roles[k];
+          const card=line('p','',label);
+          card.append(line('strong','',span?text.slice(span.start,span.end):'확인 어려움'));
+          get('roles').append(card);
+        }
+        get('roles').hidden=!items.length;
+      }
       get('parsed').textContent = {switch:'변경 요청', keep:'기존 경로 유지', reject:'사용 거절', mention:'단순 언급',unclear:'판단 보류',none:'단서 없음'}[result.intent];
       get('conflict').hidden = !result.conflict;
       get('events').replaceChildren(...rows);
@@ -326,10 +349,10 @@ import { reviewContact } from '../src/review.js';
     select(index);
     editor.value = examples[index] ?? draft;
     render();
-    if (index === 2) editor.focus();
+    if (index === 3) editor.focus();
   }));
   editor.addEventListener('input', event => {
-    select(2);
+    select(3);
     draft = editor.value;
     if (!event.isComposing) render();
   });
@@ -339,7 +362,7 @@ import { reviewContact } from '../src/review.js';
   });
   get('clear').addEventListener('click', () => {
     draft = '';
-    modes[2].click();
+    modes[3].click();
   });
   editor.value = examples[0];
   render();

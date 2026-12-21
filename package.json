@@ -59,7 +59,7 @@
     "benchmark:evidence": "node benchmark/evaluate.mjs direction-v2",
     "benchmark:latency": "node benchmark/latency.mjs",
     "benchmark:020": "node benchmark/evaluate.mjs field-reserve-kr field-reserve-notice",
-    "benchmark:frames": "node benchmark/frames/report.mjs && node benchmark/frames/report.mjs --final"
+    "benchmark:frames": "node benchmark/frames/report.mjs && node benchmark/frames/report.mjs --second && node benchmark/frames/report.mjs --release"
   },
   "keywords": [
     "korean",

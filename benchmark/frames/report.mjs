@@ -4,10 +4,14 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { inferContact as first } from "./draft.mjs";
 import { inferContact as release } from "../../src/frames.js";
-const final = process.argv.includes("--final");
-const inferContact = final ? release : first;
+import { assessFrame } from "../../src/frame-policy.js";
+const last = process.argv.includes("--release");
+const final = last || process.argv.includes("--second");
+const second = (text) => assessFrame(text).report;
+const inferContact = last ? release : final ? second : first;
 import { reviewContact } from "../../src/review.js";
-const path = (n) => new URL((final ? "../check/" : "") + n + ".json", import.meta.url);
+const path = (n) =>
+  new URL((last ? "../release/" : final ? "../check/" : "") + n + ".json", import.meta.url);
 const read = (n) => JSON.parse(readFileSync(path(n)));
 const hashes = read("sealed");
 const digest = (b) => createHash("sha256").update(b).digest("hex");
@@ -45,6 +49,7 @@ const oldNames = [
   "direction-v2",
 ];
 if (final) oldNames.push("frames/family", "frames/notice", "frames/world", "frames/roles");
+if (last) oldNames.push("check/family", "check/notice", "check/world", "check/roles");
 for (const f of oldNames)
   for (const r of read("../" + f)) {
     if (r.url) urls.add(key(r.url));
@@ -111,6 +116,7 @@ function infer(r) {
     sequence: x.model.sequenceMargin > 0,
     combined: x.model.margin > 0,
     previous: p.decision,
+    second: last ? second(text).decision : undefined,
     current: x.decision,
     draft: final ? first(text).decision : undefined,
     reason: x.reasons,
@@ -144,6 +150,7 @@ function summary(rows) {
   for (const key of ["rule", "char", "sequence", "combined", "previous", "current"])
     out[key] = score(rows, key);
   if (final) out.draft = score(rows, "draft");
+  if (last) out.second = score(rows, "second");
   out.slots = {};
   for (const name of fields) {
     const vals = rows.map((r) => r.spans[name]).filter(Boolean);
@@ -172,19 +179,25 @@ function summary(rows) {
   }
   return out;
 }
-const web = ["family", "notice", "world"].flatMap(check).map(infer);
+const groups = last ? ["notice", "world"] : ["family", "notice", "world"];
+const web = groups.flatMap(check).map(infer);
 const roles = check("roles").map(infer);
 for (const pair of new Set(roles.map((r) => r.pair)))
   assert.equal(roles.filter((r) => r.pair === pair).length, 2);
 const replay = ["family", "notice", "world"].flatMap((f) => read("../ml/" + f)).map(infer);
 const result = { web: summary(web), roles: summary(roles), trainingReplay: summary(replay), groups: {} };
-for (const g of ["family", "notice", "world"])
-  result.groups[g] = summary(web.filter((r) => r.group === g));
+for (const g of groups) result.groups[g] = summary(web.filter((r) => r.group === g));
 if (final) {
   result.firstWebReplay = summary(
     ["family", "notice", "world"].flatMap((f) => read("../frames/" + f)).map(infer),
   );
   result.firstRolesReplay = summary(read("../frames/roles").map(infer));
+}
+if (last) {
+  result.secondWebReplay = summary(
+    ["family", "notice", "world"].flatMap((f) => read("../check/" + f)).map(infer),
+  );
+  result.secondRolesReplay = summary(read("../check/roles").map(infer));
 }
 const duplicate = web
   .concat(roles)
