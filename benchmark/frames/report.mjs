@@ -2,9 +2,12 @@
 import assert from "node:assert/strict";
 import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
-import { inferContact } from "../../src/frames.js";
+import { inferContact as first } from "./draft.mjs";
+import { inferContact as release } from "../../src/frames.js";
+const final = process.argv.includes("--final");
+const inferContact = final ? release : first;
 import { reviewContact } from "../../src/review.js";
-const path = (n) => new URL(n + ".json", import.meta.url);
+const path = (n) => new URL((final ? "../check/" : "") + n + ".json", import.meta.url);
 const read = (n) => JSON.parse(readFileSync(path(n)));
 const hashes = read("sealed");
 const digest = (b) => createHash("sha256").update(b).digest("hex");
@@ -41,6 +44,7 @@ const oldNames = [
   "release",
   "direction-v2",
 ];
+if (final) oldNames.push("frames/family", "frames/notice", "frames/world", "frames/roles");
 for (const f of oldNames)
   for (const r of read("../" + f)) {
     if (r.url) urls.add(key(r.url));
@@ -108,6 +112,7 @@ function infer(r) {
     combined: x.model.margin > 0,
     previous: p.decision,
     current: x.decision,
+    draft: final ? first(text).decision : undefined,
     reason: x.reasons,
     predicted: x.model.state,
     spans,
@@ -138,6 +143,7 @@ function summary(rows) {
   const out = { n: rows.length, positive: rows.filter((r) => r.expected).length };
   for (const key of ["rule", "char", "sequence", "combined", "previous", "current"])
     out[key] = score(rows, key);
+  if (final) out.draft = score(rows, "draft");
   out.slots = {};
   for (const name of fields) {
     const vals = rows.map((r) => r.spans[name]).filter(Boolean);
@@ -174,6 +180,12 @@ const replay = ["family", "notice", "world"].flatMap((f) => read("../ml/" + f)).
 const result = { web: summary(web), roles: summary(roles), trainingReplay: summary(replay), groups: {} };
 for (const g of ["family", "notice", "world"])
   result.groups[g] = summary(web.filter((r) => r.group === g));
+if (final) {
+  result.firstWebReplay = summary(
+    ["family", "notice", "world"].flatMap((f) => read("../frames/" + f)).map(infer),
+  );
+  result.firstRolesReplay = summary(read("../frames/roles").map(infer));
+}
 const duplicate = web
   .concat(roles)
   .filter((r) => r.repeated.length > 0)

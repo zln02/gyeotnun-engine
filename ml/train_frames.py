@@ -82,6 +82,7 @@ def run():
         action="store_true",
         help="Include the old 62+30 as development rows",
     )
+    opts.add_argument("--contexts", action="store_true")
     args = opts.parse_args()
     seed = CFG["seed"]
     torch.set_num_threads(CFG["threads"])
@@ -90,6 +91,10 @@ def run():
     torch.manual_seed(seed)
     WORK.mkdir(parents=True, exist_ok=True)
     rows = samples(seed, CFG["replicates"], args.include_v3)
+    if args.contexts:
+        from contexts import supplement
+
+        rows = supplement(rows, seed + 1)
     chars = "".join(sorted(set("".join(x["text"] for x in rows))))
     vocab = {c: i + 2 for i, c in enumerate(chars)}
     model = FrameModel(len(chars) + 2)

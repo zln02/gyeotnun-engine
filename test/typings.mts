@@ -9,3 +9,9 @@ const reviewed: ContactReview = reviewContact("새 채널로 옮겨 주세요.")
 const decision: "change" | "no_signal" | "review" = reviewed.decision;
 // @ts-expect-error the model does not accept objects
 reviewContact({ text: "문자" });
+
+import { inferContact, type FrameReview } from "gyeotnun-engine/frames";
+const frame: FrameReview = inferContact("새 번호로 연락해 주세요.");
+const liveRoute: Span | null = frame.roles.route;
+// @ts-expect-error only plain text allowed
+inferContact({ text: "문자" });

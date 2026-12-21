@@ -34,7 +34,10 @@ writeFileSync(
   readFileSync(file("src/review.d.ts"), "utf8").replace("./index.js", "./index.cjs"),
 );
 
-const frames = readFileSync(file("src/frames.js"), "utf8");
+const frames = ["src/frame-core.js", "src/frames.js"]
+  .map((n) => readFileSync(file(n), "utf8"))
+  .join("\n");
+const extra = readFileSync(file("src/context-weights.js"), "utf8").replace(/^export default /, "");
 const tensors = JSON.parse(
   readFileSync(file("src/frame-weights.js"), "utf8").replace(/^export default /, ""),
 );
@@ -43,6 +46,8 @@ writeFileSync(
   file("dist/frames.cjs"),
   '"use strict";\nconst { reviewContact } = require("./review.cjs");\nconst frameWeights = ' +
     JSON.stringify(tensors) +
+    ";\nconst contextWeights = " +
+    JSON.stringify(JSON.parse(extra)) +
     ";\n" +
     frames.replace(/^import .*$/gm, "").replace(/^export /gm, "") +
     "\nmodule.exports = { inferContact };\n",

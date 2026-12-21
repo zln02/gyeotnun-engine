@@ -6,13 +6,15 @@ export interface FrameReview {
   version: 1;
   /** Contact redirection only. Never authorizes an action or authenticates a sender. */
   decision: ContactReview["decision"];
-  reasons: ("no_features" | "weak_margin" | "conflict")[];
+  reasons: ("no_features" | "weak_margin" | "conflict" | "weak_route")[];
   model: {
     id: "ko-frame-v1";
-    /** Sequence model hypothesis, independent of the final review policy. */
+    /** Selected sequence model hypothesis. Check decision before displaying it. */
     state: FrameState;
     /** High-evidence ordered edit or self-plan with an inactive route. */
     edited: boolean;
+    /** Corroborated state or overlapping change destinations. */
+    supported: boolean;
     margin: number;
     sequenceMargin: number;
   };
