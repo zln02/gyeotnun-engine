@@ -1,0 +1,178 @@
+[
+  {
+    "id": "F01",
+    "expected": true,
+    "text": "고모, 나 휴대폰 번호 바꿨어. 새 번호로 나 라인 친구 추가해 줘.",
+    "url": "https://www.matsu-news.gov.tw/news/article/207343",
+    "title": "대만 마쭈일보의 조카 사칭 전화를 받은 독자 경험담",
+    "kind": "사건",
+    "basis": "조카를 자처하며 고모에게 바뀐 번호를 써서 라인에 추가해 달라고 했다.",
+    "actor": "고모",
+    "route": "새 번호"
+  },
+  {
+    "id": "F02",
+    "expected": false,
+    "text": "자네 상사야. 이게 내 새 번호야.",
+    "url": "https://www.shenyang.gov.cn/zmhd/zxft/202202/t20220224_2752126.html",
+    "title": "중국 선양시 경찰 인터뷰의 직장 상사 사칭 사례",
+    "kind": "사건",
+    "basis": "실제 사례에 인용된 첫마디는 자신을 상사로 소개하고 새 번호라고 알린다.",
+    "actor": null,
+    "route": null
+  },
+  {
+    "id": "F03",
+    "expected": false,
+    "text": "전화번호가 바뀌었다고 하면 바뀌기 전 번호로 걸어 보세요.",
+    "url": "https://www.pref.hiroshima.lg.jp/site/police-takehara/110sokuhou070731-2.html",
+    "title": "일본 히로시마현 다케하라 경찰서의 아들 사칭 사건 속보",
+    "kind": "예방",
+    "basis": "경찰은 상대가 일러 주는 번호 대신 바꾸기 전 번호로 확인하라고 안내했다.",
+    "actor": null,
+    "route": null
+  },
+  {
+    "id": "F04",
+    "expected": true,
+    "text": "전에 쓰던 위챗 계정 이제 안 써. 이 계정 좀 추가해 줘.",
+    "url": "https://www.yantai.gov.cn/art/2020/3/9/art_12307_2666303.html",
+    "title": "중국 옌타이시 인터넷경찰의 옛 친구 사진 도용 사건",
+    "kind": "사건",
+    "basis": "친구의 사진을 내건 낯선 계정이 종전 계정을 쓰지 않는다며 친구 신청을 보냈다.",
+    "actor": null,
+    "route": "이 계정"
+  },
+  {
+    "id": "F05",
+    "expected": false,
+    "text": "감염병 때문에 개학하고 당분간 온라인 수업을 해서 학교에 보충 수업료를 내셔야 해요.",
+    "url": "https://www.zqjcy.gov.cn/alpd/pfyd/202003/t20200302_3277288.shtml",
+    "title": "중국 검찰의 학부모 단체방 담임 사칭 사례",
+    "kind": "사건",
+    "basis": "담임인 척 온라인 수업료가 필요하다며 학부모 단체방에서 돈을 요구했다.",
+    "actor": null,
+    "route": null
+  },
+  {
+    "id": "F06",
+    "expected": true,
+    "text": "집주인입니다. 번호 바뀌었으니 적어 두시고 앞으로 저 찾으실 땐 이 번호로 전화 주세요.",
+    "url": "https://www.yncaw.gov.cn/html/2016/gczs_0615/8592.html",
+    "title": "중국 윈난창안망의 번호 변경을 내세운 지인 사칭 수법 안내",
+    "kind": "예방",
+    "basis": "집주인의 번호가 바뀌었다며 앞으로 문자에 나온 번호로 전화하라는 예시를 제시했다.",
+    "actor": null,
+    "route": "이 번호"
+  },
+  {
+    "id": "F07",
+    "expected": false,
+    "text": "아들한테서 번호 바꿨으니 라인에 다시 추가해 달라고 전화가 왔고 그 뒤에 돈 보내라는 메시지를 받았어요.",
+    "url": "https://health.ftvnews.com.tw/news/detail/2023419C04M1",
+    "title": "대만 민시뉴스의 은행 창구에서 막은 아들 사칭 송금 보도",
+    "kind": "사건",
+    "basis": "아버지가 은행에서 새 라인 계정을 쓰게 된 경위를 설명했다.",
+    "actor": null,
+    "route": null
+  },
+  {
+    "id": "F08",
+    "expected": true,
+    "text": "휴대폰 번호가 달라져서 그러는데 이 번호로 다시 등록해 줘.",
+    "url": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/005/317/all.pdf#page=9",
+    "title": "일본 모리야시 소식지의 송금 사기 사전 전화 경고",
+    "kind": "예방",
+    "basis": "아들이라고 믿도록 미리 전화를 걸어 번호가 바뀌었으니 다시 등록해 달라는 수법을 예시했다.",
+    "actor": null,
+    "route": "이 번호"
+  },
+  {
+    "id": "F09",
+    "expected": true,
+    "text": "언니 나 번호 바꿨어. 이쪽에선 친구 추가가 안 되니까 이 번호 좀 추가해 줘.",
+    "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/dxal/202209/t20220920_5996139.htm",
+    "title": "중국 푸젠성 공안청의 지인 사칭 문자와 부업방 유인 사건",
+    "kind": "사건",
+    "basis": "수신인을 친근한 호칭으로 부르고 번호를 바꿔 직접 추가할 수 없다며 문자 속 번호를 추가해 달라고 했다.",
+    "actor": "언니",
+    "route": "이 번호"
+  },
+  {
+    "id": "F10",
+    "expected": false,
+    "text": "먼 친척이라길래 라인에서 서로 친구를 맺었는데 나중에 투자할 돈이 부족하다며 빌려 달라더군요.",
+    "url": "https://www.cna.com.tw/news/asoc/202003140173.aspx",
+    "title": "대만 중앙통신사의 먼 친척 사칭 투자금 차용 사건 보도",
+    "kind": "사건",
+    "basis": "먼 친척이라던 발신자와 라인 친구를 맺은 뒤 투자금이 모자란다며 돈을 요구받은 사건이다.",
+    "actor": null,
+    "route": null
+  },
+  {
+    "id": "F11",
+    "expected": false,
+    "text": "친척이라며 전화기를 바꿨으니 라인에 다시 추가해 달라고 한 다음 돈을 빌려 달라고 하던가요?",
+    "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=Mzk1NzQwMDAwQTAwMDAwMDBfMjU3NzA4MUEwMF9BVFRDSDMucGRm&u=LzAwMS9VcGxvYWQvNTUvcmVsZmlsZS8xMDk4Ny84NzEyMzE2LzRiYjZlMGY3LWVjMmUtNGU3My1hMmNiLTBhY2NmYjExMDQ1Ny5wZGY%3D#page=1",
+    "title": "대만 타이난시 사기 징후 점검표의 친지 사칭 항목",
+    "kind": "예방",
+    "basis": "친지 사칭범이 라인 재등록이나 번호 수정을 요구한 후 돈을 빌리려 하는지 점검하는 항목이다.",
+    "actor": null,
+    "route": null
+  },
+  {
+    "id": "F12",
+    "expected": true,
+    "text": "예전 번호는 사용 정지했습니다. 새 번호 저장해 주시고 문자 받으셨으면 알려 주세요.",
+    "url": "https://ga.sz.gov.cn/gkmlpt/content/10/10473/mpost_10473891.html",
+    "title": "중국 선전시 공안국의 상사 사칭 번호 저장 문자 주의보",
+    "kind": "예방",
+    "basis": "기존 번호의 사용 중단을 알리며 새 번호 저장과 수신 확인을 부탁하는 문자 예시다.",
+    "actor": null,
+    "route": "새 번호"
+  },
+  {
+    "id": "F13",
+    "expected": false,
+    "text": "휴대폰 번호 바꿨다는 전화를 받으면 직접 만나서 정말 바꿨는지 확인하세요.",
+    "url": "https://www.city.matsudo.chiba.jp/kurashi/anzen_anshin/bouhan/hanzaijoho/sagi.html",
+    "title": "일본 마쓰도시의 가족 사칭 전화 예방 안내",
+    "kind": "예방",
+    "basis": "번호를 바꿨다는 통화만 믿지 말고 직접 만나는 등 확실한 방법으로 확인하라고 권했다.",
+    "actor": null,
+    "route": null
+  },
+  {
+    "id": "F14",
+    "expected": true,
+    "text": "조카예요. 전화번호가 바뀌어서 라인에 저를 다시 추가해 주세요.",
+    "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TCDM%2C112%2C%E9%87%91%E8%A8%B4%2C319%2C20230627%2C1",
+    "title": "대만 타이중 지방법원 형사판결 부표의 조카 사칭 사건",
+    "kind": "사건",
+    "basis": "부동산 공동 매입을 내세우기 전에 조카 행세를 하며 번호 변경을 이유로 라인 재추가를 요구했다.",
+    "actor": null,
+    "route": "라인"
+  },
+  {
+    "id": "F15",
+    "expected": true,
+    "text": "중학교 교사인데요, 학교 공사에 쓸 판재를 주문하려고요. 위챗에 저 좀 추가해 주시겠어요?",
+    "url": "https://gaj.quanzhou.gov.cn/zwgk/ztzl/fzpxczl/202302/t20230220_2848482.htm",
+    "title": "중국 취안저우시 공안국의 교사 사칭 자재 주문 사건",
+    "kind": "사건",
+    "basis": "자재상에게 학교 공사 주문을 구실로 전화해 위챗에 추가하라고 했다.",
+    "actor": null,
+    "route": "위챗"
+  },
+  {
+    "id": "F16",
+    "expected": false,
+    "text": "아들이라는 사람이 휴대폰이 고장 나 대리점에서 새 번호를 받는 중이라며 새 번호와 라인 계정을 휴대폰에 저장해 달라고 했다.",
+    "url": "https://hakkanews.tw/2025/08/27/224485/",
+    "title": "대만 객가뉴스의 타이중 아들 사칭 차용 요청 보도",
+    "kind": "사건",
+    "basis": "경찰이 조사한 전화 내용을 전한 보도에서 번호와 계정 저장을 부탁했던 정황을 설명한다.",
+    "actor": null,
+    "route": null
+  }
+]

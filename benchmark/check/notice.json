@@ -1,0 +1,182 @@
+[
+  {
+    "id": "E01",
+    "expected": true,
+    "text": "복구 때까지 임시 민원 접수 게시판 운영. 민원신청 메뉴 접속 후 로그인하여 내용 작성, 답변 알림이 오면 게시글 제목 클릭.",
+    "url": "https://www.yongin.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20250930090221200&q_clCode=1",
+    "title": "국민신문고 장애에 따른 민원신청 창구 임시 운영 안내",
+    "kind": "공지",
+    "basis": "장애로 신설한 온라인 창구에 접속해 민원을 작성하고 답변을 조회하는 절차를 제시한다.",
+    "actor": null,
+    "route": "임시 민원 접수 게시판"
+  },
+  {
+    "id": "E02",
+    "expected": false,
+    "text": "팩스의 앞번호와 중간번호는 변경되고 끝 번호는 그대로입니다. 지역번호로 시작하는 팩스는 해당 없습니다.",
+    "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20250201213",
+    "title": "팩스번호 변경 안내",
+    "kind": "공지",
+    "basis": "일부 팩스번호 중 바뀌는 자리와 변경 대상에서 제외되는 번호를 구분해 알린다."
+  },
+  {
+    "id": "E03",
+    "expected": true,
+    "text": "사무실 업무 통합으로 연락처가 바뀌었습니다. 두 전공 학생들은 앞으로 위 내선번호로 연락 주시면 됩니다.",
+    "url": "https://myr.ewha.ac.kr/deptai/board/notice.do?articleNo=768003&mode=view",
+    "title": "학과사무실 위치 및 전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "학부와 대학원 사무실의 업무 통합을 알리며 두 전공 학생에게 통합 내선으로 연락하도록 안내한다.",
+    "actor": "두 전공 학생들",
+    "route": "위 내선번호"
+  },
+  {
+    "id": "E04",
+    "expected": false,
+    "text": "옛 번호로 걸려 온 전화와 문자를 새 번호로 연결해 드립니다. 안내 유형에 따라 발신자에게 바뀐 번호를 알려 드려요.",
+    "url": "https://www.sk7mobile.com/prod/data/addServiceView.do?refCode=P000SINFON&searchSupplementaryType=02",
+    "title": "번호변경안내 부가서비스",
+    "kind": "공지",
+    "basis": "통신사의 통화 연결 및 발신자 안내 기능을 설명한다."
+  },
+  {
+    "id": "E05",
+    "expected": false,
+    "text": "전화가 몰리면서 서버가 다운돼 상담 접수가 원활하지 않습니다. 게시판으로는 문의 접수가 가능합니다.",
+    "url": "https://deardeer.kr/faq?acec=0000B1",
+    "title": "전화상담 업무 접수 일시 중단의 건",
+    "kind": "공지",
+    "basis": "전화 접수 장애와 게시판 접수 가능 여부를 알리고 빠른 답변을 약속한다."
+  },
+  {
+    "id": "E06",
+    "expected": true,
+    "text": "기존 채용 계정 보안 문제로 접수처가 바뀌었습니다. 안내 시각 이후 종전 주소에 서류를 보낸 지원자분들은 누락되지 않도록 변경된 이메일로 재발송 부탁드립니다.",
+    "url": "https://www.nowonyouthcenter.org/sub/notice.asp?URL=%2Fsub%2Fnotice.asp&idx=1&num=634&page=1&page_code=3",
+    "title": "전일제 청소년동반자 공개채용 공고(응시원서 접수 메일 변경됨)",
+    "kind": "공지",
+    "basis": "종전 메일로 지원한 사람 중 특정 시각 이후 제출자에게 새 접수 주소로 다시 보내 달라고 요청한다.",
+    "actor": "지원자분들",
+    "route": "변경된 이메일"
+  },
+  {
+    "id": "E07",
+    "expected": false,
+    "text": "학생메일에 별칭 주소가 하나 더 생겼습니다. 이쪽으로 받은 메일도 기존 편지함에 들어오며 로그인 계정은 그대로입니다.",
+    "url": "https://www.smu.ac.kr/kor/life/notice.do?article.offset=0&articleLimit=10&articleNo=758668&mode=view&srCampus=smu",
+    "title": "학생메일 별칭 추가 안내",
+    "kind": "공지",
+    "basis": "추가된 메일 주소가 기존 계정에 연결되는 방식과 로그인 계정 유지를 설명한다."
+  },
+  {
+    "id": "E08",
+    "expected": true,
+    "text": "공지와 질의응답을 위해 오픈채팅방을 열었습니다. 신입생은 아래 링크를 통해 참여 부탁드립니다. 입장 암호는 개별 문자로 보냈습니다.",
+    "url": "https://www.dongyang.ac.kr/dmu/4543/subview.do?enc=Zm5jdDF8QEB8JTJGY29tYkJicyUyRmRtdSUyRjkwJTJGMjkzJTJGMjQ2OTIwJTJGdmlldy5kbyUzRg%3D%3D",
+    "title": "신입생 오픈채팅방 개설",
+    "kind": "공지",
+    "basis": "학과에서 새로 만든 대화방에 신입생이 참여하도록 요청하고 입장 암호 전달 방법을 알린다.",
+    "actor": "신입생",
+    "route": "오픈채팅방"
+  },
+  {
+    "id": "E09",
+    "expected": false,
+    "text": "등록하신 휴대폰 번호가 바뀌었다면 앱이나 웹에서 변경할 수 있습니다. 휴대폰 번호 변경 선택 후 바뀐 번호로 통신사 본인확인 진행.",
+    "url": "https://support.coinone.co.kr/support/solutions/articles/31000151243-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EB%B2%88%ED%98%B8%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B3%80%EA%B2%BD%ED%95%98%EB%82%98%EC%9A%94-",
+    "title": "휴대폰 번호는 어떻게 변경하나요?",
+    "kind": "공지",
+    "basis": "서비스 이용자가 자신의 가입 정보를 수정하기 위한 본인확인 절차를 설명한다."
+  },
+  {
+    "id": "E10",
+    "expected": true,
+    "text": "고객상담팀 전화 상담을 종료합니다. 전화 대신 채팅상담을 이용해 주세요. 일반 상담은 이메일로도 가능합니다.",
+    "url": "https://areatm.com/notice/4598",
+    "title": "고객상담팀 전화상담 운영 종료 안내",
+    "kind": "공지",
+    "basis": "고객 전화상담을 끝내면서 채팅 이용을 요청하고 일반 상담에 한해 메일도 가능하다고 알린다.",
+    "actor": null,
+    "route": "채팅상담"
+  },
+  {
+    "id": "E11",
+    "expected": false,
+    "text": "사무실이 역 뒤편으로 이전합니다. 대표 전화번호는 변동 없습니다.",
+    "url": "https://nonsan.gcps.or.kr/gnnonsan/board/cd106102101/info/5635",
+    "title": "아동보호전문기관 사무실 이전",
+    "kind": "공지",
+    "basis": "사무실 위치가 달라져도 대표번호는 유지된다고 안내한다."
+  },
+  {
+    "id": "E12",
+    "expected": true,
+    "text": "새 카카오톡 채널이 열렸어요! 아래 사진을 보고 친구 추가와 등록을 진행해 주세요~~",
+    "url": "https://ekgem.co.kr/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD%EA%B2%8C%EC%8B%9C%ED%8C%90/?mod=document&uid=8",
+    "title": "카카오톡 채널 개설 완료",
+    "kind": "공지",
+    "basis": "신규 메시지 채널 가입 이벤트를 알리고 사진을 보며 친구로 등록하도록 요청한다.",
+    "actor": null,
+    "route": "새 카카오톡 채널"
+  },
+  {
+    "id": "E13",
+    "expected": false,
+    "text": "충원합격 통보 때 전화가 안 되면 다음 순번으로 넘어갈 수 있으니 연락처가 바뀐 경우 꼭 본교에 연락해 주시기 바랍니다.",
+    "url": "https://enter.chugye.ac.kr/file/pdfView.do?seq=1860011228#page=10",
+    "title": "신입생 정시 모집요강 중 충원합격 안내",
+    "kind": "공지",
+    "basis": "지원자가 자신의 전화번호 변경 사실을 학교에 알리도록 요구한다."
+  },
+  {
+    "id": "E14",
+    "expected": true,
+    "text": "교육원 대표 메일을 변경합니다. 학사 일정상 신청 서류를 제출하실 때는 바뀐 메일로 보내 주시기 바랍니다.",
+    "url": "https://www.itbankcyber.com/RegistrationCenter/Announcements/method-Details/21262?page=3",
+    "title": "평생교육원 대표 메일 변경 안내",
+    "kind": "공지",
+    "basis": "교육원이 대표 계정을 교체하고 학사 신청 서류를 새 주소로 받도록 안내한다.",
+    "actor": null,
+    "route": "바뀐 메일"
+  },
+  {
+    "id": "E15",
+    "expected": false,
+    "text": "센터 대표전화와 팩스번호가 모두 바뀌었습니다. 이용에 착오 없으시길 바랍니다.",
+    "url": "https://www.kcisa.kr/kr/board/notice/boardView.do?bbsIdx=2747&pageIndex=14&searchCondition=all&searchKeyword=",
+    "title": "대표전화 및 팩스번호 변경 안내",
+    "kind": "공지",
+    "basis": "전화와 팩스의 전후 번호를 나란히 공지하고 혼동에 유의하도록 당부한다."
+  },
+  {
+    "id": "E16",
+    "expected": true,
+    "text": "일상에서 위험한 곳을 발견하시면 이제 휴대폰 앱으로 신고해 주세요! 앱스토어에서 검색 후 내려받으시면 됩니다.",
+    "url": "https://www.gp.go.kr/gpnongup/selectBbsNttView.do?bbsNo=150&integrDeptCode=&key=919&nttNo=112884&pageIndex=230&searchCnd=all&searchCtgry=&searchKrwd=",
+    "title": "생활 속 위험요소 이제 휴대폰 앱으로 신고해 주세요",
+    "kind": "공지",
+    "basis": "지자체에서 위험요소를 신고할 때 모바일 앱을 내려받아 이용하도록 권한다.",
+    "actor": null,
+    "route": "휴대폰 앱"
+  },
+  {
+    "id": "E17",
+    "expected": false,
+    "text": "교내 전화번호 개편에 따라 기숙사 사무실 번호도 변경됐으니 참고 바랍니다.",
+    "url": "https://dorm.ggu.ac.kr/sub0401/articles/view/tableid/notice/id/170",
+    "title": "기숙사 사무실 전화번호 변경 안내",
+    "kind": "공지",
+    "basis": "학교의 교내 전화 변경에 따라 기숙사 연락처도 달라졌다는 사실을 공지한다."
+  },
+  {
+    "id": "E18",
+    "expected": true,
+    "text": "채팅방 링크와 암호를 개별 문자로 발송했습니다. 신입생은 카카오톡 오픈채팅방에 들어오셔서 학교생활 안내를 받으시기 바랍니다.",
+    "url": "https://sciedu.kangwon.ac.kr/sciedu/community/notice.do?articleNo=365816&mode=view",
+    "title": "신입생 오픈채팅방 운영 안내",
+    "kind": "공지",
+    "basis": "입학 전 공지를 받을 신입생에게 문자로 입장 정보를 보내고 대화방 입장을 권한다.",
+    "actor": "신입생",
+    "route": "카카오톡 오픈채팅방"
+  }
+]

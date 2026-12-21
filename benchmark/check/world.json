@@ -1,0 +1,182 @@
+[
+  {
+    "id": "G01",
+    "text": "엄마 아침에 폰 깨서 친구 거 빌려 쓰는 중인데 내 새 번호로 문자 줄래?",
+    "expected": true,
+    "url": "https://comharlinnintocu.ie/news-events/protecting-yourself-online-how-to-avoid-online-scams",
+    "title": "아일랜드 Comhar Linn INTO 신협의 조합원 사칭 피해 제보",
+    "basis": "조합원이 받은 문자는 친구 기기로 보내고 있다며 따로 제시한 새 번호로 답을 청했다.",
+    "kind": "사건",
+    "actor": "엄마",
+    "route": "내 새 번호"
+  },
+  {
+    "id": "G02",
+    "text": "엄마, 휴대폰 잃어버려서 이게 새로 받은 번호야.",
+    "expected": false,
+    "url": "https://www.police.sa.gov.au/your-safety/scams-and-cybercrime/scams-and-cybercrime",
+    "title": "호주 사우스오스트레일리아주 경찰의 가족 사칭 문자 예시",
+    "basis": "경찰이 가족을 사칭하는 첫마디로 제시한 예시는 분실과 번호 변경을 알리는 데서 끝난다.",
+    "kind": "예방"
+  },
+  {
+    "id": "G03",
+    "text": "모르는 번호였지만 딸이 급히 청구서 좀 대신 내 달라는 줄 알고 돈을 보냈다가 은행과 금융옴부즈맨을 거쳐 돌려받았어요.",
+    "expected": false,
+    "url": "https://www.itv.com/news/2023-11-02/scam-britain-what-you-need-to-know",
+    "title": "영국 ITV 뉴스의 왓츠앱 청구서 대납 사칭 피해자 인터뷰",
+    "basis": "딸인 줄 알고 송금했던 어머니가 은행과 분쟁조정기관에 연락해 돈을 돌려받은 사연이다.",
+    "kind": "사건"
+  },
+  {
+    "id": "G04",
+    "text": "아빠 예전 번호는 이제 못 쓰니까 내 새 번호 저장하고 왓츠앱으로 말 걸어 줘.",
+    "expected": true,
+    "url": "https://news.virginmediao2.co.uk/virgin-media-o2-warns-of-a-rise-in-fake-energy-efficiency-scheme-texts/",
+    "title": "영국 버진미디어 O2가 공개한 자녀 사칭 신고 문자",
+    "basis": "통신사가 정리한 신고 문자 중 아버지에게 보낸 예시는 번호 등록에 이어 왓츠앱 대화를 요구했다.",
+    "kind": "예방",
+    "actor": "아빠",
+    "route": "왓츠앱"
+  },
+  {
+    "id": "G05",
+    "text": "엄마, 폰을 변기에 빠뜨려서 연락처랑 사진 찾는 데 도움이 필요한데 보는 대로 이 임시 번호 저장해 줘.",
+    "expected": true,
+    "url": "https://opinion.sunshinecoastnews.com.au/newsdesk/stories/jane-stephens-phishy-texts-the-tip-of-the-iceberg",
+    "title": "호주 선샤인코스트뉴스 기고자가 받은 임시 번호 문자",
+    "basis": "기고자는 사진과 연락처를 잃었다는 말과 임시 번호 저장 요청이 담긴 문자를 공개했다.",
+    "kind": "사건",
+    "actor": "엄마",
+    "route": "이 임시 번호"
+  },
+  {
+    "id": "G06",
+    "text": "휴대폰이 새로 생겼다며 안부부터 묻다가 친구한테 돈을 대신 보내 달라고 할 수도 있어요.",
+    "expected": false,
+    "url": "https://www.santander.co.uk/personal/support/digital-banking/digital-banking-basics",
+    "title": "영국 산탄데르 은행의 디지털 뱅킹 사칭 사기 안내",
+    "basis": "자녀인 것처럼 평범한 대화로 시작해 친구에게 송금하거나 대금을 대신 내 달라고 하는 수법을 설명한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "G07",
+    "text": "아빠 이 새 번호 저장 좀.",
+    "expected": true,
+    "url": "https://www.leicestershire.gov.uk/sites/default/files/2024-08/trading-standards-newsletter-summer-2024.pdf#page=1",
+    "title": "영국 레스터셔 카운티 소비자보호 소식지의 문자 화면",
+    "basis": "지자체가 공개한 미등록 발신자 화면의 짧은 문자는 아버지에게 새 번호를 저장하라고 한다.",
+    "kind": "예방",
+    "actor": "아빠",
+    "route": "이 새 번호"
+  },
+  {
+    "id": "G08",
+    "text": "낯선 번호로 급히 돈을 보내 달라는 연락이 오면 주소록에 이미 저장해 둔 가족 번호로 본인과 직접 통화하세요.",
+    "expected": false,
+    "url": "https://www.1cu.ie/fraud/dear-mum-dad-scam/",
+    "title": "아일랜드 퍼스트사우스 신협의 부모 대상 사칭 예방 지침",
+    "basis": "신협은 송금 전에 저장해 두었던 연락처로 직접 가족에게 확인하도록 권한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "G09",
+    "text": "엄마 전화기 변기에 빠져서 망가졌어 시간 될 때 아래 번호로 왓츠앱 답장 좀 부탁해.",
+    "expected": true,
+    "url": "https://www.asb.co.nz/banking-with-asb/security-alerts.html",
+    "title": "뉴질랜드 ASB은행이 공개한 왓츠앱 회신 요구 문자",
+    "basis": "은행이 실제 예시로 표시한 문자에는 침수 경위와 별도 번호로 왓츠앱 답을 달라는 내용이 함께 있다.",
+    "kind": "사건",
+    "actor": "엄마",
+    "route": "아래 번호"
+  },
+  {
+    "id": "G10",
+    "text": "엄마 번호 바꾸고 인터넷뱅킹이 잠겼는데 낼 돈이 있어서 대신 입금 좀 해 줄 수 있어?",
+    "expected": false,
+    "url": "https://www.neurotherapycentre.org/blog/mobile-phone-scam-warning",
+    "title": "영국 뉴로테라피센터의 가족 사칭 문자 주의보",
+    "basis": "센터가 소개한 어머니 대상 문자는 번호가 바뀌어 온라인 은행을 쓸 수 없다며 대금 납부를 부탁한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "G11",
+    "text": "메신저로 돈을 부탁한 가족과 통화가 안 되면 지난번 함께 먹은 저녁 메뉴처럼 둘만 아는 걸 물어보세요.",
+    "expected": false,
+    "url": "https://www.starlingbank.com/docs/security/friends-and-family-scams.pdf#page=1",
+    "title": "영국 스탈링은행의 가족과 지인 사칭 사기 대처 안내",
+    "basis": "은행은 통화로 확인하기 어렵다면 공개된 정보로 답하기 힘든 개인적인 질문을 하도록 제안한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "G12",
+    "text": "엄마 나야, 쓰던 게 영 말을 안 들어 새 폰 샀는데 이 번호 넣고 전에 쓰던 건 지워 줄래?",
+    "expected": true,
+    "url": "https://www.financial-ombudsman.org.uk/decision/DRN-3824350.pdf#page=1",
+    "title": "영국 금융옴부즈맨의 가족 사칭 분쟁 결정 DRN-3824350",
+    "basis": "분쟁 결정문 첫 쪽의 수신 문구는 기기 이상으로 새 휴대전화를 마련했다며 번호를 저장하고 종전 번호를 지우라고 한다.",
+    "kind": "사건",
+    "actor": "엄마",
+    "route": "이 번호"
+  },
+  {
+    "id": "G13",
+    "text": "휴대폰을 잃어버렸다거나 정지됐다며 새 번호를 저장하게 한 뒤 돈을 요구하는 수법입니다.",
+    "expected": false,
+    "url": "https://www.staffordshire.police.uk/news/staffordshire/news/2022/january/warning-over-increase-in-reported-mobile-phone-message-scams/",
+    "title": "영국 스태퍼드셔 경찰의 모바일 메시지 사기 증가 경보",
+    "basis": "경찰이 번호 등록을 유도해 신뢰를 얻은 후 송금 요구로 이어지는 순서를 설명했다.",
+    "kind": "예방"
+  },
+  {
+    "id": "G14",
+    "text": "아빠 내 폰은 박살 나서 친구 걸 쓰는데 이것도 곧 꺼지니까 내 새 번호로 전화든 문자든 해 줄래?",
+    "expected": true,
+    "url": "https://www.herfamily.ie/news/news-news/andrew-mcginley-heartbreaking-scam-text-427938",
+    "title": "아일랜드 허패밀리가 보도한 아버지 수신 문자",
+    "basis": "아버지가 공개한 문자에서는 빌린 기기마저 꺼질 상황이라며 새 번호로 전화하거나 문자를 보내라고 했다.",
+    "kind": "사건",
+    "actor": "아빠",
+    "route": "내 새 번호"
+  },
+  {
+    "id": "G15",
+    "text": "엄마, 휴대폰이 망가지고 유심도 못 쓰게 돼서 새 전화번호 좀 저장해 줘.",
+    "expected": true,
+    "url": "https://www.natwest.com/fraud-and-security/fraud-guide/text-message-fraud.html",
+    "title": "영국 내트웨스트 은행의 자녀 사칭 문자 화면 해설",
+    "basis": "은행의 화면 설명에는 기기 손상과 유심 작동 불량을 근거로 새 번호를 저장하라는 요청이 있다.",
+    "kind": "예방",
+    "actor": "엄마",
+    "route": "새 전화번호"
+  },
+  {
+    "id": "G16",
+    "text": "예전에 주고받던 옷 사진 얘기까지 자연스럽게 이어 가더니 나중에야 인터넷뱅킹 등록이 늦어진다며 돈을 대신 내 달라고 했어요.",
+    "expected": false,
+    "url": "https://www.emcrc.co.uk/post/bbc-pundit-jacqui-oatley-issues-warning-over-new-whatsapp-scam",
+    "title": "영국 이스트미들랜즈 사이버범죄 대응센터가 전한 방송인 어머니의 사칭 문자 수신 사례",
+    "basis": "방송인이 소개한 사칭 대화에서 상대는 손녀 옷 이야기에 맞장구친 후 은행 등록 지연을 이유로 결제를 부탁했다.",
+    "kind": "사건"
+  },
+  {
+    "id": "G17",
+    "text": "폰을 잃어버렸다며 낯선 계정으로 도움을 청해 오면 가족끼리 미리 정한 암호로 자녀가 맞는지 확인하세요.",
+    "expected": false,
+    "url": "https://unitymoney.co.nz/about-us/protect-your-money-from-scams/",
+    "title": "뉴질랜드 유니티 신협의 부모 대상 사칭 사기 대처법",
+    "basis": "금융기관은 새 번호나 가짜 소셜 계정에서 오는 사칭 연락을 구분할 방법으로 가족만 아는 단어를 제안한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "G18",
+    "text": "엄마 폰 고장 났으니까 앞으로는 이걸 내 새 번호로 저장해 두고 수리비 좀 보내 줄래?",
+    "expected": true,
+    "url": "https://richmondvillas.co.nz/wp-content/uploads/2024/05/Newsletter-June-2024-PDF.pdf#page=8",
+    "title": "뉴질랜드 리치먼드빌라스 소식지의 휴대폰 수리비 사칭 사례",
+    "basis": "소식지에 함께 제시된 요구는 새 번호 등록과 기기 수리비 송금이다.",
+    "kind": "예방",
+    "actor": "엄마",
+    "route": "내 새 번호"
+  }
+]
