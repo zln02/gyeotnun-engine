@@ -1,6 +1,6 @@
 {
   "name": "gyeotnun-engine",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Offline Korean contact-change review with a learned text classifier and separate rule spans. 한국어 연락처 변경 의도 분석기",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -36,6 +36,16 @@
         "types": "./dist/frames.d.cts",
         "default": "./dist/frames.cjs"
       }
+    },
+    "./split": {
+      "import": {
+        "types": "./src/split.d.ts",
+        "default": "./src/split.js"
+      },
+      "require": {
+        "types": "./dist/split.d.cts",
+        "default": "./dist/split.cjs"
+      }
     }
   },
   "sideEffects": false,
@@ -59,7 +69,8 @@
     "benchmark:evidence": "node benchmark/evaluate.mjs direction-v2",
     "benchmark:latency": "node benchmark/latency.mjs",
     "benchmark:020": "node benchmark/evaluate.mjs field-reserve-kr field-reserve-notice",
-    "benchmark:frames": "node benchmark/frames/report.mjs && node benchmark/frames/report.mjs --second && node benchmark/frames/report.mjs --release"
+    "benchmark:frames": "node benchmark/frames/report.mjs && node benchmark/frames/report.mjs --second && node benchmark/frames/report.mjs --release",
+    "benchmark:split": "node benchmark/v5/report.mjs"
   },
   "keywords": [
     "korean",

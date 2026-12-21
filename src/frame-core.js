@@ -48,7 +48,7 @@ export function makeDecoder(frameWeights) {
     }
     return prev;
   }
-  function decode(text) {
+  function decode(text, intentOnly) {
     const chars = Array.from(text),
       ids = chars.map((c) => vocab.get(c) ?? 1);
     const features = ids.map(() => new Float32Array(2 * H));
@@ -64,6 +64,7 @@ export function makeDecoder(frameWeights) {
         summary[2 * H + j] += vec[j] / ids.length;
         summary[4 * H + j] = Math.max(summary[4 * H + j], vec[j]);
       }
+      if (intentOnly) continue;
       const logits = linear("tag", slots.length, vec);
       const max = Math.max(...logits),
         k = logits.indexOf(max);
@@ -115,8 +116,9 @@ export function makeDecoder(frameWeights) {
     return spans;
   }
 
-  return function parse(text) {
-    const frame = text.trim() ? decode(text) : { state: "report", margin: 0, spans: [], known: 0 };
+  return function parse(text, intentOnly = false) {
+    const frame = text.trim() ? decode(text, intentOnly) : { state: "report", margin: 0, spans: [], known: 0 };
+    if (intentOnly) return frame;
     return { ...frame, roles: argumentsOf(text, frame) };
   };
 }

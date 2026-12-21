@@ -56,3 +56,22 @@ writeFileSync(
   file("dist/frames.d.cts"),
   readFileSync(file("src/frames.d.ts"), "utf8").replaceAll('.js"', '.cjs"'),
 );
+
+const split = ["src/frame-core.js", "src/split.js"].map((n) => readFileSync(file(n), "utf8")).join("\n");
+const splitWeights = readFileSync(file("src/split-weights.js"), "utf8").replace(/^export default /, "");
+writeFileSync(
+  file("dist/split.cjs"),
+  '"use strict";\nconst frameWeights = ' +
+    JSON.stringify(tensors) +
+    ";\nconst contextWeights = " +
+    JSON.stringify(JSON.parse(extra)) +
+    ";\nconst splitWeights = " +
+    JSON.stringify(JSON.parse(splitWeights)) +
+    ";\n" +
+    split.replace(/^import .*$/gm, "").replace(/^export /gm, "") +
+    "\nmodule.exports = {detectChange,locateRoute,inspectMessage};\n",
+);
+writeFileSync(
+  file("dist/split.d.cts"),
+  readFileSync(file("src/split.d.ts"), "utf8").replaceAll('.js"', '.cjs"'),
+);
