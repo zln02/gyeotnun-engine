@@ -1,0 +1,2850 @@
+{
+  "result": {
+    "web": {
+      "n": 64,
+      "positive": 31,
+      "rule": {
+        "tp": 11,
+        "fp": 7,
+        "tn": 26,
+        "fn": 20,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "A05",
+          "A09",
+          "A11",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B08",
+          "B10",
+          "B11",
+          "B12",
+          "B13",
+          "B16",
+          "B17",
+          "B20",
+          "B22",
+          "B24",
+          "B26",
+          "C02",
+          "C07",
+          "C11",
+          "C12",
+          "C13",
+          "C15",
+          "C20",
+          "C22"
+        ],
+        "answered": 64,
+        "correct": 37
+      },
+      "char": {
+        "tp": 27,
+        "fp": 11,
+        "tn": 22,
+        "fn": 4,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "A02",
+          "A06",
+          "A15",
+          "A16",
+          "B04",
+          "B05",
+          "B06",
+          "B14",
+          "B15",
+          "B17",
+          "B20",
+          "B26",
+          "C02",
+          "C16",
+          "C18"
+        ],
+        "answered": 64,
+        "correct": 49
+      },
+      "sequence": {
+        "tp": 26,
+        "fp": 9,
+        "tn": 24,
+        "fn": 5,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "A05",
+          "A11",
+          "A16",
+          "B02",
+          "B04",
+          "B05",
+          "B10",
+          "B11",
+          "B14",
+          "B18",
+          "B26",
+          "C06",
+          "C12",
+          "C13"
+        ],
+        "answered": 64,
+        "correct": 50
+      },
+      "combined": {
+        "tp": 27,
+        "fp": 8,
+        "tn": 25,
+        "fn": 4,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "A05",
+          "A11",
+          "A16",
+          "B04",
+          "B05",
+          "B11",
+          "B14",
+          "B15",
+          "B17",
+          "B26",
+          "C06",
+          "C16"
+        ],
+        "answered": 64,
+        "correct": 52
+      },
+      "previous": {
+        "tp": 10,
+        "fp": 2,
+        "tn": 13,
+        "fn": 2,
+        "review": 37,
+        "positiveReview": 19,
+        "errors": [
+          "B05",
+          "B06",
+          "B26",
+          "C02"
+        ],
+        "answered": 27,
+        "correct": 23
+      },
+      "current": {
+        "tp": 23,
+        "fp": 5,
+        "tn": 16,
+        "fn": 2,
+        "review": 18,
+        "positiveReview": 6,
+        "errors": [
+          "A05",
+          "A16",
+          "B04",
+          "B05",
+          "B11",
+          "B14",
+          "B26"
+        ],
+        "answered": 46,
+        "correct": 39
+      },
+      "slots": {
+        "actor": {
+          "present": 13,
+          "exact": 6,
+          "different": 1,
+          "missing": 6,
+          "absent": 10,
+          "spurious": 1
+        },
+        "route": {
+          "present": 24,
+          "exact": 5,
+          "different": 11,
+          "missing": 8,
+          "absent": 0,
+          "spurious": 0
+        }
+      }
+    },
+    "roles": {
+      "n": 40,
+      "positive": 20,
+      "rule": {
+        "tp": 16,
+        "fp": 7,
+        "tn": 13,
+        "fn": 4,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "D05b",
+          "D06b",
+          "D08a",
+          "D09b",
+          "D10a",
+          "D11a",
+          "D12a",
+          "D15b",
+          "D16a",
+          "D17b",
+          "D20a"
+        ],
+        "bothCorrect": 9,
+        "answered": 40,
+        "correct": 29
+      },
+      "char": {
+        "tp": 16,
+        "fp": 4,
+        "tn": 16,
+        "fn": 4,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "D01b",
+          "D02a",
+          "D03b",
+          "D05a",
+          "D06b",
+          "D08a",
+          "D09a",
+          "D12b"
+        ],
+        "bothCorrect": 12,
+        "answered": 40,
+        "correct": 32
+      },
+      "sequence": {
+        "tp": 18,
+        "fp": 2,
+        "tn": 18,
+        "fn": 2,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "D03b",
+          "D07b",
+          "D08b",
+          "D10b"
+        ],
+        "bothCorrect": 16,
+        "answered": 40,
+        "correct": 36
+      },
+      "combined": {
+        "tp": 19,
+        "fp": 1,
+        "tn": 19,
+        "fn": 1,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "D03b",
+          "D10b"
+        ],
+        "bothCorrect": 18,
+        "answered": 40,
+        "correct": 38
+      },
+      "previous": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 8,
+        "fn": 0,
+        "review": 20,
+        "positiveReview": 9,
+        "errors": [
+          "D08a"
+        ],
+        "bothCorrect": 4,
+        "answered": 20,
+        "correct": 19
+      },
+      "current": {
+        "tp": 17,
+        "fp": 1,
+        "tn": 16,
+        "fn": 0,
+        "review": 6,
+        "positiveReview": 3,
+        "errors": [
+          "D03b"
+        ],
+        "bothCorrect": 14,
+        "answered": 34,
+        "correct": 33
+      },
+      "slots": {
+        "requester": {
+          "present": 21,
+          "exact": 16,
+          "different": 0,
+          "missing": 5,
+          "absent": 18,
+          "spurious": 1
+        },
+        "actor": {
+          "present": 25,
+          "exact": 16,
+          "different": 4,
+          "missing": 5,
+          "absent": 13,
+          "spurious": 2
+        },
+        "recipient": {
+          "present": 24,
+          "exact": 20,
+          "different": 2,
+          "missing": 2,
+          "absent": 16,
+          "spurious": 0
+        },
+        "route": {
+          "present": 28,
+          "exact": 25,
+          "different": 0,
+          "missing": 3,
+          "absent": 12,
+          "spurious": 0
+        }
+      },
+      "stateExact": 32,
+      "states": {
+        "switch": {
+          "n": 13,
+          "stateExact": 11,
+          "tp": 11,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "review": 2,
+          "positiveReview": 2,
+          "errors": [],
+          "bothCorrect": 0,
+          "answered": 11,
+          "correct": 11
+        },
+        "keep": {
+          "n": 4,
+          "stateExact": 3,
+          "tp": 0,
+          "fp": 0,
+          "tn": 4,
+          "fn": 0,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [],
+          "bothCorrect": 0,
+          "answered": 4,
+          "correct": 4
+        },
+        "self": {
+          "n": 3,
+          "stateExact": 2,
+          "tp": 0,
+          "fp": 1,
+          "tn": 1,
+          "fn": 0,
+          "review": 1,
+          "positiveReview": 0,
+          "errors": [
+            "D03b"
+          ],
+          "bothCorrect": 0,
+          "answered": 2,
+          "correct": 1
+        },
+        "cancel": {
+          "n": 5,
+          "stateExact": 4,
+          "tp": 0,
+          "fp": 0,
+          "tn": 3,
+          "fn": 0,
+          "review": 2,
+          "positiveReview": 0,
+          "errors": [],
+          "bothCorrect": 0,
+          "answered": 3,
+          "correct": 3
+        },
+        "replace": {
+          "n": 7,
+          "stateExact": 5,
+          "tp": 6,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "review": 1,
+          "positiveReview": 1,
+          "errors": [],
+          "bothCorrect": 0,
+          "answered": 6,
+          "correct": 6
+        },
+        "restore": {
+          "n": 4,
+          "stateExact": 3,
+          "tp": 0,
+          "fp": 0,
+          "tn": 4,
+          "fn": 0,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [],
+          "bothCorrect": 0,
+          "answered": 4,
+          "correct": 4
+        },
+        "report": {
+          "n": 4,
+          "stateExact": 4,
+          "tp": 0,
+          "fp": 0,
+          "tn": 4,
+          "fn": 0,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [],
+          "bothCorrect": 0,
+          "answered": 4,
+          "correct": 4
+        }
+      }
+    },
+    "trainingReplay": {
+      "n": 62,
+      "positive": 30,
+      "rule": {
+        "tp": 14,
+        "fp": 4,
+        "tn": 28,
+        "fn": 16,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "A01",
+          "A07",
+          "A10",
+          "A16",
+          "B02",
+          "B04",
+          "B05",
+          "B07",
+          "B08",
+          "B12",
+          "B13",
+          "B15",
+          "B17",
+          "B18",
+          "B21",
+          "C01",
+          "C03",
+          "C05",
+          "C14",
+          "C21"
+        ],
+        "answered": 62,
+        "correct": 42
+      },
+      "char": {
+        "tp": 28,
+        "fp": 8,
+        "tn": 24,
+        "fn": 2,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "A02",
+          "A07",
+          "A08",
+          "A17",
+          "B06",
+          "B14",
+          "B20",
+          "C02",
+          "C10",
+          "C12"
+        ],
+        "answered": 62,
+        "correct": 52
+      },
+      "sequence": {
+        "tp": 30,
+        "fp": 1,
+        "tn": 31,
+        "fn": 0,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "B17"
+        ],
+        "answered": 62,
+        "correct": 61
+      },
+      "combined": {
+        "tp": 30,
+        "fp": 4,
+        "tn": 28,
+        "fn": 0,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "A08",
+          "B17",
+          "C02",
+          "C10"
+        ],
+        "answered": 62,
+        "correct": 58
+      },
+      "previous": {
+        "tp": 13,
+        "fp": 0,
+        "tn": 16,
+        "fn": 0,
+        "review": 33,
+        "positiveReview": 17,
+        "errors": [],
+        "answered": 29,
+        "correct": 29
+      },
+      "current": {
+        "tp": 30,
+        "fp": 0,
+        "tn": 24,
+        "fn": 0,
+        "review": 8,
+        "positiveReview": 0,
+        "errors": [],
+        "answered": 54,
+        "correct": 54
+      },
+      "slots": {}
+    },
+    "groups": {
+      "family": {
+        "n": 16,
+        "positive": 7,
+        "rule": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 9,
+          "fn": 3,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "A05",
+            "A09",
+            "A11"
+          ],
+          "answered": 16,
+          "correct": 13
+        },
+        "char": {
+          "tp": 7,
+          "fp": 4,
+          "tn": 5,
+          "fn": 0,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "A02",
+            "A06",
+            "A15",
+            "A16"
+          ],
+          "answered": 16,
+          "correct": 12
+        },
+        "sequence": {
+          "tp": 5,
+          "fp": 1,
+          "tn": 8,
+          "fn": 2,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "A05",
+            "A11",
+            "A16"
+          ],
+          "answered": 16,
+          "correct": 13
+        },
+        "combined": {
+          "tp": 5,
+          "fp": 1,
+          "tn": 8,
+          "fn": 2,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "A05",
+            "A11",
+            "A16"
+          ],
+          "answered": 16,
+          "correct": 13
+        },
+        "previous": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 5,
+          "fn": 0,
+          "review": 7,
+          "positiveReview": 3,
+          "errors": [],
+          "answered": 9,
+          "correct": 9
+        },
+        "current": {
+          "tp": 5,
+          "fp": 1,
+          "tn": 5,
+          "fn": 1,
+          "review": 4,
+          "positiveReview": 1,
+          "errors": [
+            "A05",
+            "A16"
+          ],
+          "answered": 12,
+          "correct": 10
+        },
+        "slots": {}
+      },
+      "notice": {
+        "n": 26,
+        "positive": 13,
+        "rule": {
+          "tp": 0,
+          "fp": 3,
+          "tn": 10,
+          "fn": 13,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "B02",
+            "B03",
+            "B04",
+            "B05",
+            "B06",
+            "B08",
+            "B10",
+            "B11",
+            "B12",
+            "B13",
+            "B16",
+            "B17",
+            "B20",
+            "B22",
+            "B24",
+            "B26"
+          ],
+          "answered": 26,
+          "correct": 10
+        },
+        "char": {
+          "tp": 9,
+          "fp": 4,
+          "tn": 9,
+          "fn": 4,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "B04",
+            "B05",
+            "B06",
+            "B14",
+            "B15",
+            "B17",
+            "B20",
+            "B26"
+          ],
+          "answered": 26,
+          "correct": 18
+        },
+        "sequence": {
+          "tp": 10,
+          "fp": 5,
+          "tn": 8,
+          "fn": 3,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "B02",
+            "B04",
+            "B05",
+            "B10",
+            "B11",
+            "B14",
+            "B18",
+            "B26"
+          ],
+          "answered": 26,
+          "correct": 18
+        },
+        "combined": {
+          "tp": 11,
+          "fp": 5,
+          "tn": 8,
+          "fn": 2,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "B04",
+            "B05",
+            "B11",
+            "B14",
+            "B15",
+            "B17",
+            "B26"
+          ],
+          "answered": 26,
+          "correct": 19
+        },
+        "previous": {
+          "tp": 0,
+          "fp": 1,
+          "tn": 6,
+          "fn": 2,
+          "review": 17,
+          "positiveReview": 11,
+          "errors": [
+            "B05",
+            "B06",
+            "B26"
+          ],
+          "answered": 9,
+          "correct": 6
+        },
+        "current": {
+          "tp": 7,
+          "fp": 4,
+          "tn": 7,
+          "fn": 1,
+          "review": 7,
+          "positiveReview": 5,
+          "errors": [
+            "B04",
+            "B05",
+            "B11",
+            "B14",
+            "B26"
+          ],
+          "answered": 19,
+          "correct": 14
+        },
+        "slots": {
+          "actor": {
+            "present": 6,
+            "exact": 1,
+            "different": 1,
+            "missing": 4,
+            "absent": 6,
+            "spurious": 1
+          },
+          "route": {
+            "present": 13,
+            "exact": 0,
+            "different": 6,
+            "missing": 7,
+            "absent": 0,
+            "spurious": 0
+          }
+        }
+      },
+      "world": {
+        "n": 22,
+        "positive": 11,
+        "rule": {
+          "tp": 7,
+          "fp": 4,
+          "tn": 7,
+          "fn": 4,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "C02",
+            "C07",
+            "C11",
+            "C12",
+            "C13",
+            "C15",
+            "C20",
+            "C22"
+          ],
+          "answered": 22,
+          "correct": 14
+        },
+        "char": {
+          "tp": 11,
+          "fp": 3,
+          "tn": 8,
+          "fn": 0,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "C02",
+            "C16",
+            "C18"
+          ],
+          "answered": 22,
+          "correct": 19
+        },
+        "sequence": {
+          "tp": 11,
+          "fp": 3,
+          "tn": 8,
+          "fn": 0,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "C06",
+            "C12",
+            "C13"
+          ],
+          "answered": 22,
+          "correct": 19
+        },
+        "combined": {
+          "tp": 11,
+          "fp": 2,
+          "tn": 9,
+          "fn": 0,
+          "review": 0,
+          "positiveReview": 0,
+          "errors": [
+            "C06",
+            "C16"
+          ],
+          "answered": 22,
+          "correct": 20
+        },
+        "previous": {
+          "tp": 6,
+          "fp": 1,
+          "tn": 2,
+          "fn": 0,
+          "review": 13,
+          "positiveReview": 5,
+          "errors": [
+            "C02"
+          ],
+          "answered": 9,
+          "correct": 8
+        },
+        "current": {
+          "tp": 11,
+          "fp": 0,
+          "tn": 4,
+          "fn": 0,
+          "review": 7,
+          "positiveReview": 0,
+          "errors": [],
+          "answered": 15,
+          "correct": 15
+        },
+        "slots": {
+          "actor": {
+            "present": 7,
+            "exact": 5,
+            "different": 0,
+            "missing": 2,
+            "absent": 4,
+            "spurious": 0
+          },
+          "route": {
+            "present": 11,
+            "exact": 5,
+            "different": 5,
+            "missing": 1,
+            "absent": 0,
+            "spurious": 0
+          }
+        }
+      }
+    },
+    "overlap": []
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "group": "family",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "A02",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "A03",
+      "group": "family",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "A04",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "A05",
+      "group": "family",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "restore",
+      "spans": {}
+    },
+    {
+      "id": "A06",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin"
+      ],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "A07",
+      "group": "family",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "A08",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "A09",
+      "group": "family",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "A10",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "keep",
+      "spans": {}
+    },
+    {
+      "id": "A11",
+      "group": "family",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "cancel",
+      "spans": {}
+    },
+    {
+      "id": "A12",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "A13",
+      "group": "family",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "A14",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "A15",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "A16",
+      "group": "family",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "B01",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "B02",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": true,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "restore",
+      "spans": {
+        "actor": "missing",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "B03",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "different",
+        "route": "different"
+      }
+    },
+    {
+      "id": "B04",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "B05",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "B06",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": true,
+      "combined": true,
+      "previous": "no_signal",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "B07",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "B08",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "exact",
+        "route": "different"
+      }
+    },
+    {
+      "id": "B09",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "B10",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": true,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "restore",
+      "spans": {
+        "actor": "absent",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "B11",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "B12",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "missing",
+        "route": "different"
+      }
+    },
+    {
+      "id": "B13",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "different"
+      }
+    },
+    {
+      "id": "B14",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "B15",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": true,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "B16",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "different"
+      }
+    },
+    {
+      "id": "B17",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": true,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "switch",
+      "spans": {
+        "actor": "missing",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "B18",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": true,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "B19",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "B20",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "B21",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "B22",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin"
+      ],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "B23",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "cancel",
+      "spans": {}
+    },
+    {
+      "id": "B24",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "spurious",
+        "route": "different"
+      }
+    },
+    {
+      "id": "B25",
+      "group": "notice",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "B26",
+      "group": "notice",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {
+        "actor": "missing",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "C01",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "C02",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "change",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "C03",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "replace",
+      "spans": {}
+    },
+    {
+      "id": "C04",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "missing",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "C05",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "exact",
+        "route": "different"
+      }
+    },
+    {
+      "id": "C06",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin"
+      ],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "C07",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "C08",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "C09",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "missing",
+        "route": "different"
+      }
+    },
+    {
+      "id": "C10",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "C11",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "different"
+      }
+    },
+    {
+      "id": "C12",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": true,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "C13",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": true,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "switch",
+      "spans": {}
+    },
+    {
+      "id": "C14",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "C15",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "C16",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": true,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "C17",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "C18",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "C19",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "C20",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "absent",
+        "route": "different"
+      }
+    },
+    {
+      "id": "C21",
+      "group": "world",
+      "expected": false,
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {}
+    },
+    {
+      "id": "C22",
+      "group": "world",
+      "expected": true,
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "actor": "exact",
+        "route": "different"
+      }
+    },
+    {
+      "id": "D01a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D01",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D01b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D01",
+      "state": "keep",
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "keep",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D02a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D02",
+      "state": "keep",
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "keep",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D02b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D02",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D03a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D03",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "exact",
+        "actor": "missing",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D03b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D03",
+      "state": "self",
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "replace",
+      "spans": {
+        "requester": "spurious",
+        "actor": "spurious",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D04a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D04",
+      "state": "cancel",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "cancel",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D04b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D04",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D05a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D05",
+      "state": "replace",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "replace",
+      "spans": {
+        "requester": "exact",
+        "actor": "different",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D05b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D05",
+      "state": "restore",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "restore",
+      "spans": {
+        "requester": "exact",
+        "actor": "different",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D06a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D06",
+      "state": "keep",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "keep",
+      "spans": {
+        "requester": "missing",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D06b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D06",
+      "state": "replace",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "replace",
+      "spans": {
+        "requester": "missing",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D07a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D07",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "missing",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D07b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D07",
+      "state": "cancel",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": true,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "switch",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D08a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D08",
+      "state": "cancel",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "change",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "cancel",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D08b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D08",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": false,
+      "combined": true,
+      "previous": "change",
+      "current": "review",
+      "reason": [
+        "conflict"
+      ],
+      "predicted": "cancel",
+      "spans": {
+        "requester": "missing",
+        "actor": "missing",
+        "recipient": "missing",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "D09a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D09",
+      "state": "replace",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "replace",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D09b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D09",
+      "state": "restore",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "restore",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D10a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D10",
+      "state": "cancel",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "cancel",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D10b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D10",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": false,
+      "combined": false,
+      "previous": "change",
+      "current": "review",
+      "reason": [
+        "weak_margin",
+        "conflict"
+      ],
+      "predicted": "cancel",
+      "spans": {
+        "requester": "missing",
+        "actor": "missing",
+        "recipient": "missing",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "D11a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D11",
+      "state": "switch",
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D11b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D11",
+      "state": "self",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "self",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D12a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D12",
+      "state": "restore",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "restore",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D12b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D12",
+      "state": "replace",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "replace",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D13a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D13",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "exact",
+        "actor": "different",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D13b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D13",
+      "state": "keep",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "restore",
+      "spans": {
+        "requester": "exact",
+        "actor": "different",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D14a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D14",
+      "state": "report",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D14b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D14",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "exact",
+        "actor": "exact",
+        "recipient": "different",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D15a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D15",
+      "state": "replace",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin"
+      ],
+      "predicted": "switch",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "missing"
+      }
+    },
+    {
+      "id": "D15b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D15",
+      "state": "restore",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "keep",
+      "spans": {
+        "requester": "absent",
+        "actor": "spurious",
+        "recipient": "absent",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D16a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D16",
+      "state": "report",
+      "repeated": [],
+      "rule": true,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D16b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D16",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "absent",
+        "actor": "exact",
+        "recipient": "absent",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D17a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D17",
+      "state": "self",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "review",
+      "reason": [
+        "weak_margin"
+      ],
+      "predicted": "self",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D17b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D17",
+      "state": "switch",
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "absent",
+        "actor": "exact",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D18a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D18",
+      "state": "replace",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "absent",
+        "actor": "missing",
+        "recipient": "exact",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D18b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D18",
+      "state": "cancel",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "review",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "cancel",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D19a",
+      "group": "roles",
+      "expected": false,
+      "pair": "D19",
+      "state": "report",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    },
+    {
+      "id": "D19b",
+      "group": "roles",
+      "expected": true,
+      "pair": "D19",
+      "state": "switch",
+      "repeated": [],
+      "rule": true,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "change",
+      "current": "change",
+      "reason": [],
+      "predicted": "switch",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "different",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D20a",
+      "group": "roles",
+      "expected": true,
+      "pair": "D20",
+      "state": "replace",
+      "repeated": [],
+      "rule": false,
+      "char": true,
+      "sequence": true,
+      "combined": true,
+      "previous": "review",
+      "current": "change",
+      "reason": [],
+      "predicted": "replace",
+      "spans": {
+        "requester": "absent",
+        "actor": "missing",
+        "recipient": "absent",
+        "route": "exact"
+      }
+    },
+    {
+      "id": "D20b",
+      "group": "roles",
+      "expected": false,
+      "pair": "D20",
+      "state": "report",
+      "repeated": [],
+      "rule": false,
+      "char": false,
+      "sequence": false,
+      "combined": false,
+      "previous": "no_signal",
+      "current": "no_signal",
+      "reason": [],
+      "predicted": "report",
+      "spans": {
+        "requester": "absent",
+        "actor": "absent",
+        "recipient": "absent",
+        "route": "absent"
+      }
+    }
+  ]
+}

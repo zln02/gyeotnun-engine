@@ -1,0 +1,146 @@
+[
+  {
+    "id": "A01",
+    "text": "아빠 나야 폰을 잃어버렸으니까 이 번호로 연락 좀 줘",
+    "expected": true,
+    "url": "https://www.cineplay.co.kr/ko-kr/articles/7852",
+    "title": "씨네플레이 · 영화 인터뷰에서 밝힌 자녀 사칭 문자",
+    "basis": "인터뷰 전날 받은 문자에서 기기를 잃었다며 발신 번호를 연락할 곳으로 지정했다.",
+    "kind": "사건"
+  },
+  {
+    "id": "A02",
+    "text": "엄마 나 액정 깨져서 보험 들려는데 신분증 사진 좀 보내 줄 수 있어?",
+    "expected": false,
+    "url": "https://www.joongang.co.kr/article/25031601",
+    "title": "중앙일보 · 둘째 딸을 사칭한 카카오톡과 예금 피해",
+    "basis": "보험 가입을 이유로 신분증 사진을 요청해 예금 피해로 이어진 사례다.",
+    "kind": "사건"
+  },
+  {
+    "id": "A03",
+    "text": "엄마 급히 부탁할 게 있어 읽는대로 이 번호 카톡에 추가하고 거기다 문자 남겨줘",
+    "expected": true,
+    "url": "https://news.nate.com/view/20211104n03884",
+    "title": "머니투데이 · 기자가 직접 답해 본 자녀 사칭 문자",
+    "basis": "기자가 받은 문자에서 따로 적힌 번호를 카카오톡에 등록하고 메시지를 남겨 달라고 했다.",
+    "kind": "사건"
+  },
+  {
+    "id": "A04",
+    "text": "학회 임원의 사진과 이름을 도용해 카톡 계정을 만들고 회원들에게 접근하고 있습니다.",
+    "expected": false,
+    "url": "https://www.kirr.or.kr/boards/notice/31308/detail/news/news/?page=4&paginate_by=10",
+    "title": "한국자원리싸이클링학회 · 임원 사칭 피싱 주의 안내",
+    "basis": "학회가 임원 명의의 가짜 카카오톡 계정으로 회원을 노린 사례를 공지했다.",
+    "kind": "예방"
+  },
+  {
+    "id": "A05",
+    "text": "아빠 나 급한일있어 이번호로카톡친구추가해줘 문자로답하지말고 카톡으로말해줘",
+    "expected": true,
+    "url": "https://www.ahnlab.com/ko/contents/content-center/34238",
+    "title": "안랩 · 모바일 스미싱 분석의 지인 사칭 유형 표",
+    "basis": "국외 발신으로 표시된 예에서 문자 답장은 거절하고 메시지에 적힌 번호를 친구로 등록한 뒤 카카오톡 대화를 요청했다.",
+    "kind": "예방"
+  },
+  {
+    "id": "A06",
+    "text": "아빠 휴대폰 보험 청구해야 하는데 폰 화면은 뒤집어 놔.",
+    "expected": false,
+    "url": "https://www.kwnews.co.kr/article/202302231474041",
+    "title": "강원일보 · 딸을 사칭한 보험 청구 문자 피해",
+    "basis": "보험 청구로 접근한 뒤 피해자에게 휴대전화 화면을 엎어 두라고 한 요구를 요약했다.",
+    "kind": "사건"
+  },
+  {
+    "id": "A07",
+    "text": "업무 협의를 위해 라인이나 카카오톡에 새 대화방을 만들어 주신 뒤 메일로 회신 바랍니다.",
+    "expected": true,
+    "url": "https://www.koreafilm.or.kr/kofa/news/news/BC_0000063397",
+    "title": "한국영상자료원 · 기관장 이름을 도용한 메신저 유도 메일",
+    "basis": "업무 관계자에게 보내진 사칭 메일이 새 메신저 대화방 개설과 회신을 요구했다고 공식 안내했다.",
+    "kind": "예방"
+  },
+  {
+    "id": "A08",
+    "text": "아들딸 이름과 사진이 같더라도 대화창에 친구 추가 버튼이 뜨는지 확인하세요.",
+    "expected": false,
+    "url": "https://www.youtube.com/watch?v=qbXIxXLfV6k",
+    "title": "채널A 뉴스A 팩트맨 · 가족을 사칭한 메신저 화면의 확인 항목",
+    "basis": "방송은 자녀와 같은 이름과 사진을 사용한 상대의 대화창에 친구 추가 버튼이 나타나는 상황을 소개한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "A09",
+    "text": "전화가 연결이 안 돼요. 제 라인 아이디를 추가해 주세요.",
+    "expected": true,
+    "url": "https://www.cisokorea.org/news/view.html?gubun=News&idx=34937&kind=01&page=413&search=&searchstring=",
+    "title": "보안뉴스 · 한국CISO협의회에 실린 메신저 피싱 제보",
+    "basis": "보도에 실린 제보 사진 설명에서 낯선 번호의 발신자가 통화 연결 실패를 이유로 라인 계정 등록을 요구했다.",
+    "kind": "사건"
+  },
+  {
+    "id": "A10",
+    "text": "자녀가 통화가 안 된다고 낯선 번호로 연락해 오면 원래 저장해 둔 자녀 번호로 직접 전화해서 확인하세요.",
+    "expected": false,
+    "url": "https://www.youtube.com/watch?v=nibELPpRx0o",
+    "title": "삼성카드 · 가족 사칭 메신저피싱 예방 영상",
+    "basis": "저장된 자녀 번호와 다른 곳에서 통화가 어렵다며 연락해 올 때 본인에게 직접 확인하라는 안내다.",
+    "kind": "예방"
+  },
+  {
+    "id": "A11",
+    "text": "새 프로젝트를 같이 진행할 라인 업무 그룹을 만들어 주세요. 다른 직원은 초대하지 마세요.",
+    "expected": true,
+    "url": "https://shopnotice.cafe24.com/view?bbs_no=5&kind=&limit=10&no=348777&page=1&search_keyword=&subject_head=",
+    "title": "카페24 · 대표이사 명의의 프로젝트 협업 사칭 메일",
+    "basis": "대표이사를 사칭한 메일은 프로젝트용 라인 그룹을 개설하고 다른 사람은 초대하지 말라고 요구했다.",
+    "kind": "예방"
+  },
+  {
+    "id": "A12",
+    "text": "가족이나 지인이라면서 남의 계좌로 송금해 달라고 하면 먼저 의심하세요.",
+    "expected": false,
+    "url": "https://kcmf.or.kr/KCMF/contents/KCMF020100.do?id=20240722170538207584&schBcid=cmsTTTnotice&schM=view",
+    "title": "시청자미디어재단 · 가족과 지인의 명의를 이용한 스미싱 예방 안내",
+    "basis": "가족이나 지인이 본인 소유가 아닌 계좌를 제시하는 경우 의심하라고 안내했다.",
+    "kind": "예방"
+  },
+  {
+    "id": "A13",
+    "text": "엄마 나야 휴대폰 깨졌으니까 이 번호로 연락해 줘.",
+    "expected": true,
+    "url": "https://www.youtube.com/watch?v=aauCWD7oLfI",
+    "title": "MBC 뉴스투데이 재택플러스 · 가족 사칭 사기 수법을 모은 보도",
+    "basis": "방송에서 소개한 수신자의 말 중 휴대전화 파손을 들어 해당 번호로 연락을 구했다는 부분을 직접화법으로 옮겼다.",
+    "kind": "사건"
+  },
+  {
+    "id": "A14",
+    "text": "부총장님 사진이랑 똑같아서 카톡으로 소개 부탁을 하신 게 진짜인 줄 알았어요.",
+    "expected": false,
+    "url": "https://www.fnnews.com/news/202212250605585229",
+    "title": "연합뉴스 · 부총장 등을 사칭한 교직원 대상 카톡 피싱",
+    "basis": "교수는 전문가를 소개해 달라는 카카오톡 계정의 사진을 보고 처음에는 상대를 믿었다.",
+    "kind": "사건"
+  },
+  {
+    "id": "A15",
+    "text": "아빠 액정처리 하려는데 인증번호 확인이 안돼서 아빠 폰으로 인증 받아줄 수 있어?",
+    "expected": false,
+    "url": "https://www.mk.co.kr/news/hot-issues/9950066",
+    "title": "스타투데이 · 가수가 공개한 아버지 호칭의 사칭 문자",
+    "basis": "화면 파손 처리를 이유로 수신자 기기로 본인 인증을 대신해 달라고 요구했다.",
+    "kind": "사건"
+  },
+  {
+    "id": "A16",
+    "text": "엄마 나야 폰 고장인데 이거 읽으면 문자 좀 줘",
+    "expected": false,
+    "url": "https://www.kmib.co.kr/article/20220105500372",
+    "title": "국민일보 · 실제 딸의 이름을 넣어 보낸 피싱 문자",
+    "basis": "어머니에게 온 문자는 고장과 답장만 언급했다. 대체 연락처 지정이나 별도 메신저 전환은 나타나지 않았다.",
+    "kind": "사건"
+  }
+]

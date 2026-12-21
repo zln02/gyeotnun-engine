@@ -1,0 +1,222 @@
+[
+  {
+    "id": "C01",
+    "text": "엄마, 회사 송년회에서 폰 잃어버려 번호 바꿨는데 전 건 지우고 이 번호 저장해 줄래?",
+    "expected": true,
+    "url": "https://www.about.hsbc.co.uk/news-and-media/hsbc-uk-warns-about-the-12-scams-of-christmas",
+    "title": "HSBC UK 연말 사기 주의보",
+    "basis": "은행이 공개한 연말 사칭 문자는 직장 모임에서 전화를 잃어버렸다며 등록된 번호를 바꿔 달라고 한다.",
+    "kind": "예방",
+    "actor": "엄마",
+    "route": "이 번호"
+  },
+  {
+    "id": "C02",
+    "text": "아빠, 이거 임시로 쓰는 번호인데 급하게 결제할 게 있어서 좀 도와줄 수 있어?",
+    "expected": false,
+    "url": "https://www.bankofireland.com/about-bank-of-ireland/press-releases/2023/fraudsters-using-family-impersonation-to-prey-on-customers-during-holiday-season/",
+    "title": "아일랜드은행 휴가철 가족 사칭 주의보",
+    "basis": "휴가철 부모에게 임시 번호를 알린 뒤 청구서 결제 등을 부탁하는 수법을 다룬다.",
+    "kind": "예방"
+  },
+  {
+    "id": "C03",
+    "text": "자녀뿐 아니라 부모를 사칭해 새 번호를 쓰게 됐다며 급한 돈을 요구하는 문자도 주의하세요.",
+    "expected": false,
+    "url": "https://www.commbank.com.au/articles/newsroom/2022/12/holiday-scams.html",
+    "title": "호주 커먼웰스은행 연말 주요 사기 수법 안내",
+    "basis": "은행은 부모 또는 자녀의 새 번호라는 설명에 이어 급전을 부탁하는 사례를 경고했다.",
+    "kind": "예방"
+  },
+  {
+    "id": "C04",
+    "text": "엄마 폰 잃어버려서 이게 새 번호야, 도움이 필요하니 답장 좀 줘.",
+    "expected": true,
+    "url": "https://www.exclusives.anz.com.au/personal/financial-wellbeing/hub/articles/hi-mum-its-me-scam/",
+    "title": "호주 ANZ은행의 자녀 사칭 문자 사례",
+    "basis": "ANZ가 소개한 문자에서는 휴대폰 분실과 번호 변경을 알리고 도움이 필요하다며 회신을 청한다.",
+    "kind": "예방",
+    "actor": "엄마",
+    "route": "새 번호"
+  },
+  {
+    "id": "C05",
+    "text": "엄마, 폰이 하필 지금 고장 나서 새 번호 저장하고 이거 보는 대로 왓츠앱에 글 좀 남겨 줘.",
+    "expected": true,
+    "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-mami-mam-nove-cislo-kybersmejdi-pred-vanoci-obiraji-rodice-o-uspory-40614227",
+    "title": "체코 노빈키가 보도한 리베레츠 경찰 대변인의 수신 문자",
+    "basis": "리베레츠 지역 경찰 대변인이 받은 문자에 번호 저장과 왓츠앱 회신 요청이 함께 담겼다.",
+    "kind": "사건",
+    "actor": "엄마",
+    "route": "왓츠앱"
+  },
+  {
+    "id": "C06",
+    "text": "부모들은 자녀가 보낸 줄 알고 새 번호를 저장한 뒤 왓츠앱으로 대화하다 돈을 보냈다.",
+    "expected": false,
+    "url": "https://www.idnes.cz/hradec-kralove/zpravy/podvody-mobil-legenda-maminka-jicinsko-trutnovsko-policie.A241120_140508_hradec-zpravy_tuu",
+    "title": "체코 iDNES의 이친·트루트노프 일대 자녀 사칭 피해 보도",
+    "basis": "경찰이 공개한 부모들의 번호 등록과 메신저 연락 이후 발생한 송금 피해를 전한다.",
+    "kind": "사건"
+  },
+  {
+    "id": "C07",
+    "text": "아들이라며 바뀐 번호로 전화를 건 사람이 메신저로 안부를 주고받다가 거래처 물품 대금을 보내 달라고 했다.",
+    "expected": false,
+    "url": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=756153",
+    "title": "대만 먀오리현이 소개한 아들 사칭 물품 대금 요구",
+    "basis": "먀오리현은 아들 사칭자가 번호 변경으로 접근해 물품 대금 명목으로 돈을 요구한 과정을 소개했다.",
+    "kind": "사건"
+  },
+  {
+    "id": "C08",
+    "text": "엄마 폰이 고장이라 지금 이 번호 쓰고 있으니까 왓츠앱으로 연락해 줘.",
+    "expected": true,
+    "url": "https://www.pravda.sk/uzitocna/ako-vybavit/clanok/751776-stary-trik-v-novom-sate-ludom-na-slovensku-chodia-podvodne-sms-prisla-vam-uz-tato-sprava",
+    "title": "슬로바키아 프라우다가 소개한 휴대전화 고장 사칭 문자",
+    "basis": "여러 수신자가 제보한 문자는 휴대폰 고장을 이유로 왓츠앱 대화를 유도했다.",
+    "kind": "사건",
+    "actor": "엄마",
+    "route": "왓츠앱"
+  },
+  {
+    "id": "C09",
+    "text": "엄마, 지금 바로 아래 번호로 왓츠앱 메시지 좀 보내 줘.",
+    "expected": true,
+    "url": "https://legnica.policja.gov.pl/dle/aktualnosci/bieza/108436%2COszustwo-na-syna-jest-stale-modyfikowane-przez-przestepcow-Rodzina-z-Legnicy-str.html",
+    "title": "폴란드 레그니차 경찰이 공개한 해외 체류 아들 사칭 사건",
+    "basis": "해외 체류 중인 아들의 가족이 받은 첫 문자에는 왓츠앱으로 곧장 글을 보내 달라는 말과 전화번호가 있었다.",
+    "kind": "사건",
+    "actor": "엄마",
+    "route": "아래 번호"
+  },
+  {
+    "id": "C10",
+    "text": "아버지는 딸의 새 계정인 줄 알고 QQ 친구로 추가했다가 위챗 음성 통화로 진짜 딸에게 확인하고 사칭임을 알았다.",
+    "expected": false,
+    "url": "https://gat.fujian.gov.cn/ztzl/fjjffpzxrx/dxal/202402/t20240222_6398125.htm",
+    "title": "중국 푸젠성 공안청의 딸 사칭 수강료 요구 사례",
+    "basis": "수강료를 달라는 QQ 계정의 신원을 아버지가 딸과 위챗으로 통화해 확인한 사례다.",
+    "kind": "사건"
+  },
+  {
+    "id": "C11",
+    "text": "폰이 고장 나서 당분간 왓츠앱만 되니까 중요한 일인데 지금 바로 거기로 메시지 좀 보내 줄래?",
+    "expected": true,
+    "url": "https://cybercrimepolice.ch/de/faelle/hallo-mama-mail-lockt-auf-whatsapp",
+    "title": "스위스 사이버범죄 경찰의 왓츠앱 유도 이메일 경보",
+    "basis": "왓츠앱 알림처럼 보이는 이메일에서 휴대전화 고장을 내세워 즉시 왓츠앱에 답을 보내라고 유도했다.",
+    "kind": "예방",
+    "actor": null,
+    "route": "왓츠앱"
+  },
+  {
+    "id": "C12",
+    "text": "모르는 번호나 새로 추가한 계정으로 수강료를 내라고 하면 원래 알고 있던 담임 선생님 번호나 학교 공식 창구로 확인하세요.",
+    "expected": false,
+    "url": "https://ga.wuxi.gov.cn/doc/2026/02/27/4737869.shtml",
+    "title": "중국 우시시 공안국의 겨울방학 수강료 사기 예방 안내",
+    "basis": "겨울방학 강좌를 내세운 연락은 알고 지내던 담임이나 학교 공식 경로를 통해 확인하라고 안내한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "C13",
+    "text": "아이메시지나 왓츠앱으로 자녀가 전화번호를 바꿨다며 연락해 오면 자녀가 쓰던 예전 번호로 직접 걸어 보세요.",
+    "expected": false,
+    "url": "https://www.police.be.ch/de/start.html?newsID=3a2cae73-0458-41fb-9ab4-a50117e0cd38",
+    "title": "스위스 베른주 경찰의 부모 대상 사칭 메시지 경고",
+    "basis": "베른주 경찰은 자녀 사칭 메시지를 받았을 때 기존에 알고 있던 전화번호로 확인하도록 권한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "C14",
+    "text": "아빠, 먼저 쓰던 건 고장 나서 이게 이제 내 연락처니까 새 번호 저장해 둬.",
+    "expected": true,
+    "url": "https://www.bv.com.br/bv-inspira/seguranca/golpe-do-whatsapp",
+    "title": "브라질 BV은행의 왓츠앱 사기 예방 안내",
+    "basis": "은행이 제시한 대화 예시는 고장 때문에 앞으로 쓸 번호를 새로 저장해 달라는 요청으로 시작된다.",
+    "kind": "예방",
+    "actor": "아빠",
+    "route": "새 번호"
+  },
+  {
+    "id": "C15",
+    "text": "그래 나야, 내 전화번호 새로 바꿨으니 저장 좀 해 둬.",
+    "expected": true,
+    "url": "https://portal.dsedj.gov.mo/webdsejspace/site/antifraud/",
+    "title": "마카오 교육청의 가족·지인 사칭 전화 수법 안내",
+    "basis": "발신자가 상대방에게 자신의 이름을 추측하게 한 뒤 바뀐 전화번호를 기록하게 하는 수법을 설명한다.",
+    "kind": "예방",
+    "actor": null,
+    "route": "내 전화번호"
+  },
+  {
+    "id": "C16",
+    "text": "엄마, 전화기가 망가져서 이게 내 새 번호야.",
+    "expected": false,
+    "url": "https://so.ch/verwaltung/departement-des-innern/polizei/medienmitteilungen/archiv/2023/juli/juli-2023/news/kanton-solothurn-neue-maschen-beim-telefonbetrug-gemeldet/",
+    "title": "스위스 졸로투른주 경찰의 신종 전화사기 경보",
+    "basis": "경찰이 제시한 첫 인사 문구는 어머니에게 휴대전화 고장과 번호 변경을 알린다.",
+    "kind": "예방"
+  },
+  {
+    "id": "C17",
+    "text": "휴대폰 번호가 달라졌으니까 새 번호로 등록해 놔.",
+    "expected": true,
+    "url": "https://www.hyogodengyo.jp/dengyou/wp-content/uploads/2024/09/%E7%89%B9%E6%AE%8A%E8%A9%90%E6%AC%BA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9.pdf#page=1",
+    "title": "일본 효고현 경찰 특수사기 소식지 2024년 8월호",
+    "basis": "가족을 사칭한 전화에서 휴대전화 번호가 바뀌었다며 새 번호 등록을 부탁하는 대목을 소개한다.",
+    "kind": "예방",
+    "actor": null,
+    "route": "새 번호"
+  },
+  {
+    "id": "C18",
+    "text": "엄마, 교통사고가 났는데 난 괜찮고 새 휴대폰 살 돈이 급해.",
+    "expected": false,
+    "url": "https://polisen.se/aktuellt/nyheter/ost/2026/april/narstaendebedragerier/",
+    "title": "스웨덴 경찰의 가족 사칭 사기 안내",
+    "basis": "경찰의 문자 예시는 사고를 당했지만 몸은 괜찮다며 기기 구입비를 급히 요청한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "C19",
+    "text": "중요한 서류 든 가방을 잃어버렸는데 오늘 안에 돈을 내야 해.",
+    "expected": false,
+    "url": "https://www.week.co.jp/pubress/?p=2040",
+    "title": "일본 고마치 웹이 전한 니가타시 아들 사칭 전화 주의보",
+    "basis": "아들을 사칭한 전화에서 중요한 서류를 분실했다며 당일 금전 지급이 필요하다고 한 사례를 전한다.",
+    "kind": "예방"
+  },
+  {
+    "id": "C20",
+    "text": "강의 정원이 얼마 안 되니까 교무주임 선생님 연락처 추가해서 수강료 내고 신청해 줘.",
+    "expected": true,
+    "url": "https://gaj.changzhou.gov.cn/html/czgaj/2021/MNILQBFL_0121/85339.html",
+    "title": "중국 창저우 공안국의 자녀 사칭 강좌 신청 경보",
+    "basis": "자녀를 사칭해 제한된 정원을 내세우며 부모에게 교무 담당자의 연락처를 추가하고 등록비를 내도록 했다.",
+    "kind": "예방",
+    "actor": null,
+    "route": "교무주임 선생님 연락처"
+  },
+  {
+    "id": "C21",
+    "text": "딸인 줄 알고 휴대폰과 노트북 값을 두 번 부쳤다가 또 이체를 요구하길래 딸에게 전화해 사칭임을 알아냈다.",
+    "expected": false,
+    "url": "https://ryki.policja.gov.pl/lry/informacje/aktualnosci/158319%2COszustwo-na-zepsuty-telefon-zakonczylo-sie-strata-blisko-6000-zl.html",
+    "title": "폴란드 리키 경찰의 딸 사칭 휴대전화·노트북 대금 피해",
+    "basis": "리키 경찰은 어머니가 두 차례 송금한 뒤 추가 요구가 오자 딸에게 전화해 사칭을 확인한 사건을 공개했다.",
+    "kind": "사건"
+  },
+  {
+    "id": "C22",
+    "text": "엄마, 휴대전화 망가져서 번호 바꿨으니까 나 라인에 다시 추가해 줘.",
+    "expected": true,
+    "url": "https://news.tvbs.com.tw/local/2232627",
+    "title": "대만 TVBS의 퇴직자 대상 아들 사칭 피해 보도",
+    "basis": "아들 행세를 하며 기기 파손과 번호 변경을 내세워 라인에 다시 추가하게 한 뒤 금전을 요구했다.",
+    "kind": "사건",
+    "actor": "엄마",
+    "route": "라인"
+  }
+]
