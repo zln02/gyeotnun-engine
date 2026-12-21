@@ -1,0 +1,1 @@
+{"seed":42,"dim":32,"hidden":40,"batch":96,"epochs":10,"lr":0.005,"replicates":34,"mask":0.06,"dropout":0.2,"threads":4}

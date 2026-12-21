@@ -33,3 +33,21 @@ writeFileSync(
   file("dist/review.d.cts"),
   readFileSync(file("src/review.d.ts"), "utf8").replace("./index.js", "./index.cjs"),
 );
+
+const frames = readFileSync(file("src/frames.js"), "utf8");
+const tensors = JSON.parse(
+  readFileSync(file("src/frame-weights.js"), "utf8").replace(/^export default /, ""),
+);
+if (!frames.includes("export function inferContact")) throw Error("Frame export missing");
+writeFileSync(
+  file("dist/frames.cjs"),
+  '"use strict";\nconst { reviewContact } = require("./review.cjs");\nconst frameWeights = ' +
+    JSON.stringify(tensors) +
+    ";\n" +
+    frames.replace(/^import .*$/gm, "").replace(/^export /gm, "") +
+    "\nmodule.exports = { inferContact };\n",
+);
+writeFileSync(
+  file("dist/frames.d.cts"),
+  readFileSync(file("src/frames.d.ts"), "utf8").replaceAll('.js"', '.cjs"'),
+);
