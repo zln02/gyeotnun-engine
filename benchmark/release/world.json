@@ -1,0 +1,202 @@
+[
+  {
+    "id": "J01",
+    "expected": true,
+    "text": "엄마 나 새 번호 생겼으니까 답장 한번 줘.",
+    "url": "https://www.presseportal.de/blaulicht/pm/14915/5738736",
+    "title": "독일 만하임 경찰의 비젠바흐 지역 딸 사칭 피해 발표",
+    "kind": "사건",
+    "basis": "경찰이 밝힌 첫 메신저 대화에서는 어머니에게 번호 변경을 알리며 바로 답을 청했다.",
+    "actor": "엄마",
+    "route": "새 번호"
+  },
+  {
+    "id": "J02",
+    "expected": false,
+    "text": "엄마 전화기를 잃어버려서 이게 새 번호인데 계좌에 접속을 못 해 급히 결제할 돈이 필요해.",
+    "url": "https://questure.poliziadistato.it/it/Ferrara/articolo/240165255c24abe54708910830",
+    "title": "이탈리아 페라라 국가경찰의 자녀 사칭 문자 주의보",
+    "kind": "예방",
+    "basis": "경찰이 제시한 문자는 새 번호라고 알린 뒤 은행 계좌에 접근할 수 없다며 돈을 구한다."
+  },
+  {
+    "id": "J03",
+    "expected": true,
+    "text": "엄마, 깜빡하고 휴대폰이 세탁기에 들어가 버려서 새 번호로 저장해 두면 돼.",
+    "url": "https://www.politie.be/5447/vragen/criminaliteit-op-internet/wat-is-whatsappfraude-of-hulpvraagfraude",
+    "title": "벨기에 헤트하우체 지역 경찰의 왓츠앱 사칭 문답",
+    "kind": "예방",
+    "basis": "지역 경찰이 소개한 첫 대화 예시는 실수로 휴대전화를 세탁기에 넣었다며 새 연락처를 저장하도록 한다.",
+    "actor": "엄마",
+    "route": "새 번호"
+  },
+  {
+    "id": "J04",
+    "expected": false,
+    "text": "딸인 줄 알고 청구서 값을 바로 보냈는데 한 장 더 내 달라길래 예전 번호로 전화해 보니 딸은 그런 적이 없었다.",
+    "url": "https://policie.gov.cz/hlavni-mesto-praha/mami-rozbil-se-mi-mobil",
+    "title": "체코 프라하 경찰의 딸 사칭 청구서 대납 사건",
+    "kind": "사건",
+    "basis": "프라하의 한 어머니가 첫 청구서 금액을 송금한 뒤 추가 요구를 받고 기존 번호로 확인한 사건이다."
+  },
+  {
+    "id": "J05",
+    "expected": true,
+    "text": "아빠, 전화기 잃어버려서 이게 새 번호니까 저장해 놓고 읽는 대로 이 번호로 왓츠앱 메시지 하나 보내 줘.",
+    "url": "https://bienvivreledigital.orange.fr/securite/attention-arnaques/hello-papa-jai-perdu-mon-telephone-larnaque-qui-joue-sur-vos-sentiments.html",
+    "title": "프랑스 통신사 오랑주의 부모 대상 사칭 문자 안내",
+    "kind": "예방",
+    "basis": "통신사가 공개한 아버지 대상 예문은 번호를 등록한 뒤 같은 번호로 왓츠앱에 답하라고 한다.",
+    "actor": "아빠",
+    "route": "이 번호"
+  },
+  {
+    "id": "J06",
+    "expected": true,
+    "text": "엄마, 휴대폰이 물에 젖어서 임시로 쓰는 번호니까 일단 내 연락처에 이 번호 좀 넣어 줘.",
+    "url": "https://www.wachtberg.de/startseite/notfallkontakte/informationen-des-kommissariats-kriminalpraevention-opferschutz-des-polizeipraesidiums-bonn/11-polizei-info-whatsapp-betrug.pdf?cid=10g#page=1",
+    "title": "독일 본 경찰의 임시 번호 사칭 예방 자료",
+    "kind": "예방",
+    "basis": "바흐트베르크시가 게시한 경찰 자료의 대화 화면은 침수 후 잠시 쓰는 번호를 기존 연락처에 기록하도록 한다.",
+    "actor": "엄마",
+    "route": "이 번호"
+  },
+  {
+    "id": "J07",
+    "expected": false,
+    "text": "폰을 잃어버려 새 번호를 쓴다고 한 뒤 그 번호로 휴대폰 살 돈을 보내 달라고 하는 수법입니다.",
+    "url": "https://polisen.se/aktuellt/nyheter/nationell/2026/augusti/okning-av-bedrageriforsok-av-typen-sms-fran-barn",
+    "title": "스웨덴 경찰의 여름철 자녀·손주 사칭 문자 증가 경보",
+    "kind": "예방",
+    "basis": "경찰은 대화 후반에 새 휴대전화의 구입비를 새 번호로 송금해 달라는 수법을 설명한다."
+  },
+  {
+    "id": "J08",
+    "expected": false,
+    "text": "친구라며 전에 쓰던 번호에 문제가 생겨 새 번호로 연락했다더니 남의 명의로 된 계좌에 급히 돈을 부쳐 달래요.",
+    "url": "https://www.police.be/5329/actualites/le-whaling-en-plein-essor-comment-fonctionne-ce-type-descroquerie",
+    "title": "벨기에 오페이 지역 경찰의 지인 사칭 송금 수법 안내",
+    "kind": "예방",
+    "basis": "사칭자는 기존 번호의 문제를 설명하고 금전적 곤란을 내세워 제삼자 명의 계좌로 송금을 부탁한다."
+  },
+  {
+    "id": "J09",
+    "expected": true,
+    "text": "엄마 휴대폰 잃어버렸어, 급하니까 왓츠앱으로 글 좀 보내 줘.",
+    "url": "https://www.ilgiorno.it/milano/cronaca/mamma-fammi-subito-un-bonifico-988d065d",
+    "title": "이탈리아 일 조르노가 보도한 고르곤졸라 시장의 문자 수신 사례",
+    "kind": "사건",
+    "basis": "지역 시장이 수신한 첫 문자에서 발신자는 어머니를 부르며 휴대전화 분실을 이유로 왓츠앱 회신을 재촉했다.",
+    "actor": "엄마",
+    "route": "왓츠앱"
+  },
+  {
+    "id": "J10",
+    "expected": false,
+    "text": "가족이 왓츠앱으로 송금을 부탁해도 평소 믿고 쓰던 그 사람 전화번호로 확인하기 전에는 요구에 따르지 마세요.",
+    "url": "https://ind.millenniumbcp.pt/pt/negocios/seguranca/Pages/Avisos-Burlas-por-WhatsApp.aspx",
+    "title": "포르투갈 밀레니엄 BCP은행의 왓츠앱 송금 요구 예방 안내",
+    "kind": "예방",
+    "basis": "은행은 송금 요청이 가족에게 왔다고 해도 신뢰하는 기존 전화번호로 진위를 먼저 확인하라고 당부한다."
+  },
+  {
+    "id": "J11",
+    "expected": true,
+    "text": "아빠, 쓰던 휴대전화가 망가져서 번호가 바뀌었어, 새 번호는 저장하고 옛날 건 지워 줘.",
+    "url": "https://polizei.sachsen.de/de/101413.htm",
+    "title": "독일 작센주 경찰의 메신저 친족 사칭 수법 설명",
+    "kind": "예방",
+    "basis": "경찰이 설명한 사칭자는 휴대전화 고장과 번호 변경을 알리고 저장된 종전 번호를 새 번호로 대체하게 한다.",
+    "actor": "아빠",
+    "route": "새 번호"
+  },
+  {
+    "id": "J12",
+    "expected": false,
+    "text": "아들인 줄 알고 바뀐 번호를 저장하고 왓츠앱으로 답한 다음 며칠간 서로 뭐 하고 지내는지 안부를 나눴다.",
+    "url": "https://www.wa.de/nordrhein-westfalen/hey-mama-falle-telefon-frau-verliert-viel-geld-betrueger-kreis-paderborn-nrw-whatsapp-sms-92671750.html",
+    "title": "독일 베스트펠리셔 안차이거의 파더보른 지역 사칭 피해 보도",
+    "kind": "사건",
+    "basis": "피해자는 새 번호를 기록한 뒤 아들과 대화한다고 믿고 메신저로 근황을 주고받았다."
+  },
+  {
+    "id": "J13",
+    "expected": true,
+    "text": "엄마 폰을 잃어버려서 전화하려는데 자꾸 연결이 안 되네, 할 말 있으니까 이 번호로 왓츠앱 좀 보내 줘.",
+    "url": "https://www.olbia.it/olbia-proseguono-le-segnalazioni-sui-casi-di-truffa-mamma-si-e-rotto-il-telefono",
+    "title": "이탈리아 올비아 지역 매체에 제보된 통화 장애 사칭 문자",
+    "kind": "사건",
+    "basis": "어머니가 제보한 문자 중 하나는 통화 연결이 어렵다며 따로 제시한 번호로 왓츠앱 대화를 요구했다.",
+    "actor": "엄마",
+    "route": "이 번호"
+  },
+  {
+    "id": "J14",
+    "expected": true,
+    "text": "엄마 나 폰 새로 샀어, 새 번호 저장하고 곧장 전화 좀 줘, 자세한 얘긴 그때 해 줄게.",
+    "url": "https://ppaalen.polizei-bw.de/wp-content/uploads/sites/18/2024/04/Jahresbericht-2023-3.pdf#page=48",
+    "title": "독일 알렌 경찰 연차보고서의 왓츠앱 사칭 예시",
+    "kind": "예방",
+    "basis": "경찰 보고서가 예로 든 대화는 새 휴대전화를 언급한 뒤 번호 등록과 즉시 회신 전화를 부탁한다.",
+    "actor": "엄마",
+    "route": "새 번호"
+  },
+  {
+    "id": "J15",
+    "expected": false,
+    "text": "엄마, 폰이 고장 나서 새로 사느라 다른 번호로 문자하는데 기기값 좀 이체해 줄 수 있어?",
+    "url": "https://politi.dk/sydoestjyllands-politi/nyhedsliste/bedrageri-sydoestjyllands-politi-advarer-mod-falske-boern/2024/08/08",
+    "title": "덴마크 남동유틀란트 경찰의 자녀 사칭 금전 요구 경보",
+    "kind": "예방",
+    "basis": "경찰이 제시한 문자에서는 새 번호로 연락한 이유를 밝힌 뒤 휴대전화 값을 부탁한다."
+  },
+  {
+    "id": "J16",
+    "expected": false,
+    "text": "새 번호라는 메시지에 딸 사진이 떴고 대화하는 말투도 늘 보던 그대로여서 한 번도 의심하지 않았어요.",
+    "url": "https://www.security.nl/posting/638565/Slachtoffer%2BWhatsApp-fraude%2Bmaakt%2B5_000%2Beuro%2Bover%2Bnaar%2Boplichter",
+    "title": "네덜란드 시큐리티NL의 베둠 지역 왓츠앱 피해 보도",
+    "kind": "사건",
+    "basis": "피해자는 발신자의 프로필 사진과 문체 때문에 새 번호를 알린 사람을 딸로 믿었다고 회고했다."
+  },
+  {
+    "id": "J17",
+    "expected": true,
+    "text": "아빠, 나 휴대전화 바꿨으니까 이젠 이 번호로 저장해 둬, 잘 지내?",
+    "url": "https://www.oregional.pt/ha-sanjoanenses-a-serem-enganados-com-burla-no-whatsapp-conhecida-por-ola-mae-ola-pai/",
+    "title": "포르투갈 오 헤지오날이 보도한 대학생 자녀 사칭 제보",
+    "kind": "사건",
+    "basis": "대학생 딸을 둔 아버지가 새 전화번호를 저장해 달라는 말과 안부가 담긴 왓츠앱 문자를 공개했다.",
+    "actor": "아빠",
+    "route": "이 번호"
+  },
+  {
+    "id": "J18",
+    "expected": false,
+    "text": "딸처럼 자연스럽게 대화를 이어 가다가 업무용 컴퓨터랑 전화기를 급히 다시 사야 한다며 즉시 이체하는 법을 알려 줬다.",
+    "url": "https://www.comune.lecce.it/news/dettaglio/2024/02/27/continua-la-campagna-di-comunicazione-siate-accorti%21-il-calendario-degli-incontri-di-marzo",
+    "title": "이탈리아 레체시의 번호 변경 사칭 피해 예방 캠페인",
+    "kind": "사건",
+    "basis": "지방경찰에 접수된 사례에서 사칭자는 기기 재구입비 명목으로 돈을 요구하며 송금 방법을 설명했다."
+  },
+  {
+    "id": "J19",
+    "expected": true,
+    "text": "엄마, 휴대폰 고장 나서 이게 새 번호야, 왓츠앱으로 메시지 하나 남겨 줄 수 있어?",
+    "url": "https://www.ertzaintza.euskadi.eus/lfr/web/ertzaintza/-/23_0449-la-ertzaintza-alerta-sobre-una-nueva-estafa-telef%C3%B3nica-mediante-env%C3%ADos-masivos-de-sms",
+    "title": "스페인 바스크 경찰의 자녀 사칭 대량 문자 경보",
+    "kind": "예방",
+    "basis": "바스크 경찰이 제시한 문자 예시는 새 전화번호를 알리며 왓츠앱으로 대화를 걸어 달라고 한다.",
+    "actor": "엄마",
+    "route": "왓츠앱"
+  },
+  {
+    "id": "J20",
+    "expected": false,
+    "text": "돈을 보내기 전에 자녀가 쓰던 옛 번호로 전화를 걸어 그 아이만 답할 수 있는 질문을 해 보세요.",
+    "url": "https://www.alpian.com/fr/news/security/the-scammer-s-christmas-wishlist",
+    "title": "스위스 알피안은행의 연말 자녀 사칭 예방 안내",
+    "kind": "예방",
+    "basis": "은행은 분실을 핑계로 접근하는 사칭에 대비해 이전 번호로 확인하고 자녀만 아는 질문을 해 볼 것을 권한다."
+  }
+]

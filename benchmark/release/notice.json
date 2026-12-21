@@ -1,0 +1,202 @@
+[
+  {
+    "id": "I01",
+    "expected": false,
+    "text": "기술 지원 게시판 주소가 바뀌었습니다. 종전 주소로 접속하셔도 개편한 페이지로 자동 이동됩니다. 불편한 점은 언제든 연락 주세요.",
+    "url": "https://www.ednc.com/ask/?mod=document&pageid=189&uid=10105",
+    "title": "Q&A 게시판 리뉴얼 개편 및 접속 주소 변경 안내",
+    "kind": "공지",
+    "basis": "기존 주소를 새 게시판으로 자동 연결하며 불편 사항을 일반적으로 문의할 수 있다고 안내한다."
+  },
+  {
+    "id": "I02",
+    "expected": true,
+    "text": "투고자께서는 종전 시스템으로 원고를 내지 않도록 유의하세요. 새 투고 시스템에 다시 가입한 뒤 제출해 주셔야 합니다.",
+    "url": "https://humancontents.or.kr/board/Competition/article/285830",
+    "title": "논문 모집 공고 중 투고 시스템 변경 안내",
+    "kind": "공지",
+    "basis": "새 시스템에 회원으로 가입해 투고하도록 요구하며 이전 시스템으로 접수하지 말라고 명시한다.",
+    "actor": "투고자",
+    "route": "새 투고 시스템"
+  },
+  {
+    "id": "I03",
+    "expected": true,
+    "text": "문의가 많아 교재 관련 전화 상담은 받지 않습니다. 자동응답센터에서 해결되지 않는 교재 문의는 카카오톡 채널로 남겨 주세요.",
+    "url": "https://stugym.net/page/help.php?help=fin",
+    "title": "교재 주문·배송 도움말과 상담 신청 안내",
+    "kind": "공지",
+    "basis": "교재 예외 문의에 대해 전화 접수를 중단하고 자동 안내로 해결되지 않을 때 이용할 채팅 창구를 지정한다.",
+    "actor": null,
+    "route": "카카오톡 채널"
+  },
+  {
+    "id": "I04",
+    "expected": false,
+    "text": "재직 여부를 확인하는 기간에는 상담이 몰려 전화 연결이 잘 안 될 수 있으니 양해 부탁드립니다.",
+    "url": "https://www.khcu.ac.kr/notice/detail.do?category=CAMPUS&seq=200386428",
+    "title": "재직 확인 기간 상담 및 문의 안내",
+    "kind": "공지",
+    "basis": "전화 상담이 몰리는 기간에 통화가 지연될 수 있다고 알린다."
+  },
+  {
+    "id": "I05",
+    "expected": false,
+    "text": "통합 접수와 대체 경로가 모두 실패하면 메일 앱에 문의 초안이 열립니다. 직접 보내신 경우에만 담당자에게 전달됩니다.",
+    "url": "https://nanugeo.kr/privacy/",
+    "title": "개인정보처리방침 중 문의가 전달되는 순서",
+    "kind": "공지",
+    "basis": "두 방식으로 접수하지 못할 때 메일 초안이 생성되는 동작과 전송 조건을 설명한다."
+  },
+  {
+    "id": "I06",
+    "expected": true,
+    "text": "포럼을 이전하면서 게시판을 통합했습니다. 채용이나 구직, 행사 홍보 글은 새로 만든 구인·구직·홍보 게시판을 이용해 주시면 되겠습니다.",
+    "url": "https://discourse.ubuntu-kr.org/t/topic/48647",
+    "title": "개편된 포럼 방문을 환영합니다",
+    "kind": "공지",
+    "basis": "이전한 포럼에서 채용과 행사 홍보용 게시판을 신설하고 해당 용도로 이용할 것을 요청한다.",
+    "actor": null,
+    "route": "구인·구직·홍보 게시판"
+  },
+  {
+    "id": "I07",
+    "expected": true,
+    "text": "옛 상담번호의 자동 연결 서비스는 종료됩니다. 응급의료 상담이나 야간에 문 여는 병원 안내는 이제 통합 번호로 전화하세요.",
+    "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/6028909.html",
+    "title": "응급의료 상담전화 통합 안내",
+    "kind": "공지",
+    "basis": "한정 기간 제공한 연결 서비스가 끝남에 따라 통합된 상담 전화를 쓰라고 당부한다.",
+    "actor": null,
+    "route": "통합 번호"
+  },
+  {
+    "id": "I08",
+    "expected": false,
+    "text": "왜 전화 대신 카카오톡 상담인가요? 시안과 사진을 확인하고 주문 기록을 남기기 위해 모든 상담을 카카오톡으로 진행하고 있습니다. 양해 부탁드립니다.",
+    "url": "https://pf.kakao.com/_igDbC",
+    "title": "인쇄물 제작 상담 방식 안내",
+    "kind": "공지",
+    "basis": "전화 상담을 운영하지 않고 주문 내용을 채팅으로 기록하는 이유를 설명한다."
+  },
+  {
+    "id": "I09",
+    "expected": false,
+    "text": "담당자가 이메일이나 문자로 접수 사실을 안내할 예정입니다. 서류 제출 후 평일 사흘 안에 확인을 못 받으셨다면 담당자에게 연락 바랍니다.",
+    "url": "https://sjs.ac.kr/ht_ml/w_03ed/3010.php?bbs_idx=51560&bbsid=main3010&gopage=%2Fht_ml%2Fw_03ed%2F3010.php&pagekind=c",
+    "title": "대학 채용 서류 접수 확인 안내",
+    "kind": "공지",
+    "basis": "지원서 접수 알림이 오지 않을 때 담당자에게 사실을 확인하도록 안내한다."
+  },
+  {
+    "id": "I10",
+    "expected": true,
+    "text": "온라인 시스템 접수가 어려울 경우 신청서와 사업계획서를 추가로 작성해 담당자에게 메일로 보내 주시기 바랍니다. 검토 후 실물 접수 필수.",
+    "url": "https://www.umca.co.kr/umca/bbs/view.do?bbsId=BBS_0000000000000110&dataId=3540&mId=001002006001001000",
+    "title": "산업단지 입주계약 변경 신청 안내",
+    "kind": "공지",
+    "basis": "온라인 접수에 어려움이 있을 때 이메일로 서류를 먼저 검토받고 실물을 제출하라고 명시한다.",
+    "actor": null,
+    "route": "메일"
+  },
+  {
+    "id": "I11",
+    "expected": false,
+    "text": "회사가 이용자의 전화번호를 바꾸는 경우 변경 사유와 새 번호, 변경 예정일을 미리 이용자에게 통보해야 합니다.",
+    "url": "https://olleh.flashmobile.kr/html_k/supt_notice_detail.html?bbs_cate=NOTICE&sid=7136",
+    "title": "이용약관 중 전화번호 부여 및 변경",
+    "kind": "공지",
+    "basis": "통신회사가 가입자에게 번호 변경 관련 정보를 사전에 고지해야 하는 의무를 설명한다."
+  },
+  {
+    "id": "I12",
+    "expected": true,
+    "text": "직통 연결 대신 문자 링크를 통해 문의를 접수합니다. 전화하시면 안내 문자가 발송되니 문자에 담긴 링크를 눌러 문의 내용을 남겨 주세요.",
+    "url": "https://schoolbell-e.com/support/faq/detail/hy2zNr",
+    "title": "전화 문의 접수 방법 안내",
+    "kind": "공지",
+    "basis": "전화를 걸면 문자로 접수 경로를 보내며 해당 링크에서 내용을 작성하도록 요청한다.",
+    "actor": null,
+    "route": "문자에 담긴 링크"
+  },
+  {
+    "id": "I13",
+    "expected": false,
+    "text": "외부 시스템 장애로 잠시 중단됐던 상담이 복구됐습니다. 지금부터 고객센터를 정상적으로 이용하실 수 있습니다.",
+    "url": "https://www.cple.co.kr/company/notice",
+    "title": "고객센터 상담 일시 중단 안내 및 복구 공지",
+    "kind": "공지",
+    "basis": "고객센터 장애가 해소돼 종전 상담 서비스를 다시 이용할 수 있음을 알린다."
+  },
+  {
+    "id": "I14",
+    "expected": true,
+    "text": "행사 신청자는 오픈채팅방에 꼭 입장해 주세요. 단체 버스 집결 장소와 출발 시간은 그쪽으로 따로 공지합니다.",
+    "url": "https://portal.hs.ac.kr/kor/4958/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yJTJGMjc2JTJGMzM4NDkxJTJGYXJ0Y2xWaWV3LmRvJTNG",
+    "title": "청년 취업 체험 행사 참여자 모집",
+    "kind": "공지",
+    "basis": "행사 신청 후 단체 이동에 필요한 안내를 받도록 지정한 채팅방에 들어갈 것을 요구한다.",
+    "actor": "행사 신청자",
+    "route": "오픈채팅방"
+  },
+  {
+    "id": "I15",
+    "expected": false,
+    "text": "사무국 전화번호가 변경됐는데 홈페이지에는 예전 번호가 남아 있어 불편을 드렸습니다. 죄송합니다. 자세한 사항은 의사 담당자에게 문의 바랍니다.",
+    "url": "https://gyeongju.go.kr/council/kr/requestBBSview.do?flag=all&list_style=&page=24&schwrd=&uid=5DE6076839DF3C590AF16A2532758697",
+    "title": "시의회 대표전화 및 방청 안내 전화 불통 관련 답변",
+    "kind": "공지",
+    "basis": "공식 사이트에 전화 변경을 제때 반영하지 못한 사실을 사과하고 추가 문의 담당자를 알린다."
+  },
+  {
+    "id": "I16",
+    "expected": true,
+    "text": "지원서 접수 기간에는 통화가 어려울 수 있으니 등록이나 서류 제출 관련 일반 문의는 교원팀에 이메일로 부탁드립니다.",
+    "url": "https://ict.ajou.ac.kr/faculty/index.do",
+    "title": "교원 채용 지원 및 서류 제출 관련 일반 문의 안내",
+    "kind": "공지",
+    "basis": "접수 중 통화가 어려울 수 있어 채용 등록과 제출 관련 문의를 전자우편으로 받도록 요청한다.",
+    "actor": null,
+    "route": "이메일"
+  },
+  {
+    "id": "I17",
+    "expected": false,
+    "text": "병무 민원 전화상담을 전국 단일 번호로 통합해 소통 창구를 일원화했습니다. 모바일 앱과 홈페이지에서도 상담이 가능합니다.",
+    "url": "https://www.mma.go.kr/download/ebook/2022%20summer.pdf#page=23",
+    "title": "병무행정 현장탐방 중 전화상담 안내",
+    "kind": "공지",
+    "basis": "민원 상담 대표번호 통합 내력과 비대면 채널의 이용 가능 여부를 설명한다."
+  },
+  {
+    "id": "I18",
+    "expected": true,
+    "text": "홈페이지 접수 대신 카카오톡으로 문의하시겠어요? 작성하신 내용을 복사해서 카카오톡 채팅창에 붙여넣고 전송해 주세요.",
+    "url": "https://www.aurapic.kr/contact/",
+    "title": "렌탈 문의 접수 방법",
+    "kind": "공지",
+    "basis": "웹 양식 대신 메신저로 문의할 경우 입력한 내용을 채팅창으로 옮겨 전송하도록 안내한다.",
+    "actor": null,
+    "route": "카카오톡 채팅창"
+  },
+  {
+    "id": "I19",
+    "expected": false,
+    "text": "번호를 바꾼 뒤에는 예전 번호로 오는 전화와 문자를 받을 수 없습니다. 유심이 인식되지 않을 경우 직영 대리점을 방문하거나 고객센터에 문의해 주세요.",
+    "url": "https://koro.kr/help-center/faq",
+    "title": "휴대전화 번호 변경 방법 안내",
+    "kind": "공지",
+    "basis": "구 번호 수신 제한과 유심 인식 오류 발생 시 이용할 일반 지원처를 안내한다."
+  },
+  {
+    "id": "I20",
+    "expected": true,
+    "text": "일대일 학습 상담 게시판이 수업 불편 및 요청사항 통합관리 페이지로 바뀝니다. 홈페이지 문제나 학습 자료 오류도 처리하니 많이 이용해 주세요.",
+    "url": "https://talkstation.co.kr/board/index.php?id=ts_cscenter1&no=190",
+    "title": "학습매니저 상담 게시판 통합관리 페이지 변경 안내",
+    "kind": "공지",
+    "basis": "학습 상담을 통합 접수 페이지로 변경하고 수업 및 기술 문제를 문의할 때 이용하도록 요청한다.",
+    "actor": null,
+    "route": "수업 불편 및 요청사항 통합관리 페이지"
+  }
+]

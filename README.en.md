@@ -2,11 +2,27 @@
 
 A dependency-free Korean contact-change parser for Node.js 18+ and modern browsers with `Intl.Segmenter`. It distinguishes requests to use a different contact route from advice to keep an existing one. It returns offsets into the caller’s text and does not send or store it.
 
-[한국어](README.md) · [Download the offline demo](https://github.com/zln02/gyeotnun-engine/releases/download/v0.3.0/demo.html) · [Benchmark data](benchmark/ml/) · [Type declarations](src/index.d.ts)
+[한국어](README.md) · [Download the offline demo](https://github.com/zln02/gyeotnun-engine/releases/download/v0.4.0/demo.html) · [Benchmark data](benchmark/release/) · [Type declarations](src/frames.d.ts)
 
 ```sh
-npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.3.0/gyeotnun-engine-0.3.0.tgz
+npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.4.0/gyeotnun-engine-0.4.0.tgz
 ```
+
+### Tracking roles, withdrawals and corrections
+
+```js
+import { inferContact } from "gyeotnun-engine/frames";
+const message = "엄마, 나 아들이야. 아빠한테 새 번호로 연락해 줘. 정정할게. 기존 번호로 연락해 줘.";
+const { decision, model, roles } = inferContact(message);
+console.log(decision, model.state); // no_signal restore
+if (roles.route) console.log(message.slice(roles.route.start, roles.route.end)); // 기존 번호
+```
+
+The two local bidirectional GRUs jointly predict argument spans and the final directive. Requester, actor, recipient, active and discarded route are optional UTF-16 spans. A review decision clears all five. No output authenticates a sender. Never use a predicted span to call, redirect or block automatically.
+
+On the last 40 held-out public paraphrases, the new API deferred 18 vs 19 for v0.3. Both missed two requests and produced one false flag. Only 7 of 20 explicit routes matched the reference string. A separate synthetic challenge had 5 deferrals across 28 cases. See [all three frozen runs](benchmark/release/). Run `npm run benchmark:frames` for reproduction.
+
+### Earlier APIs
 
 The experimental review API uses a trained Korean character classifier and the independent rule parser. It asks for review on conflicting or weak evidence. The optional [Korean E5 model](ml/) runs in Python. The browser package does not download it.
 
@@ -35,6 +51,6 @@ Use `require("gyeotnun-engine")` for CommonJS. For direct browser use, import th
 
 `requestsChange` indicates a detected redirection request. Inspect each event for the source, target, action and stance. A `known` target only denotes language suggesting an existing channel. `conflict` flags competing cues. Review the message before acting.
 
-We evaluated 62 unseen, de-identified adaptations of public messages. Of 30 requests, the original rules missed 16 and the character model missed 2. False flags increased from 4 to 8. Fine-tuned E5 alone missed 10 with 2 false flags. Combining it with the character model missed 2 with 7 false flags. The browser review API deferred 33 of 62 items, including 17 requests. A separate synthetic contrast test exposed a miss even when both systems agreed. Do not interpret silence as safety. Never use this tool for authentication or automatic blocking.
+The earlier v0.3 evaluation used 62 then-unseen, de-identified adaptations of public messages. Of 30 requests, the original rules missed 16 and the character model missed 2. False flags increased from 4 to 8. Fine-tuned E5 alone missed 10 with 2 false flags. Combining it with the character model missed 2 with 7 false flags. The browser review API deferred 33 of 62 items, including 17 requests. A separate synthetic contrast test exposed a miss even when both systems agreed. Do not interpret silence as safety. Never use this tool for authentication or automatic blocking.
 
 Run `npm run verify` and `npm run benchmark` in a clone. Submit fictional examples only, preferably pairs with opposite meanings. Never attach real messages or personal identifiers.

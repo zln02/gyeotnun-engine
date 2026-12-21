@@ -1,0 +1,49 @@
+{
+  "web": {
+    "summary": {
+      "answeredAgain": 11,
+      "newTP": 4,
+      "newTN": 5,
+      "newFP": 1,
+      "newFN": 1,
+      "review": 7
+    },
+    "votes": {
+      "I01": "no_signal",
+      "I06": "review",
+      "I07": "no_signal",
+      "I08": "change",
+      "I09": "review",
+      "I10": "review",
+      "I12": "review",
+      "I15": "no_signal",
+      "I17": "review",
+      "I19": "no_signal",
+      "I20": "change",
+      "J01": "change",
+      "J02": "review",
+      "J03": "change",
+      "J10": "no_signal",
+      "J14": "change",
+      "J17": "review",
+      "J20": "no_signal"
+    }
+  },
+  "synthetic": {
+    "summary": {
+      "answeredAgain": 1,
+      "newTP": 0,
+      "newTN": 0,
+      "newFP": 1,
+      "newFN": 0,
+      "review": 4
+    },
+    "votes": {
+      "K05a": "review",
+      "K05b": "review",
+      "K08a": "change",
+      "K11a": "review",
+      "K14b": "review"
+    }
+  }
+}
