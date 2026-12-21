@@ -1,0 +1,1741 @@
+{
+  "scores": {
+    "all": {
+      "n": 76,
+      "positives": 38,
+      "negative": 38,
+      "previous": {
+        "tp": 23,
+        "fp": 1,
+        "tn": 23,
+        "fn": 1,
+        "review": 28,
+        "positiveReview": 14,
+        "errors": [
+          "F505",
+          "F519"
+        ]
+      },
+      "linear": {
+        "tp": 33,
+        "fp": 8,
+        "tn": 30,
+        "fn": 5,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "F502",
+          "F504",
+          "F505",
+          "F520",
+          "N504",
+          "N506",
+          "N507",
+          "N515",
+          "N520",
+          "N522",
+          "N527",
+          "W506",
+          "W510"
+        ]
+      },
+      "sequence": {
+        "tp": 32,
+        "fp": 6,
+        "tn": 32,
+        "fn": 6,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "F505",
+          "F515",
+          "F519",
+          "N504",
+          "N509",
+          "N513",
+          "N520",
+          "N524",
+          "W513",
+          "W515",
+          "W519",
+          "W525"
+        ]
+      },
+      "e5": {
+        "tp": 25,
+        "fp": 12,
+        "tn": 26,
+        "fn": 13,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "F505",
+          "F509",
+          "F512",
+          "F516",
+          "F519",
+          "F520",
+          "N501",
+          "N504",
+          "N505",
+          "N506",
+          "N511",
+          "N512",
+          "N515",
+          "N516",
+          "N517",
+          "N518",
+          "N519",
+          "N522",
+          "W501",
+          "W503",
+          "W506",
+          "W508",
+          "W513",
+          "W516",
+          "W519"
+        ]
+      },
+      "hybrid": {
+        "tp": 24,
+        "fp": 5,
+        "tn": 23,
+        "fn": 3,
+        "review": 21,
+        "positiveReview": 11,
+        "errors": [
+          "F505",
+          "F509",
+          "F516",
+          "F520",
+          "N512",
+          "W503",
+          "W506",
+          "W516"
+        ]
+      },
+      "raw": {
+        "tp": 35,
+        "fp": 6,
+        "tn": 32,
+        "fn": 3,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "F502",
+          "F505",
+          "F520",
+          "N504",
+          "N506",
+          "N520",
+          "N527",
+          "W506",
+          "W510"
+        ]
+      },
+      "current": {
+        "tp": 32,
+        "fp": 4,
+        "tn": 30,
+        "fn": 1,
+        "review": 9,
+        "positiveReview": 5,
+        "errors": [
+          "F505",
+          "F520",
+          "N504",
+          "N527",
+          "W510"
+        ]
+      },
+      "routes": {
+        "explicit": 38,
+        "previous": {
+          "exact": 13,
+          "different": 10,
+          "absent": 15
+        },
+        "alone": {
+          "exact": 22,
+          "different": 7,
+          "absent": 9
+        },
+        "shown": {
+          "exact": 18,
+          "different": 6,
+          "absent": 14
+        }
+      }
+    },
+    "family": {
+      "n": 20,
+      "positives": 10,
+      "negative": 10,
+      "previous": {
+        "tp": 8,
+        "fp": 1,
+        "tn": 3,
+        "fn": 1,
+        "review": 7,
+        "positiveReview": 1,
+        "errors": [
+          "F505",
+          "F519"
+        ]
+      },
+      "linear": {
+        "tp": 8,
+        "fp": 2,
+        "tn": 8,
+        "fn": 2,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "F502",
+          "F504",
+          "F505",
+          "F520"
+        ]
+      },
+      "sequence": {
+        "tp": 9,
+        "fp": 2,
+        "tn": 8,
+        "fn": 1,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "F505",
+          "F515",
+          "F519"
+        ]
+      },
+      "e5": {
+        "tp": 7,
+        "fp": 3,
+        "tn": 7,
+        "fn": 3,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "F505",
+          "F509",
+          "F512",
+          "F516",
+          "F519",
+          "F520"
+        ]
+      },
+      "hybrid": {
+        "tp": 7,
+        "fp": 3,
+        "tn": 6,
+        "fn": 1,
+        "review": 3,
+        "positiveReview": 2,
+        "errors": [
+          "F505",
+          "F509",
+          "F516",
+          "F520"
+        ]
+      },
+      "raw": {
+        "tp": 9,
+        "fp": 2,
+        "tn": 8,
+        "fn": 1,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "F502",
+          "F505",
+          "F520"
+        ]
+      },
+      "current": {
+        "tp": 8,
+        "fp": 1,
+        "tn": 8,
+        "fn": 1,
+        "review": 2,
+        "positiveReview": 1,
+        "errors": [
+          "F505",
+          "F520"
+        ]
+      },
+      "routes": {
+        "explicit": 10,
+        "previous": {
+          "exact": 5,
+          "different": 3,
+          "absent": 2
+        },
+        "alone": {
+          "exact": 7,
+          "different": 3,
+          "absent": 0
+        },
+        "shown": {
+          "exact": 6,
+          "different": 2,
+          "absent": 2
+        }
+      }
+    },
+    "world": {
+      "n": 28,
+      "positives": 14,
+      "negative": 14,
+      "previous": {
+        "tp": 7,
+        "fp": 0,
+        "tn": 11,
+        "fn": 0,
+        "review": 10,
+        "positiveReview": 7,
+        "errors": []
+      },
+      "linear": {
+        "tp": 14,
+        "fp": 2,
+        "tn": 12,
+        "fn": 0,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "W506",
+          "W510"
+        ]
+      },
+      "sequence": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 13,
+        "fn": 3,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "W513",
+          "W515",
+          "W519",
+          "W525"
+        ]
+      },
+      "e5": {
+        "tp": 10,
+        "fp": 3,
+        "tn": 11,
+        "fn": 4,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "W501",
+          "W503",
+          "W506",
+          "W508",
+          "W513",
+          "W516",
+          "W519"
+        ]
+      },
+      "hybrid": {
+        "tp": 10,
+        "fp": 2,
+        "tn": 10,
+        "fn": 1,
+        "review": 5,
+        "positiveReview": 3,
+        "errors": [
+          "W503",
+          "W506",
+          "W516"
+        ]
+      },
+      "raw": {
+        "tp": 14,
+        "fp": 2,
+        "tn": 12,
+        "fn": 0,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "W506",
+          "W510"
+        ]
+      },
+      "current": {
+        "tp": 12,
+        "fp": 1,
+        "tn": 12,
+        "fn": 0,
+        "review": 3,
+        "positiveReview": 2,
+        "errors": [
+          "W510"
+        ]
+      },
+      "routes": {
+        "explicit": 14,
+        "previous": {
+          "exact": 3,
+          "different": 4,
+          "absent": 7
+        },
+        "alone": {
+          "exact": 7,
+          "different": 3,
+          "absent": 4
+        },
+        "shown": {
+          "exact": 5,
+          "different": 3,
+          "absent": 6
+        }
+      }
+    },
+    "notice": {
+      "n": 28,
+      "positives": 14,
+      "negative": 14,
+      "previous": {
+        "tp": 8,
+        "fp": 0,
+        "tn": 9,
+        "fn": 0,
+        "review": 11,
+        "positiveReview": 6,
+        "errors": []
+      },
+      "linear": {
+        "tp": 11,
+        "fp": 4,
+        "tn": 10,
+        "fn": 3,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "N504",
+          "N506",
+          "N507",
+          "N515",
+          "N520",
+          "N522",
+          "N527"
+        ]
+      },
+      "sequence": {
+        "tp": 12,
+        "fp": 3,
+        "tn": 11,
+        "fn": 2,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "N504",
+          "N509",
+          "N513",
+          "N520",
+          "N524"
+        ]
+      },
+      "e5": {
+        "tp": 8,
+        "fp": 6,
+        "tn": 8,
+        "fn": 6,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "N501",
+          "N504",
+          "N505",
+          "N506",
+          "N511",
+          "N512",
+          "N515",
+          "N516",
+          "N517",
+          "N518",
+          "N519",
+          "N522"
+        ]
+      },
+      "hybrid": {
+        "tp": 7,
+        "fp": 0,
+        "tn": 7,
+        "fn": 1,
+        "review": 13,
+        "positiveReview": 6,
+        "errors": [
+          "N512"
+        ]
+      },
+      "raw": {
+        "tp": 12,
+        "fp": 2,
+        "tn": 12,
+        "fn": 2,
+        "review": 0,
+        "positiveReview": 0,
+        "errors": [
+          "N504",
+          "N506",
+          "N520",
+          "N527"
+        ]
+      },
+      "current": {
+        "tp": 12,
+        "fp": 2,
+        "tn": 10,
+        "fn": 0,
+        "review": 4,
+        "positiveReview": 2,
+        "errors": [
+          "N504",
+          "N527"
+        ]
+      },
+      "routes": {
+        "explicit": 14,
+        "previous": {
+          "exact": 5,
+          "different": 3,
+          "absent": 6
+        },
+        "alone": {
+          "exact": 8,
+          "different": 1,
+          "absent": 5
+        },
+        "shown": {
+          "exact": 7,
+          "different": 1,
+          "absent": 6
+        }
+      }
+    }
+  },
+  "overlap": [],
+  "votes": [
+    {
+      "group": "family",
+      "id": "F501",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F502",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "review",
+      "raw": "change",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F503",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F504",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "review",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "exact",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F505",
+      "expected": false,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F506",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F507",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F508",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F509",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F510",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F511",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F512",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "different",
+        "shown": "different"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F513",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F514",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F515",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F516",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F517",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F518",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "family",
+      "id": "F519",
+      "expected": true,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "different",
+        "shown": "different"
+      }
+    },
+    {
+      "group": "family",
+      "id": "F520",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "no_signal",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": {
+        "previous": "different",
+        "alone": "different",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N501",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "review",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N502",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N503",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N504",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N505",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N506",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "no_signal",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "review",
+      "raw": "no_signal",
+      "slots": {
+        "previous": "exact",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N507",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "review",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N508",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N509",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N510",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N511",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "review",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N512",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N513",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N514",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N515",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "review",
+      "current": "review",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N516",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N517",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "review",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N518",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N519",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "review",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N520",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "review",
+      "raw": "no_signal",
+      "slots": {
+        "previous": "absent",
+        "alone": "exact",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N521",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N522",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "no_signal",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N523",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N524",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N525",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N526",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "different",
+        "shown": "different"
+      }
+    },
+    {
+      "group": "notice",
+      "id": "N527",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "change",
+      "raw": "change",
+      "slots": null
+    },
+    {
+      "group": "notice",
+      "id": "N528",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W501",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W502",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W503",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W504",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "different",
+        "shown": "different"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W505",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W506",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "review",
+      "raw": "change",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W507",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "different",
+        "shown": "different"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W508",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "review",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W509",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W510",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "change",
+      "raw": "change",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W511",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W512",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W513",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W514",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W515",
+      "expected": false,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "no_signal",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W516",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W517",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "absent",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W518",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W519",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "review",
+      "current": "review",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "exact",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W520",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W521",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W522",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "different",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W523",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W524",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "different",
+        "shown": "different"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W525",
+      "expected": true,
+      "duplicate": false,
+      "previous": "review",
+      "linear": "change",
+      "sequence": "no_signal",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "review",
+      "raw": "change",
+      "slots": {
+        "previous": "absent",
+        "alone": "exact",
+        "shown": "absent"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W526",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    },
+    {
+      "group": "world",
+      "id": "W527",
+      "expected": true,
+      "duplicate": false,
+      "previous": "change",
+      "linear": "change",
+      "sequence": "change",
+      "e5": "change",
+      "hybrid": "change",
+      "current": "change",
+      "raw": "change",
+      "slots": {
+        "previous": "exact",
+        "alone": "exact",
+        "shown": "exact"
+      }
+    },
+    {
+      "group": "world",
+      "id": "W528",
+      "expected": false,
+      "duplicate": false,
+      "previous": "no_signal",
+      "linear": "no_signal",
+      "sequence": "no_signal",
+      "e5": "no_signal",
+      "hybrid": "no_signal",
+      "current": "no_signal",
+      "raw": "no_signal",
+      "slots": null
+    }
+  ]
+}

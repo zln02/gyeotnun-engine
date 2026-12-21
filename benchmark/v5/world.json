@@ -1,0 +1,282 @@
+[
+  {
+    "id": "W501",
+    "text": "아빠 방금 폰 깨져서 내일 교체 받기로 했는데 이게 내 새 번호야, 지금 바로 저장해 줄래?",
+    "expected": true,
+    "route": "내 새 번호",
+    "url": "https://www.financial-ombudsman.org.uk/decision/DRN-4439329.pdf#page=1",
+    "title": "영국 금융옴부즈맨의 딸 사칭 분쟁 결정 DRN-4439329",
+    "kind": "사건",
+    "basis": "결정문 첫 쪽에 인용된 최초 연락은 다음 날 휴대전화를 교체한다고 설명하며 새 번호를 즉시 저장해 달라고 한다."
+  },
+  {
+    "id": "W502",
+    "text": "딸 사진이 떠서 별생각 없이 새 번호를 저장했더니 이튿날 은행 일 좀 도와 달라고 또 연락이 왔어요.",
+    "expected": false,
+    "route": null,
+    "url": "https://www.omroepbrabant.nl/nieuws/2894380/mam-kun-je-even-geld-overmaken-steeds-vaker-oplichting-via-whatsapp",
+    "title": "네덜란드 옴루프브라반트의 오스 지역 주민 사칭 피해 인터뷰",
+    "kind": "사건",
+    "basis": "어머니는 딸의 사진이 있는 계정에서 번호 변경을 알린 뒤 다음 날 은행 업무를 도와 달라는 메시지를 받았다고 설명했다."
+  },
+  {
+    "id": "W503",
+    "text": "맡길 일이 있으니 개인 휴대폰 번호 좀 알려 주세요.",
+    "expected": false,
+    "route": null,
+    "url": "https://www.hendrix.edu/helpdesk/announcement.aspx?id=72390",
+    "title": "미국 헨드릭스대의 임원 사칭 이메일 경보",
+    "kind": "예방",
+    "basis": "대학 안내에 인용된 사칭 메일은 업무를 이유로 직원의 개인 번호를 요구한다."
+  },
+  {
+    "id": "W504",
+    "text": "업무 지시가 있으니 라인 단체방을 만들고 경리 담당자를 거기에 초대해 주세요.",
+    "expected": true,
+    "route": "라인 단체방",
+    "url": "https://www.city.otsu.lg.jp/seikatsuanzen/bohan/1/53637.html",
+    "title": "일본 오쓰시의 사장 사칭 업무용 이메일 사건",
+    "kind": "사건",
+    "basis": "오쓰 경찰서 관내에서 사장을 사칭한 발신자가 직원에게 업무용 메일로 라인 방을 개설하고 경리 직원을 초대하도록 했다."
+  },
+  {
+    "id": "W505",
+    "text": "아빠, 폰이 고장 나서 이게 새 번호야, 읽는 대로 답 좀 줘.",
+    "expected": true,
+    "route": "새 번호",
+    "url": "https://www.polizei.gv.at/stmk/files_stmk/zeitung/pol_stmk_1_23_web.pdf#page=27",
+    "title": "오스트리아 슈타이어마르크 주경찰 소식지의 문자 화면",
+    "kind": "예방",
+    "basis": "소식지에 실린 수신 문자에는 아버지에게 기기 고장과 새 번호를 알리며 읽은 즉시 회신해 달라는 말이 나온다."
+  },
+  {
+    "id": "W506",
+    "text": "엄마 폰이 망가져서 이게 내 새 번호인데 지금 은행 인증을 못 해서 월세 내는 것 좀 도와줄래?",
+    "expected": false,
+    "route": null,
+    "url": "https://seb.se/juridik-och-sakerhet/internetsakerhet/exempel-pa-vanliga-bedragerier",
+    "title": "스웨덴 SEB은행의 월세 대납 문자 예시",
+    "kind": "예방",
+    "basis": "은행이 예로 든 자녀는 새 번호를 알리고 본인 인증을 할 수 없다며 임대료 납부를 부탁한다."
+  },
+  {
+    "id": "W507",
+    "text": "엄마, 휴대폰을 잃어버렸으니까 새 번호 바로 저장해 두고 그 번호로 왓츠앱 메시지 보내 줘.",
+    "expected": true,
+    "route": "새 번호",
+    "url": "https://www.polizei.hamburg/betruegerische-nachrichten-ueber-messenger-dienste-792870",
+    "title": "독일 함부르크 경찰의 메신저 사칭 경고",
+    "kind": "예방",
+    "basis": "경찰이 공개한 첫 번째 예문은 기기를 잃었다면서 새 번호를 등록하고 왓츠앱으로 바로 연락하도록 한다."
+  },
+  {
+    "id": "W508",
+    "text": "팀원들에게 보상으로 줄 상품권을 우선 사비로 사 주시면 나중에 돌려드리겠습니다.",
+    "expected": false,
+    "route": null,
+    "url": "https://mnclhd.health.nsw.gov.au/latest-news/click-bait-beware-of-gift-card-scam-phishing-emails/",
+    "title": "호주 뉴사우스웨일스 보건부의 상사 사칭 상품권 구매 주의보",
+    "kind": "예방",
+    "basis": "보건부는 관리자로 가장해 나중에 정산하겠다고 약속하고 직원에게 보상용 상품권을 사도록 하는 메일을 소개했다."
+  },
+  {
+    "id": "W509",
+    "text": "안녕 나 번호 바꿨으니까 새 번호 좀 저장해 놔.",
+    "expected": true,
+    "route": "새 번호",
+    "url": "https://www.ssp.ma.gov.br/policia-civil-do-maranhao-deflagra-operacao-de-combate-ao-golpe-do-novo-numero/",
+    "title": "브라질 마라냥주 경찰의 지인 사진 도용 수사 발표",
+    "kind": "사건",
+    "basis": "수사 담당자는 사칭 대상의 사진으로 왓츠앱 프로필을 만든 뒤 지인들에게 새 번호 저장을 부탁하는 첫 메시지를 공개했다."
+  },
+  {
+    "id": "W510",
+    "text": "딸이 새 번호라며 왓츠앱으로 연락해 달라길래 링크를 누르지 않고 사위에게 먼저 전화해 봤어요.",
+    "expected": false,
+    "route": null,
+    "url": "https://kolno.policja.gov.pl/po9/aktualnosci/105134%2CHEJ-MAMO-NAPISZ-DO-MNIE-TO-NOWY-NR-UWAZAJ-TO-OSZUSTWO.html",
+    "title": "폴란드 콜노 경찰이 소개한 딸 사칭 문자 대응 사례",
+    "kind": "사건",
+    "basis": "경찰 교육에 참여했던 주민은 딸이 맞는지 사위에게 확인해 사칭 문자에 대응했다."
+  },
+  {
+    "id": "W511",
+    "text": "전화번호가 바뀌었다는 말을 들어도 꼭 원래 번호로 다시 걸어 보세요.",
+    "expected": false,
+    "route": null,
+    "url": "https://www.city.fuchu.tokyo.jp/gyosei/johokokai/koho/kohoshi/koho/h23kouho.files/110611kouho.pdf#page=2",
+    "title": "일본 후추시 소식지의 가족 사칭 전화 예방 안내",
+    "kind": "예방",
+    "basis": "시 소식지의 대응 지침은 번호 변경을 주장하는 전화를 받으면 종전 번호로 다시 통화하라고 한다."
+  },
+  {
+    "id": "W512",
+    "text": "왓츠앱에서 줌 화상회의로 넘어와 주세요.",
+    "expected": true,
+    "route": "줌 화상회의",
+    "url": "https://www.police.gov.sg/Media-Hub/News/2026/02/20260226_police_advisory_on_scams_involving_impersonation_of_companies_on_whatsapp",
+    "title": "싱가포르 경찰의 기업 임원 사칭 왓츠앱 경보",
+    "kind": "예방",
+    "basis": "경찰 발표에서 회사 대표나 상사를 사칭한 이들은 왓츠앱으로 접근한 뒤 일부 직원에게 줌 영상 통화에 참여하라고 지시했다."
+  },
+  {
+    "id": "W513",
+    "text": "아빠, 휴대폰이랑 번호 다 바꿨어, 이 번호 저장하고 전 건 지운 다음 다 됐다고 알려 줘.",
+    "expected": true,
+    "route": "이 번호",
+    "url": "https://skillingaryd.nu/vaggeryd/nyheter/sms-bedrageri-florerar-skriv-och-varna-andra/",
+    "title": "스웨덴 지역지 Skillingaryd.nu가 소개한 문자 대화",
+    "kind": "사건",
+    "basis": "지역지에 공개된 문자에서는 아버지에게 새 번호 저장과 이전 번호 삭제를 마친 뒤 확인해 달라고 한다."
+  },
+  {
+    "id": "W514",
+    "text": "전화기를 잃어버려서 임시로 쓰는 번호야.",
+    "expected": false,
+    "route": null,
+    "url": "https://www.elespanol.com/treintayseis/vigo/20260409/hola-mama-perdido-telefono-empezaron-estafas-porrino-baiona-tui/1003744200207_0.amp.html",
+    "title": "스페인 엘에스파뇰의 갈리시아 지역 자녀 사칭 수사 보도",
+    "kind": "예방",
+    "basis": "사건 보도에서 경찰이 설명한 두 가지 접근 문구 중 두 번째는 휴대전화 분실과 임시 번호만 언급한다."
+  },
+  {
+    "id": "W515",
+    "text": "메일을 본 직원은 사장 지시인 줄 알고 라인 단체방을 만들어 그 방의 QR 코드를 답장으로 보냈습니다.",
+    "expected": false,
+    "route": null,
+    "url": "https://www.city.yamagata-yamagata.lg.jp/kurashi/bousai/1006439/1008390.html",
+    "title": "일본 야마가타시의 회사 대표 사칭 사기 발생 안내",
+    "kind": "사건",
+    "basis": "시가 공지한 사건에서 직원은 단체방을 개설하고 초대용 코드를 보낸 상태였다."
+  },
+  {
+    "id": "W516",
+    "text": "가방에 넣어 뒀던 휴대전화를 도둑맞아 번호가 바뀌었으니 새 번호로 등록해 줬으면 해.",
+    "expected": true,
+    "route": "새 번호",
+    "url": "https://www.pref.tottori.lg.jp/148719.htm",
+    "title": "일본 돗토리현의 전화번호 변경 사칭 경고",
+    "kind": "예방",
+    "basis": "현이 소개한 사칭 전화 예문은 가방 속 기기가 도난당했다고 알린 뒤 새 번호 등록을 요청한다."
+  },
+  {
+    "id": "W517",
+    "text": "경리 담당자분, 라인에서 친구로 추가해 주시고 회사 계좌도 알려 주세요.",
+    "expected": true,
+    "route": "라인",
+    "url": "https://kcpd-cic.kcg.gov.tw/News_Content.aspx?n=F1F83458BBCAB0EB&s=AAA8CD75F22547B0&sms=73BE5B81302C4CAD",
+    "title": "대만 가오슝 형사경찰대의 거래처 사칭 대금 관련 신고 안내",
+    "kind": "예방",
+    "basis": "경찰이 소개한 고객 사칭 전화는 재무 담당자에게 라인에서 친구로 추가하고 회사 계좌를 알려 달라고 요구했다."
+  },
+  {
+    "id": "W518",
+    "text": "번호가 바뀌었다며 청구서를 여러 건 대신 내 달라기에 전에 쓰던 번호로 아들에게 걸어 보니 번호를 바꾼 적이 없었어요.",
+    "expected": false,
+    "route": null,
+    "url": "https://polizei.brandenburg.de/pressemeldung/betrueger-meldeten-sich-per-whatsapp-nac/3108119",
+    "title": "독일 브란덴부르크 경찰의 아들 사칭 왓츠앱 사건",
+    "kind": "사건",
+    "basis": "어머니는 아들을 사칭한 비용 대납 요구가 수상해 기존 전화번호로 확인하고 피해를 피했다."
+  },
+  {
+    "id": "W519",
+    "text": "엄마 내 새 번호 저장해 놔, 옛날 번호는 안 되니까 그쪽으로 연락하지 말고.",
+    "expected": true,
+    "route": "내 새 번호",
+    "url": "https://www.tatrabanka.sk/sk/blog/bezpecnost/rodicia-pozor-podvodnici-vydavaju-za-vase-deti/",
+    "title": "슬로바키아 타트라은행의 자녀 사칭 문자 예시",
+    "kind": "예방",
+    "basis": "은행이 제시한 문자는 새 번호를 저장하도록 한 뒤 이전 번호로는 연락하지 말라고 덧붙인다."
+  },
+  {
+    "id": "W520",
+    "text": "제 이름으로 휴대전화 번호를 물어본 뒤 상품권을 사 달라는 메일이 왔다면 사칭입니다.",
+    "expected": false,
+    "route": null,
+    "url": "https://econnection.mst.edu/2021/06/message-from-cec-dean-regarding-email-scam/",
+    "title": "미국 미주리과학기술대의 학장 사칭 메일 공지",
+    "kind": "예방",
+    "basis": "학장은 개인 전화번호를 묻고 뒤이어 상품권을 요구하는 가짜 이메일이 반복되고 있다고 알렸다."
+  },
+  {
+    "id": "W521",
+    "text": "그래 얘야, 번호 저장했어, 별일 없는 거지?",
+    "expected": false,
+    "route": null,
+    "url": "https://www.polizei.bayern.de/mam/presse/pp-unterfranken/enkeltrick-whatsapp-flyer-dina5-rz.pdf#page=1",
+    "title": "독일 바이에른주 운터프랑켄 경찰의 사칭 대화 예시",
+    "kind": "예방",
+    "basis": "경찰 안내문에 그려진 대화에서 어머니는 번호를 이미 저장했다고 답하고 자녀의 안부를 물었다."
+  },
+  {
+    "id": "W522",
+    "text": "엄마, 폰 고장 났어, 아래 번호로 왓츠앱에 글 좀 남겨 줘.",
+    "expected": true,
+    "route": "아래 번호",
+    "url": "https://kolobrzeg.policja.gov.pl/zkl/aktualnosci/aktualnosci/73380%2COszust-podszywa-sie-pod-syna.html",
+    "title": "폴란드 코워브제크 경찰의 아들 사칭 문자 피해 사례",
+    "kind": "사건",
+    "basis": "아들을 사칭한 발신자는 전화가 작동하지 않는다며 별도로 적은 번호에 왓츠앱으로 연락하라고 했다."
+  },
+  {
+    "id": "W523",
+    "text": "나중에 진짜 지인에게 확인했더니 번호를 바꾸지도 않았고 연락한 일도 없었다고 해요.",
+    "expected": false,
+    "route": null,
+    "url": "https://www.scamshield.gov.sg/i-want-protection-from-scams/learn-to-recognise-scams/fake-friend-call-scams/",
+    "title": "싱가포르 스캠실드의 지인 사칭 전화 피해 경위 설명",
+    "kind": "예방",
+    "basis": "싱가포르의 예방 안내는 피해자가 실제 지인과 연락하고 나서 번호 변경과 연락 사실이 모두 거짓임을 알았다고 설명한다."
+  },
+  {
+    "id": "W524",
+    "text": "잠시 후에 제 개인 위챗 계정을 추가해 주세요, 이 글 보셨으면 바로 답도 부탁합니다.",
+    "expected": true,
+    "route": "제 개인 위챗 계정",
+    "url": "https://jubao.xzdw.gov.cn/zxdt/202302/t20230216_319323.html",
+    "title": "중국 시짱 자치구 신고센터의 상사 사칭 아이메시지 경보",
+    "kind": "예방",
+    "basis": "공공 신고센터가 인용한 상사 사칭 문자는 개인 위챗 등록을 지시한 뒤 수신 확인 답변을 요구한다."
+  },
+  {
+    "id": "W525",
+    "text": "아빠, 휴대폰이 말썽이라 이 번호 쓰고 있으니까 좀 적어 둬.",
+    "expected": true,
+    "route": "이 번호",
+    "url": "https://www.deco.proteste.pt/tecnologia/ciberseguranca/noticias/ola-mae-ola-pai-defender-burlas",
+    "title": "포르투갈 소비자기관 데쿠 프로테스트의 자녀 사칭 피해 예방 안내",
+    "kind": "예방",
+    "basis": "소비자기관은 자녀가 기기 문제로 다른 번호를 쓴다며 해당 번호를 적어 달라고 하는 대화를 예로 들었다."
+  },
+  {
+    "id": "W526",
+    "text": "감기 때문에 목소리가 달라졌다거나 휴대폰이 고장 나 번호가 바뀌었다고 믿게 한 뒤 당장 돈이 필요하다며 송금을 요구합니다.",
+    "expected": false,
+    "route": null,
+    "url": "https://www.npa.go.jp/bureau/safetylife/sos47/case/oreore/?campaign=sbi",
+    "title": "일본 경찰청의 가족 사칭 송금 사기 수법 안내",
+    "kind": "예방",
+    "basis": "경찰청은 가족을 사칭해 목소리 차이나 전화번호 변경을 해명하고 급전을 요구하는 순서를 소개한다."
+  },
+  {
+    "id": "W527",
+    "text": "아빠 나 통신사를 옮겨서 이게 새 번호야, 이어서 왓츠앱으로 얘기해 줘.",
+    "expected": true,
+    "route": "왓츠앱",
+    "url": "https://kaernten.orf.at/stories/3183872/",
+    "title": "오스트리아 ORF 케른텐의 볼프스베르크 주민 피해 보도",
+    "kind": "사건",
+    "basis": "아들 행세를 한 발신자는 통신사를 바꿨다는 문자에 이어 왓츠앱으로 대화를 계속하라고 했다."
+  },
+  {
+    "id": "W528",
+    "text": "새 번호라고 해서 저장하기 전에 가족이나 친구가 원래 쓰던 번호로 먼저 연락해 보세요.",
+    "expected": false,
+    "route": null,
+    "url": "https://www.polizei-beratung.de/themen-und-tipps/betrug/messenger",
+    "title": "독일 경찰 범죄예방기관의 메신저 사칭 대응 수칙",
+    "kind": "예방",
+    "basis": "경찰은 상대가 주장하는 새 번호를 저장하기 전에 기존에 알고 있던 연락처로 확인할 것을 권한다."
+  }
+]

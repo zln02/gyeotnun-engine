@@ -1,0 +1,382 @@
+[
+  {
+    "id": "F501",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F502",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "F503",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "F504",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F505",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F506",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F507",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F508",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "F509",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F510",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F511",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "F512",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "F513",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "F514",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F515",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "F516",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F517",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "F518",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "F519",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "F520",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N501",
+    "tuned": "change",
+    "hybrid": "review"
+  },
+  {
+    "id": "N502",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "N503",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "N504",
+    "tuned": "change",
+    "hybrid": "review"
+  },
+  {
+    "id": "N505",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "N506",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "N507",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N508",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "N509",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N510",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "N511",
+    "tuned": "change",
+    "hybrid": "review"
+  },
+  {
+    "id": "N512",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N513",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N514",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "N515",
+    "tuned": "change",
+    "hybrid": "review"
+  },
+  {
+    "id": "N516",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "N517",
+    "tuned": "change",
+    "hybrid": "review"
+  },
+  {
+    "id": "N518",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "N519",
+    "tuned": "change",
+    "hybrid": "review"
+  },
+  {
+    "id": "N520",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "N521",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N522",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "N523",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N524",
+    "tuned": "change",
+    "hybrid": "review"
+  },
+  {
+    "id": "N525",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N526",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "N527",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "N528",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W501",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "W502",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W503",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W504",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W505",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W506",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W507",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W508",
+    "tuned": "change",
+    "hybrid": "review"
+  },
+  {
+    "id": "W509",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W510",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W511",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W512",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W513",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "W514",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "W515",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W516",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W517",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W518",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W519",
+    "tuned": "no_signal",
+    "hybrid": "review"
+  },
+  {
+    "id": "W520",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W521",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W522",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W523",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W524",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W525",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W526",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  },
+  {
+    "id": "W527",
+    "tuned": "change",
+    "hybrid": "change"
+  },
+  {
+    "id": "W528",
+    "tuned": "no_signal",
+    "hybrid": "no_signal"
+  }
+]

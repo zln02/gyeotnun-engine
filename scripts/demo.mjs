@@ -2,16 +2,13 @@ import { readFileSync, writeFileSync } from "node:fs";
 const file = (path) => new URL("../" + path, import.meta.url);
 const read = (path) => readFileSync(file(path), "utf8");
 const page = read("examples/index.html");
-const marker = "import { inferContact } from '../src/frames.js';";
+const marker = "import { inspectMessage } from '../src/split.js';";
 const src = [
-  read("src/index.js"),
-  read("src/parameters.js").replace(/^export default /, "const parameters = ") + ";",
-  read("src/review.js").replace(/^import .*$/gm, ""),
   read("src/frame-weights.js").replace(/^export default /, "const frameWeights = ") + ";",
   read("src/context-weights.js").replace(/^export default /, "const contextWeights = ") + ";",
+  read("src/split-weights.js").replace(/^export default /, "const splitWeights = ") + ";",
   read("src/frame-core.js"),
-  read("src/frame-policy.js").replace(/^import .*$/gm, ""),
-  read("src/frames.js").replace(/^import .*$/gm, ""),
+  read("src/split.js").replace(/^import .*$/gm, ""),
 ]
   .join("\n")
   .replace(/^export /gm, "");

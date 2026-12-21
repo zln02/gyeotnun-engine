@@ -2,13 +2,28 @@
 
 A dependency-free Korean contact-change parser for Node.js 18+ and modern browsers with `Intl.Segmenter`. It distinguishes requests to use a different contact route from advice to keep an existing one. It returns offsets into the caller’s text and does not send or store it.
 
-[한국어](README.md) · [Download the offline demo](https://github.com/zln02/gyeotnun-engine/releases/download/v0.4.0/demo.html) · [Benchmark data](benchmark/release/) · [Type declarations](src/frames.d.ts)
+[한국어](README.md) · [Download the offline demo](https://github.com/zln02/gyeotnun-engine/releases/download/v0.5.0/demo.html) · [Benchmark data](benchmark/v5/) · [Type declarations](src/split.d.ts)
 
 ```sh
-npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.4.0/gyeotnun-engine-0.4.0.tgz
+npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.5.0/gyeotnun-engine-0.5.0.tgz
 ```
 
-### Tracking roles, withdrawals and corrections
+### v0.5 · Detect a request before extracting a route
+
+```js
+import { inspectMessage } from "gyeotnun-engine/split";
+
+const text = "엄마, 나 아들이야. 아빠한테 새 번호로 연락해 줘.";
+const { intent, route } = inspectMessage(text);
+console.log(intent.decision); // change
+if (route) console.log(text.slice(route.span.start, route.span.end)); // 새 번호
+```
+
+`detectChange` scores intent independently. `locateRoute` can match even a withdrawn route. Use `inspectMessage` for review. Only a change signal can expose a candidate. A missing route does not change the decision. Scores are uncalibrated. Never automate contact, identity checks or blocking from this output.
+
+On 76 new Korean paraphrases of public sources, deferrals fell from 28 to 9 compared with v0.4. Detection rose from 23 to 32 of 38 requests. False alarms rose from 1 to 4 of 38 negatives. The displayed route matched exactly in 18 of 38 requests. These are curated, AI-rewritten examples without independent human labels. Run `npm run benchmark:split` to replay the comparison.
+
+### v0.4 · Tracking roles, withdrawals and corrections
 
 ```js
 import { inferContact } from "gyeotnun-engine/frames";
@@ -20,7 +35,7 @@ if (roles.route) console.log(message.slice(roles.route.start, roles.route.end));
 
 The two local bidirectional GRUs jointly predict argument spans and the final directive. Requester, actor, recipient, active and discarded route are optional UTF-16 spans. A review decision clears all five. No output authenticates a sender. Never use a predicted span to call, redirect or block automatically.
 
-On the last 40 held-out public paraphrases, the new API deferred 18 vs 19 for v0.3. Both missed two requests and produced one false flag. Only 7 of 20 explicit routes matched the reference string. A separate synthetic challenge had 5 deferrals across 28 cases. See [all three frozen runs](benchmark/release/). Run `npm run benchmark:frames` for reproduction.
+On the last 40 held-out public paraphrases, the frames API deferred 18 vs 19 for v0.3. Both missed two requests and produced one false flag. Only 7 of 20 explicit routes matched the reference string. A separate synthetic challenge had 5 deferrals across 28 cases. See [all three frozen runs](benchmark/release/). Run `npm run benchmark:frames` for reproduction.
 
 ### Earlier APIs
 

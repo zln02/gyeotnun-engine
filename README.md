@@ -1,25 +1,39 @@
-# 곁눈 엔진 · Gyeotnun Engine
+# 곁눈 엔진 · 한국어 연락처 변경 요청 감지
 
-**“엄마, 나 아들이야. 아빠한테 새 번호로 연락해 줘.”**<br>
-**“정정할게. 기존 번호로 연락해 줘.”**
+“새 번호로 연락해 줘”와 “새 번호로 연락하라는 문자를 받았어”를 구별하는 오프라인 실험입니다. **변경 요청이 있는지** 먼저 판단하고, **어느 번호나 채널을 가리키는지** 별도로 찾습니다. 인용이나 과거 사건을 지시로 오인할 수 있습니다.
 
-곁눈은 한 메시지에서 누가 누구에게 연락을 부탁했는지, 마지막에 어느 경로를 지정했는지 찾습니다. 뒤에 붙은 취소와 정정도 함께 읽습니다. 분석은 기기 안에서 끝나고 문장을 돌려주는 대신 판단과 원문 위치를 반환합니다.
+[오프라인 체험](https://github.com/zln02/gyeotnun-engine/releases/download/v0.5.0/demo.html) · [시험판 v0.5.0](https://github.com/zln02/gyeotnun-engine/releases/tag/v0.5.0) · [비교 시험과 오답](benchmark/v5/) · [기존 기술](docs/prior-art.md) · [English](README.en.md)
 
-[오프라인 체험](https://github.com/zln02/gyeotnun-engine/releases/download/v0.4.0/demo.html) · [세 번의 시험과 실패 사례](benchmark/release/) · [설계와 선행 기술](docs/prior-art.md) · [시험판 v0.4.0](https://github.com/zln02/gyeotnun-engine/releases/tag/v0.4.0) · [English](README.en.md)
+![연락처 변경 신호와 추정 경로를 나누어 확인하는 오프라인 화면](docs/demo.png)
 
-![한 문장 안에서 부탁한 사람, 연락할 사람과 받을 사람, 마지막 경로를 나눈 화면](docs/demo.png)
+**공개 자료를 한국어로 다시 쓴 76건**에서 이전 버전과 비교했습니다. 보류는 28건에서 9건으로 줄었고, 변경 요청 38건 중 감지한 건수는 23건에서 32건으로 늘었습니다. 잘못 표시한 변경은 1건에서 4건으로 늘었습니다. 최종 경로를 정확히 표시한 건수는 18/38입니다. 실제 수신 문자나 고령자 대상 시험은 진행하지 않았습니다.
 
-**최종 시험**　처음 본 공개 자료를 재구성한 40건에서 19건을 맞히고 18건을 보류했습니다. 변경 요청을 2건 놓쳤고 1건을 잘못 표시했습니다. 기존 웹 API보다 보류는 1건 줄고 오류 수는 같았습니다. 발신자의 신원이나 사기 여부를 판정할 수 없습니다. [도입 전 확인 사항](docs/adoption.md)
+**자동 연락이나 차단에 사용하지 마세요.** 사기 여부나 발신자 신원은 알 수 없습니다. 원문을 읽는 사람의 확인이 필요합니다. [도입 전 한계](docs/adoption.md)
 
 ## 가져다 쓰기
 
 Node.js 18 이상 또는 `Intl.Segmenter`를 지원하는 최신 브라우저에서 동작합니다. 런타임 의존성, API 키, 서버가 필요 없습니다. GitHub 릴리스에서 설치합니다.
 
 ```sh
-npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.4.0/gyeotnun-engine-0.4.0.tgz
+npm install https://github.com/zln02/gyeotnun-engine/releases/download/v0.5.0/gyeotnun-engine-0.5.0.tgz
 ```
 
-### 요청자·행동자·수신자·최종 경로
+### v0.5 변경 요청과 경로를 분리해 읽기
+
+```js
+import { inspectMessage } from "gyeotnun-engine/split";
+
+const text = "엄마, 나 아들이야. 아빠한테 새 번호로 연락해 줘.";
+const { intent, route } = inspectMessage(text);
+console.log(intent.decision); // change
+if (route) console.log(text.slice(route.span.start, route.span.end)); // 새 번호
+```
+
+- `detectChange(text)`는 변경 신호 `change`, 판단 보류 `review`, 신호 없음 `no_signal`을 반환합니다. 신호가 없어도 안전을 뜻하지 않습니다.
+- `locateRoute(text)`는 문장 안의 후보 한 곳 또는 `null`을 반환합니다. 취소한 지시에도 후보가 남을 수 있으므로 사용자 화면에는 `inspectMessage`를 쓰세요.
+- `inspectMessage`는 변경 신호가 있을 때만 경로 추출을 실행합니다. 후보가 없어도 감지 결과를 유지합니다. 경로는 ‘새 번호’ 같은 UTF-16 원문 위치이며 실제 연락처나 연락 권한을 의미하지 않습니다. 점수는 확률로 해석할 수 없습니다. [타입](src/split.d.ts)
+
+### v0.4 요청자·행동자·수신자·최종 경로
 
 ```js
 import { inferContact } from "gyeotnun-engine/frames";
@@ -78,9 +92,11 @@ for (const event of result.events) {
 
 CommonJS에서는 `const { analyzeContact } = require("gyeotnun-engine")`으로 불러옵니다. TypeScript 선언 파일도 포함합니다. 브라우저에서 번들러 없이 쓰려면 [src/index.js](src/index.js)를 프로젝트에 복사하고 모듈 경로를 지정하세요. [MIT 고지](LICENSE)를 함께 두세요.
 
-코드 없이 확인하려면 위의 **오프라인 체험 파일**을 내려받아 브라우저에서 여세요. 두 예문, 직접 입력, 근거 강조와 JSON 보기를 제공합니다.
+코드 없이 확인하려면 위의 **오프라인 체험 파일**을 내려받아 브라우저에서 여세요. 본문을 입력하면 변경 신호와 경로 후보를 따로 확인할 수 있습니다.
 
 ## 어떻게 구분하나요?
+
+`inspectMessage`는 글자 조합을 학습한 선형 분류기와 양방향 GRU 두 개의 점수를 합칩니다. 경로의 시작·끝·내부는 별도의 분류기 세 개로 찾습니다. [학습 코드](ml/split_train.py) · [고정 평가 기준](benchmark/v5/protocol.md) · [v0.4 비교](benchmark/release/)
 
 `inferContact`는 문장을 앞뒤로 읽는 두 소형 신경망으로 일곱 가지 상태와 다섯 종류의 원문 구간을 함께 추정합니다. 새 연락 경로를 표시하려면 두 모델이 같은 구간을 가리키거나 한 모델과 규칙이 동일한 구간을 지목해야 합니다. [학습과 판단 방식](ml/frames.md)
 
@@ -93,7 +109,7 @@ CommonJS에서는 `const { analyzeContact } = require("gyeotnun-engine")`으로 
 3. **행동별 판단**　연락, 저장, 이동, 삭제, 확인을 나누고 요청·금지·설명에 해당하는 표현을 찾습니다. 인접 문장의 일부 생략된 대상과 취소 표현, 앞에서 설명한 채널 중단을 연결합니다.
 4. **근거 반환**　원문, 전화번호, 링크를 결과에 넣지 않습니다. 외부 전송과 자체 저장도 없습니다. 표시할 때는 사용자의 입력을 HTML로 삽입하지 말고 `textContent`를 사용하세요.
 
-[기존 곁눈 웹앱](https://github.com/zln02/gyeotnun)에서 다루던 연락처 변경 과제를 분리해 새로 구현한 규칙 기반 모듈입니다. 기존 앱, OCR 모델, 팀 서버 코드는 포함하지 않습니다.
+[기존 곁눈 웹앱](https://github.com/zln02/gyeotnun)에서 다루던 연락처 변경 과제를 분리해 개인 후속 연구로 구현한 모듈입니다. 기존 앱, OCR 모델, 팀 서버 코드는 포함하지 않습니다.
 
 ## 규칙 API 반환값
 
@@ -130,6 +146,7 @@ cd gyeotnun-engine
 npm run verify
 npm run benchmark
 npm run benchmark:frames
+npm run benchmark:split
 ```
 
 실제 수신 문자 대신 의미가 비슷한 가상 예문을 보내 주세요. ‘바꾸라는 문장’과 ‘바꾸지 말라는 문장’을 한 쌍으로 제시하고, 예상 결과와 사용한 버전을 적으면 회귀 테스트에 도움이 됩니다. 개인정보와 실제 번호는 포함하지 마세요.
